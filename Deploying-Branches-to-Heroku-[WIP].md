@@ -14,8 +14,7 @@
   * Under `Buildpacks`, click `Add Buildpacks` and add heroku/nodejs and heroku/python 
 * Back on the Dashboard screen, select `Deploy`
   * Under `Deploy using Heroku Git`:
-    * follow the instructions `Install Heroku CLI`
-    *# **** ????????  Do you follow the instruction for cloning and deploying.  Isn't this for developing within the newly cloned app????  What about if you have an existing repo locally****
+    * follow the instructions `Install Heroku CLI` _only if you don't already have it installed on your computer_
 
 
 
