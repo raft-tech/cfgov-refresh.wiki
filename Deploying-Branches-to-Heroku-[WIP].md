@@ -1,3 +1,21 @@
+# On Heroku
+
+### Create a new app
+* click `new`
+* select `create new app`
+* add your name of the app (otherwise, they will assign a random name)
+* click `create app`
+* upon returning to the main screen, select `overview` from the menu
+* click on `Configure add-ons`
+* on the next screen, click the search bar (it says `quickly add add-ons from Elements`)
+* add Heroku Postgres and Timber.io Logging
+* Back on the Dashboard screen, select `Settings`
+  * Under `Config Vars`, click on `Reveal Config Vars`.  DATABASE_URL should already have a value.  Add PYTHONPATH as another key and the value should be ./cfgov
+  * Under `Buildpacks`, click `Add Buildpacks` and add heroku/nodejs and heroku/python 
+
+
+
+# On Local
 ## Branch Creation
 
 Locally, create new branch off of `staging`:
