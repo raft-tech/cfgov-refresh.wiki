@@ -55,12 +55,12 @@ In your local repo, use the `heroku` command line interface to add the app your 
 heroku git:remote -a HEROKU_APP_NAME --remote HEROKU_REMOTE_NAME
 ```
 
-Locally, edit your `.yarnrc` file and delete the line that says: `--install.pure-lockfile true` if it's present. You'll
+Edit your `.yarnrc` file and delete the line that says: `--install.pure-lockfile true` if it's present. You'll
 need to re-add it later before you deploy.
 
-Locally, run `yarn`.
+Run `yarn`.
 
-Locally, add the new `yarn.lock` file and commit.
+Add the new `yarn.lock` file and commit.
 
 Edit `.yarnrc` again and re-add the `--install.pure-lockfile true` to the end of the file, then save.
 
