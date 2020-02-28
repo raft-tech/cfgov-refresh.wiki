@@ -28,8 +28,7 @@ For the purpose of the examples in this guide, we use the following placeholders
 | `FEATURE_BRANCH_NAME` | The name of the feature branch where you make your code changes |
 | `STAGING_BRANCH_NAME` | The name of the staging branch that you deploy to Heroku. By convention it should be `stage/$FEATURE_BRANCH` (i.e. "stage/" and then the name of your feature) |
 | `HEROKU_APP_NAME` | The name of the Heroku app you create |
-| `HEROKU_REMOTE_NAME` | This is the name you give to the staging app in Git. You push to this to deploy. It can be
-anything, but it should be short and describe the feature you're deploying there. |
+| `HEROKU_REMOTE_NAME` | This is the name you give to the staging app in Git. You push to this to deploy. It can be anything, but it should be short and describe the feature you're deploying there. |
 
 ## Create a new staging branch
 
