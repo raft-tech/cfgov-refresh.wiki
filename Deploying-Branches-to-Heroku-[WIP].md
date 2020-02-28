@@ -12,6 +12,10 @@
 * Back on the Dashboard screen, select `Settings`
   * Under `Config Vars`, click on `Reveal Config Vars`.  DATABASE_URL should already have a value.  Add PYTHONPATH as another key and the value should be ./cfgov
   * Under `Buildpacks`, click `Add Buildpacks` and add heroku/nodejs and heroku/python 
+* Back on the Dashboard screen, select `Deploy`
+  * Under `Deploy using Heroku Git`:
+    * follow the instructions `Install Heroku CLI`
+    *# **** ????????  Do you follow the instruction for cloning and deploying.  Isn't this for developing within the newly cloned app????  What about if you have an existing repo locally****
 
 
 
@@ -22,12 +26,19 @@ Locally, create new branch off of `staging`:
 
 ```sh
 git checkout staging
-git checkout -b stage/my-feature
+git checkout -b stage/my-feature 
+make your code changes on this branch - is this right?
+Merge your feature branch into the new `stage/my-feature` branch 
+```
+```
+* is this the name of the feature branch?  The name of my feature branch is called 
+mm/coc-alternate-workflow.  When I do this, should the command be 
+git checkout -b stage/mm/coc-alternate-workflow
 ```
 
-Merge your feature branch into the new `stage/my-feature` branch:
 
 ```sh
+git checkout staging - should I check this out first
 git merge my-feature
 ```
 
