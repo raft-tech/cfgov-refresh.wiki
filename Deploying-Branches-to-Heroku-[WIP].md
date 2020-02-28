@@ -2,20 +2,21 @@
 
 ## Create a new app
 
-* click `new`
-* select `create new app`
+* click __new__
+* select __create new app__
 * add your name of the app (otherwise, they will assign a random name)
-* click `create app`
-* upon returning to the main screen, select `overview` from the menu
-* click on `Configure add-ons`
-* on the next screen, click the search bar (it says `quickly add add-ons from Elements`)
-* add Heroku Postgres and Timber.io Logging
-* Back on the Dashboard screen, select `Settings`
-  * Under `Config Vars`, click on `Reveal Config Vars`.  DATABASE_URL should already have a value.  Add PYTHONPATH as another key and the value should be ./cfgov
-  * Under `Buildpacks`, click `Add Buildpacks` and add heroku/nodejs and heroku/python
-* Back on the Dashboard screen, select `Deploy`
-  * Under `Deploy using Heroku Git`:
-    * follow the instructions `Install Heroku CLI` _only if you don't already have it installed on your computer_
+* click __create app__
+* upon returning to the main screen, select __overview__ from the menu
+* click on __Configure add-ons__
+* on the next screen, click the search bar (it says _quickly add add-ons from Elements_)
+* add __Heroku Postgres__ and __Timber.io Logging__, both of which should use the free tier plan.
+* Back on the Dashboard screen, select __Settings__
+  * Under __Config Vars__, click on __Reveal Config Vars__.
+    * Add `PYTHONPATH` as another key and the value should be `./cfgov`
+  * Under __Buildpacks__, click __Add Buildpacks__ and add `heroku/nodejs` and `heroku/python` in that specific order.
+* Back on the Dashboard screen, select __Deploy__
+  * Under __Deploy using Heroku Git__:
+    * follow the instructions __Install Heroku CLI__ _only if you don't already have it installed on your computer_
 
 # On Local
 
