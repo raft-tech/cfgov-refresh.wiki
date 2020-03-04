@@ -20,6 +20,7 @@
   * __git checkout MAINLINE_DEV_BRANCH && git pull__ _receives the latest changes from MAINLINE_DEV_BRANCH_
   * __git branch -D FEATURE_BRANCH__ Delete your local branch (**are we/should we be doing this??**)
 
-### Deploying a FEATURE_BRANCH to Heroku for internal viewing
+### Integrating the MAINLINE_DEV_BRANCH into cfpb cfgov-refresh repo
+????
 
 
