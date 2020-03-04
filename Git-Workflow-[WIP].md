@@ -1,8 +1,36 @@
-### Creating a local development environment
+## Creating a local development environment
   * When you receive your cfpb laptop
-
-
   * Use the Quickstart instructions
+
+## Keeping Current With CFPB's Upstream
+
+Development on CFPB's repository is ongoing. Our fork should be updated with their upstream changes at least once per week. In order to do this, you first need to set up CFPB's repo as a remote in your local clone of cfgov-refresh:
+
+```sh
+git remote add upstream git@github.com:cfpb/cfgov-refresh
+```
+
+_The above command only needs to be run once per computer you've clone the repo down to._
+
+To keep Raft's master branch up to date with CFPB's do this:
+
+```sh
+git checkout master
+git pull upstream master
+# (resolve any merge conflicts and complete the merge)
+git push origin master
+```
+
+Next, merge master into your mainline dev branch:
+
+```sh
+git checkout MAINLINE_DEV_BRANCH
+git merge master
+# (resolve any conflicts and complete the merge)
+git push origin MAINLINE_DEV_BRANCH
+```
+
+## Developing Features
 
 ### Developing a mainline development branch and first feature branch
   * __git checkout master__ _to make sure you are starting at the correct place_
