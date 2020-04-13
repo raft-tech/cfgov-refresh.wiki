@@ -2,7 +2,8 @@
 - [User Research](https://github.com/raft-tech/cfgov-refresh/wiki/User-Research)
 - [Personas](https://github.com/raft-tech/cfgov-refresh/wiki/Personas)
 - User flow
-### [Design](https://github.com/raft-tech/cfgov-refresh/wiki/Design-Principles)
+### [Design](https://github.com/raft-tech/cfgov-refresh/wiki/Design-Overview)
+- [Raft adapted design principles](https://github.com/raft-tech/cfgov-refresh/wiki/Raft's-Adapted-Design-Principles)
 - [Content Strategy and Style Guide](https://github.com/raft-tech/cfgov-refresh/wiki/Content-Strategy-and-Style-Guide)
 
 ### Development
