@@ -1,9 +1,41 @@
 Welcome! This wiki is home to research, design, and planning documentation efforts for the CFPB CFGOV-REFRESH project.
 
 ## Background
-Led by the Office of Consumer Engagement (CE), the objective of this project is to develop “mobile-first” tools that help consumers in the process of improving their finances in order to accomplish their financial goals. The goal is to support consumers as they analyze their financial situation, improve their credit history, and maximize the benefits of our full suite of digital tools and resources. Since its launch in FY16, the “Your Money, Your Goals” toolkit has been downloaded more than 100,000 times. Financial intermediaries and consumers often share the value of these paper tools. We are committed to iterating on these proven assets to develop new products without extensive redesigns or content development that are responsive to the needs of the American consumer. The subsequent release of companion bundles (in FY17 and 18) focuses on people struggling with bills and debt has been requested more than 325,000 times. This effort supports the next logical step to make “Your Money, Your Goals” work for both the consumer and intermediaries, seamlessly in the same place. This will increase effectiveness because more people will actually use the tool when it’s in a format they want (mobile/digital) and will increase efficiency and reach, because it’s a lot more cost-effective to distribute digital assets than paper.
+The goal of the Consumer Financial Protection Bureau (CFPB) is to support consumers as they analyze their financial situation, improve their credit history, and maximize the benefits of our full suite of digital tools and resources.  Since its launch in FY2017, CFPB's “Your Money, Your Goals” paper and PDF-based toolkit has been downloaded more than 100,000 times.  The subsequent release of companion paper book and pamphlet bundles (in FY17 and 18) that focus on these same issues has been requested more than 325,000 times.
 
+CFPB has contracted Raft, LLC to re-envision their current tools as cost-effective, accessible, “mobile-first” digital tools.  We have begun with the highest priority tools, those that encourage consumers to improve their monthly cashflow.
+
+We are developing these tools using the best practices of Lean and Agile development, always focusing on the user and what their needs are.  
 
 ## Approach
-Creating a centralized GMS that is comprehensive to meet the needs of the users is an elaborate process. We will start with forming a consensus on the MVP requirements and then adding enhancements as we progress. We will follow the design sprint methodology with a focus on getting mockups or clickable prototypes (or even competitors' similar products) in front of users to get their reactions to what features they like, don't understand, and messaging. We have followed this approach successfully on other projects in the past and it has significantly reduced the duration of preliminary research phase of the sprint.
+
+We believe strongly in full collaboration with the client.  We understand that there is an always an existing infrastructure, methods and guidelines that we need to work with.  
+
+### Initial start up of project:
+ - _Shared Understandings_:  Plan initial meetings with all internal stakeholder organizations to make sure we develop a shared understanding of what structures and assets are in existence.
+ - _Technology_:  While we begin with an idea of the technology stack that we will use, we finalize this in collaboration with the client.
+ - _Initial Research_: We determine what initial research needs to be done and what Agile tactics we will need to meet the requirements of CFPB.
+ - _MVP_: We will form a consensus what constitutes the **MVP** as well as what is considered an **enhancement**.
+ - _Communication_: We determine which internal organizations we need to meet with and at what intervals.
+
+### Process of the project:
+In order to complete the research, development, testing and deployment cycles, we use Sprint methodologies.  Here are the actions that happens on an on-going basis, based on Sprint cycling:
+ - Creation and maintenance of a product backlog
+ - Primary development of the MVP, inclusive the following
+   * accessibility and 508 compliance attributes and features 
+   * appropriate documentation
+ - On-going review by the Product Owner and stakeholders
+ - Release of completed features for technical review and end-to-end testing
+ - On-going review of accessibility and 508 compliance
+
+
+### Conclusion of the project:
+ - Hand-off of appropriate documentation
+   * Key sprint documents
+   * Possible future enhancement 
+
+
+
+
+
 
