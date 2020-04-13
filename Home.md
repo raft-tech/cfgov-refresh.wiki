@@ -15,7 +15,7 @@ We believe strongly in full collaboration with the client.  We understand that t
  - _Technology_:  While we begin with an idea of the technology stack that we will use, we finalize this in collaboration with the client.
  - _Initial Research_: We determine what initial research needs to be done and what Agile tactics we will need to meet the requirements of CFPB.
  - _MVP_: We will form a consensus what constitutes the **MVP** as well as what is considered an **enhancement**.
- - _Communication_: We determine which internal organizations we need to meet with and at what intervals.
+ - _Communication_: We determine which internal organizations we need to meet with and at what intervals.  We set up an initial meeting schedule with this in mind.
 
 ### Process of the project:
 In order to complete the research, development, testing and deployment cycles, we use Sprint methodologies.  Here are the actions that happens on an on-going basis, based on Sprint cycling:
