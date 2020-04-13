@@ -1,15 +1,14 @@
-Welcome! This wiki is home to research, design, and planning documentation efforts for the CFPB CFGOV-REFRESH project.
+Welcome! This wiki is home to research, design, and planning documentation efforts for the Digital Money Tools project for the Consumer Financial Projection Bureau.
 
 ## Background
-The goal of the Consumer Financial Protection Bureau (CFPB) is to support consumers as they analyze their financial situation, improve their credit history, and maximize the benefits of our full suite of digital tools and resources.  Since its launch in FY2017, CFPB's “Your Money, Your Goals” paper and PDF-based toolkit has been downloaded more than 100,000 times.  The subsequent release of companion paper book and pamphlet bundles (in FY17 and 18) that focus on these same issues has been requested more than 325,000 times.
+The Consumer Financial Protection Bureau (CFPB) was established a single point of accountability in the federal government for consumer financial protection that was previously shared by seven federal agencies.  One of their goals is to promote financial education.  In FY2017, CFPB launched the “Your Money, Your Goals” initiative in order to support consumers as they analyze their financial situation and improve their credit history.  This paper and PDF-based toolkit has been downloaded more than 100,000 times from the CFPB website.  The subsequent release of companion paper book and pamphlet bundles (in FY2017 and 2018) that focuses on these same issues has been requested more than 325,000 times.
 
-CFPB has contracted Raft, LLC to re-envision their current tools as cost-effective, accessible, “mobile-first” digital tools.  We have begun with the highest priority tools, those that encourage consumers to improve their monthly cashflow.
+CFPB has contracted our company, Raft, LLC to re-envision their current paper-based tools as cost-effective, accessible, “mobile-first” digital tools.  We have begun with the highest priority tools, those that encourage consumers to improve their monthly cashflow.
 
 We are developing these tools using the best practices of Lean and Agile development, always focusing on the user and what their needs are.  
 
 ## Approach
-
-We believe strongly in full collaboration with the client.  We understand that there is an always an existing infrastructure, methods and guidelines that we need to work with.  
+We believe strongly in full collaboration with the client.  We understand that there is an always an existing infrastructure, methods and guidelines that we need to work with.  To promote this belief, we approach all projects with a collaborative mindset.
 
 ### Initial start up of project:
  - _Shared Understandings_:  Plan initial meetings with all internal stakeholder organizations to make sure we develop a shared understanding of what structures and assets are in existence.
