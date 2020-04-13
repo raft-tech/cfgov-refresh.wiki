@@ -1,9 +1,6 @@
 
-## Background Information
-Raft LLC (formerly known as HealthStar Informatics) aims to develop a modular grants management system that will improve operational efficiency, planning, and reporting. Modular grants system will provide an overview of all operations functions via a dashboard and address more complex needs including increased ease of use for all users including grantees, grant specialists, program teams; wholistic budget tracking; enhanced collaboration amongst project teams, planning capabilities for grantmaking scenario; better reporting, compliance and monitoring support, and robust data security and backups. The existing grant system is complex and disjointed, and as result, presents a challenge for both the grantee and grantor to request and manage grants and meet broader compliance needs.
 
-## Project Challenge
-Given that the current grant management process consists of using several legacy systems that provide non-comprehensive view of the ongoing grants, how might we enhance and expand the system to enable all the system users to improve management of all the moving parts and foster collaboration, so users can benefit from the value of accessing the data in real-time and cross-referencing datasets for informed decision making.
+
 
 ## Learning Goals
 The objective of this research has four overarching goals:
