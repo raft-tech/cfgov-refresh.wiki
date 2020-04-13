@@ -1,27 +1,13 @@
-
-
-High-level principles to guide the design and decision-making process. Link to Mural board.
-
-## Helpful
-Make it easy to complete, search, view, report, and export the data.
-Do the math for them
-Make it hard to make mistakes
-Check the inputs and indicate potential issues.
-
-## Unified
-Be consistent and draw the same information regardless of the system being queired.
-Organize related information together
-## User-friendly
-Creates a user experience that feels manageable and painless.
-Give guidance that is clear, helpful, and actionable.
-Follow an intuitive workflow
-
-## Informative
-Be clear about what is expected.
-Remain conscious of the cognitive load placed on the user, and how much the user is able to absorb.
-Only ask for what’s necessary
-Share specific examples
-
-## Individualized
-Deliver information efficiently, using the optimal format.
-When possible, individualize content to a users’ particular situation.
+We believe strongly in Don Norman's _Principles of Interaction Design_ as described in his landmark book on design, **The Design of Everyday Things**.  We strive to keep these principles in mind with every web application we build.  Here are a couple of reminders.
+1. Visibility
+The more visible an element is, the more likely users will know about them and how to use them,.
+2. Feedback
+Make it clear to the user what action has been taken and what has been accomplished.
+3. Constraints
+Limit the range of interaction possibilities for the user so they are guided naturally to the next appropriate action.
+4. Mapping
+Offer a clear relationship between controls or elements and what happens in the real world when the user interacts with them.
+5. Consistency
+Offer the user similar elements the fire similar operations and achieve similar tasks.
+6. Affordance
+Give the user a clue as to what the element will do when they interact with it
