@@ -1,3 +1,6 @@
-Design
+### Research
+- User Research
+- Personas
+### Design
 
-Development
+### Development
