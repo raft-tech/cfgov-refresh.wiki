@@ -1,5 +1,9 @@
 ## Hanna Hougton
-Demographic:female, 46
+```My husband passed away last year and I am embarrassed about the state of our finances.```
+
+### Demographics/ethnographics
+* female 
+* 46
 * stay-at-home mom
 * two kids
 * finance novice
@@ -9,15 +13,13 @@ Hanna has been married for the past 20 years. Just recently, her husband passed 
 
 
 ### Goals
-* Understand how many bills I have a month
-* where I can cut back Gain confidence and some form of financial 
-literacy 
-* Create a one income budget that will allow me 
-to provide for my children 
+* Understand how many bills I have a month and where I can cut back 
+* Gain confidence and some form of financial literacy 
+* Create a one income budget that will allow me to provide for my children 
 
 ### Frustrations
-* Most financial advice seems geared towards 
-the young or the retired. What about people like me? I'm ashamed to admit I left all the finances to my husband and I don't want anyone to know how out of control I feel. 
+* Most financial advice seems geared towards the young or the retired. What about people like me? 
+* I'm ashamed to admit I left all the finances to my husband and I don't want anyone to know how out of control I feel. 
 
 
 
