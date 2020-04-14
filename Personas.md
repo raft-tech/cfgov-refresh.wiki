@@ -11,7 +11,6 @@
 ### Bio
 Hanna has been married for the past 20 years. Just recently, her husband passed away leaving her in charge of the family finances for the first time in her life. Previously a stay at home mom, she is now looking for a full time job that will provide stability for herself and her children. 
 
-
 ### Goals
 * Understand how many bills I have a month and where I can cut back 
 * Gain confidence and some form of financial literacy 
@@ -24,18 +23,32 @@ Hanna has been married for the past 20 years. Just recently, her husband passed 
 
 
 
-## Kate: Leader
-Is a Program Officer/Director. She is in charge of direction, planning, and evaluating long term strategic initiatives and the overall budget.
+## Mitchell Woodrum
+``` I live paycheck to paycheck and the stress is exhausting.```
 
-### Behavior
-Collaborator; relies on her team to provide her with data points to make decisions. Leads with data and keeps abreast of latest news in grants management.
+### Demographics/ethnographics
+* male
+* 27
+* works full time
+* no kids
+* has roommate
+
+### Bio
+Recently graduated with a degree in Elementary Education, Mitchell's current goal is to pay off his student loans. Occasionally he will have an extra 100 dollars per month to add to his minimum payment, but it's not consistent. Mitchell already feels as though he's stretched to the limit with his finances and is barely scraping by each month. He feels overwhelmed and doesn't know where to start. 
+
+
+### Goals
+* Learn about any financial benefits or discounts that are available to teachers.
+* Save a 500 dollar emergency fund .
+* Pay off student loan debt 
+
 
 ### Frustrations
-* Cannot quickly, effectively, or real-time pull data to inform learning and design of funding strategies and programs 
-* Any ad hoc reporting takes resources and staff time to generate 
-* No real-time update of the overall budget and no way to tie the funds spent with the actual impact of the grant * Cumbersome to assess performance of staff on managing grant portfolios 
-* Unable to keep up with research funding landscape due low data visibility 
-* Unable to get a holistic view of the grant lifecycle to drive improvements
+* I don't feel like conventional financial wisdom applies to me. 
+* I make "too much" to qualify for government assistance but I feel like I'm barely paying my bills each month. 
+* My finances are already stretched thin, so advice like cutting out restaurant food and coffee don't apply to my situation. 
+
+
 
 ### Technology adoption:
 Innovator 
