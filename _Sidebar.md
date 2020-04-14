@@ -8,6 +8,7 @@
 
 ### [Development](https://github.com/raft-tech/cfgov-refresh/wiki/Development-Overview)
 - My Money Calendar: Features and Functions
+   - [Week-based UI, touch friendly lists](https://github.com/raft-tech/cfgov-refresh/pull/9)
    - [Strategies Engine](https://github.com/raft-tech/cfgov-refresh/pull/10)
 - [Deploying to Staging Server](https://github.com/raft-tech/cfgov-refresh/wiki/Deploying-Branches-to-Heroku-%5BWIP%5D)
 - [Development Workflow](https://github.com/raft-tech/cfgov-refresh/wiki/Git-Workflow-%5BWIP%5D)
