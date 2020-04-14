@@ -50,22 +50,3 @@ Recently graduated with a degree in Elementary Education, Mitchell's current goa
 
 
 
-### Technology adoption:
-Innovator 
-* Early Adopter and will provide necessary resources to get the right solution 
-* Works on laptop, tablet, and phone
-
-### Key Attributes:
-High-pressure position • Resilient • Driver of cultural change and increasing transparency • Focused on using technology solutions to improve processes and lifecycle
-
-### Job Context:
-* Provides the strategic vision and champions work being done to seek more funding • Responsible for overall grant life cycle and budgets • Has autonomy but a high-pressured job
-
-### Goals:
-* She wants to measure the impact of strategic initiatives over term of grants by program focus areas to inform future funding decisions. 
-* Would to think beyond grants management by using a solution that would not only support the administrative side of grants management, but also allow program staff to document the history of their relationship with grantees and assess the performance and results of their grants and track how relationships with grantee organizations evolve over time. • Use real-time data to plan and forecast for the portfolio • Wants to have a one-stop shop for all financial information and data that program staff uses to manage their grants, program expenses, and contracts • Improve organization’s data and knowledge management practices
-* Dashboard that can provide the portfolio health, summary and show assigned tasks 
-* Search, filter, and ad hoc report creating capability 
-* Platform that houses all the info at one place or can pull information into a centralized dataset to enable cross-referencing of grant making, program management, financial data sets to inform strategic decisions 
-* Platform that facilitates easy onboarding to allow new staff joining the foundation to get easy access to historical, current, and forecast data to facilitate their onboarding
-
