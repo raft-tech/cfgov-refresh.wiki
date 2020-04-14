@@ -3,7 +3,7 @@
 - [Personas](https://github.com/raft-tech/cfgov-refresh/wiki/Personas)
 - [Customer Journeys](https://github.com/raft-tech/cfgov-refresh/wiki/Customer-Journeys)
 ### [Design](https://github.com/raft-tech/cfgov-refresh/wiki/Design-Overview)
-- [Style Guide](https://github.com/raft-tech/cfgov-refresh/wiki/Content-Strategy-and-Style-Guide)
+- [Content Strategy](https://github.com/raft-tech/cfgov-refresh/wiki/Content-Strategy-and-Style-Guide)
 - [Style Guide](https://github.com/raft-tech/cfgov-refresh/wiki/Content-Strategy-and-Style-Guide)
 
 ### [Development](https://github.com/raft-tech/cfgov-refresh/wiki/Development-Overview)
