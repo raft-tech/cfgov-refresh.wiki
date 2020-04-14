@@ -1,7 +1,7 @@
 ### [Research](https://github.com/raft-tech/cfgov-refresh/wiki/Research-Plan)
 - [User Research](https://github.com/raft-tech/cfgov-refresh/wiki/User-Research)
 - [Personas](https://github.com/raft-tech/cfgov-refresh/wiki/Personas)
-- User flow
+- [Customer Journeys](https://github.com/raft-tech/cfgov-refresh/wiki/Customer-Journeys)
 ### [Design](https://github.com/raft-tech/cfgov-refresh/wiki/Design-Overview)
 - [Raft adapted design principles](https://github.com/raft-tech/cfgov-refresh/wiki/Raft's-Adapted-Design-Principles)
 - [Content Strategy and Style Guide](https://github.com/raft-tech/cfgov-refresh/wiki/Content-Strategy-and-Style-Guide)
@@ -12,5 +12,6 @@
 - [Recreating your local db](https://github.com/raft-tech/cfgov-refresh/wiki/Re-creating-your-local-DB/_edit)
 
 ### [Testing](https://github.com/raft-tech/cfgov-refresh/wiki/Testing-Overview)
+- User flows
 ### [Deployment](https://github.com/raft-tech/cfgov-refresh/wiki/Deployment-Overview)
 ### Key Documents
