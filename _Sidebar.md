@@ -7,12 +7,13 @@
 - [Content Strategy and Style Guide](https://github.com/raft-tech/cfgov-refresh/wiki/Content-Strategy-and-Style-Guide)
 
 ### [Development](https://github.com/raft-tech/cfgov-refresh/wiki/Development-Overview)
-- My Money Calendar: Features and Functions
-   - [Week-based UI, touch friendly lists](https://github.com/raft-tech/cfgov-refresh/pull/9)
-   - [Strategies Engine](https://github.com/raft-tech/cfgov-refresh/pull/10)
-- [Deploying to Staging Server](https://github.com/raft-tech/cfgov-refresh/wiki/Deploying-Branches-to-Heroku-%5BWIP%5D)
-- [Development Workflow](https://github.com/raft-tech/cfgov-refresh/wiki/Git-Workflow-%5BWIP%5D)
-- [Recreating your local db](https://github.com/raft-tech/cfgov-refresh/wiki/Re-creating-your-local-DB/_edit)
+- My Money Calendar
+   - [Event forms](https://github.com/raft-tech/cfgov-refresh/pull/6)
+   - [Week-based UI](https://github.com/raft-tech/cfgov-refresh/pull/9)
+   - [Strategies](https://github.com/raft-tech/cfgov-refresh/pull/10)
+- [Deploying to Internal Staging](https://github.com/raft-tech/cfgov-refresh/wiki/Deploying-Branches-to-Heroku-%5BWIP%5D)
+- [Workflow](https://github.com/raft-tech/cfgov-refresh/wiki/Git-Workflow-%5BWIP%5D)
+- [Recreating locally](https://github.com/raft-tech/cfgov-refresh/wiki/Re-creating-your-local-DB/_edit)
 
 ### [Testing](https://github.com/raft-tech/cfgov-refresh/wiki/Testing-Overview)
 - User flows
