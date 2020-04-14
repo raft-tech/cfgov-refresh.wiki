@@ -2,6 +2,8 @@
 - [User Research](https://github.com/raft-tech/cfgov-refresh/wiki/User-Research)
 - [Personas](https://github.com/raft-tech/cfgov-refresh/wiki/Personas)
 - [Customer Journeys](https://github.com/raft-tech/cfgov-refresh/wiki/Customer-Journeys)
+   - MMC - Hannah Houghton
+   - MMC - Mitchell Woodrum
 ### [Design](https://github.com/raft-tech/cfgov-refresh/wiki/Design-Overview)
 - [Content Strategy](https://github.com/raft-tech/cfgov-refresh/wiki/Content-Strategy-and-Style-Guide)
 - [Style Guide](https://github.com/raft-tech/cfgov-refresh/wiki/Content-Strategy-and-Style-Guide)
