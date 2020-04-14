@@ -6,8 +6,7 @@
    - [MMC: Mitchell Woodrum](https://gorafttech.sharepoint.com/sites/ExternalProjects/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FExternalProjects%2FShared%20Documents%2FCFPB%2FDigital%20Money%20Tools%2FUser%20Research%2Fmichell%2Dwoodrum%2Epdf&parent=%2Fsites%2FExternalProjects%2FShared%20Documents%2FCFPB%2FDigital%20Money%20Tools%2FUser%20Research)
 ### [Design](https://github.com/raft-tech/cfgov-refresh/wiki/Design-Overview)
 - [Content Strategy](https://github.com/raft-tech/cfgov-refresh/wiki/Content-Strategy-and-Style-Guide)
-- [Style Guide](https://github.com/raft-tech/cfgov-refresh/wiki/Content-Strategy-and-Style-Guide)
-
+- [YMYG Style Guide](https://gorafttech.sharepoint.com/:w:/r/sites/ExternalProjects/_layouts/15/Doc.aspx?sourcedoc=%7B85172ED8-697C-4150-B1DB-A48E1BCADDEA%7D&file=YMYG%20Editorial%20Style%20Guide.docx&action=default&mobileredirect=true)
 ### [Development](https://github.com/raft-tech/cfgov-refresh/wiki/Development-Overview)
 - My Money Calendar
    - [Event forms](https://github.com/raft-tech/cfgov-refresh/pull/6)
