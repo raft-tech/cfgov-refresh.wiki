@@ -2,7 +2,7 @@
 - [User Research](https://github.com/raft-tech/cfgov-refresh/wiki/User-Research)
 - [Personas](https://github.com/raft-tech/cfgov-refresh/wiki/Personas)
 - [Customer Journeys](https://github.com/raft-tech/cfgov-refresh/wiki/Customer-Journeys)
-   - MMC - Hannah Houghton
+   - [MMC: Hannah Houghton](https://gorafttech.sharepoint.com/sites/ExternalProjects/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FExternalProjects%2FShared%20Documents%2FCFPB%2FDigital%20Money%20Tools%2FUser%20Research%2Fhannah%2Dhoughton%2Epdf&parent=%2Fsites%2FExternalProjects%2FShared%20Documents%2FCFPB%2FDigital%20Money%20Tools%2FUser%20Research)
    - MMC - Mitchell Woodrum
 ### [Design](https://github.com/raft-tech/cfgov-refresh/wiki/Design-Overview)
 - [Content Strategy](https://github.com/raft-tech/cfgov-refresh/wiki/Content-Strategy-and-Style-Guide)
