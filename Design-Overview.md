@@ -12,6 +12,6 @@ Raft has expanded on these principles as we have seen what has been important to
 
 * _Individualized_: Deliver information efficiently, using the optimal format. When possible, individualize content to a users’ particular situation.
 
-* _Plain talk: Plain talk goes to accessibility.  We want all users to understand the meaning and guidance that our apps provide.  
+* _Plain talk_: Plain talk goes to accessibility.  We want all users to understand the meaning and guidance that our apps provide.  
 
-* _Trustworthy: It is important for a user to have confidence in the product and the reason behind the product.  This is conveyed in many design elements, the font chosen, iconography and content.
+* _Trustworthy_: It is important for a user to have confidence in the product and the reason behind the product.  This is conveyed in many design elements, the font chosen, iconography and content.
