@@ -3,8 +3,8 @@
 - [Personas](https://github.com/raft-tech/cfgov-refresh/wiki/Personas)
 - [Customer Journeys](https://github.com/raft-tech/cfgov-refresh/wiki/Customer-Journeys)
 ### [Design](https://github.com/raft-tech/cfgov-refresh/wiki/Design-Overview)
-- [Raft adapted design principles](https://github.com/raft-tech/cfgov-refresh/wiki/Raft's-Adapted-Design-Principles)
-- [Content Strategy and Style Guide](https://github.com/raft-tech/cfgov-refresh/wiki/Content-Strategy-and-Style-Guide)
+- [Style Guide](https://github.com/raft-tech/cfgov-refresh/wiki/Content-Strategy-and-Style-Guide)
+- [Style Guide](https://github.com/raft-tech/cfgov-refresh/wiki/Content-Strategy-and-Style-Guide)
 
 ### [Development](https://github.com/raft-tech/cfgov-refresh/wiki/Development-Overview)
 - My Money Calendar
