@@ -1,6 +1,6 @@
-Raft, LLC takes as its Design ethos the most established principles and integrates our own creativity.  We believe strongly in Don Norman's _[Principles of Interaction Design](https://github.com/raft-tech/cfgov-refresh/wiki/Don-Norman's-Principles)_ as described in his landmark book on design, **The Design of Everyday Things**.  We have listed them below.  
+Raft, LLC takes as its Design ethos the most established principles and integrates our own creativity.  We believe strongly in Don Norman's _[Principles of Interaction Design](https://github.com/raft-tech/cfgov-refresh/wiki/Don-Norman's-Principles)_ as described in his landmark book on design, **The Design of Everyday Things**.  
 
-Raft has expanded on these principles as we have seen what has been important to our clients.Link to Mural board.
+Below are high-level design principles derived from user research to guide the design and decision-making process.
 
 * _Helpful_: Make it easy to complete, search, view, report, and export the data. Do the math for them Make it hard to make mistakes Check the inputs and indicate potential issues.
 
