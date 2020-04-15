@@ -4,7 +4,8 @@
 - [Customer Journeys](https://github.com/raft-tech/cfgov-refresh/wiki/Customer-Journeys)
    - [MMC: Hannah Houghton](https://gorafttech.sharepoint.com/sites/ExternalProjects/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FExternalProjects%2FShared%20Documents%2FCFPB%2FDigital%20Money%20Tools%2FUser%20Research%2Fhannah%2Dhoughton%2Epdf&parent=%2Fsites%2FExternalProjects%2FShared%20Documents%2FCFPB%2FDigital%20Money%20Tools%2FUser%20Research)
    - [MMC: Mitchell Woodrum](https://gorafttech.sharepoint.com/sites/ExternalProjects/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FExternalProjects%2FShared%20Documents%2FCFPB%2FDigital%20Money%20Tools%2FUser%20Research%2Fmichell%2Dwoodrum%2Epdf&parent=%2Fsites%2FExternalProjects%2FShared%20Documents%2FCFPB%2FDigital%20Money%20Tools%2FUser%20Research)
-### [Design](https://github.com/raft-tech/cfgov-refresh/wiki/Design-Overview)
+### Design
+- [Overview](https://github.com/raft-tech/cfgov-refresh/wiki/Design-Overview)
 - [CFPB Editorial Guide (Draft)](https://gorafttech.sharepoint.com/:w:/r/sites/ExternalProjects/_layouts/15/Doc.aspx?sourcedoc=%7BA7972E60-F4A6-4C3B-81C1-C0DC9302854B%7D&file=20180502_Editorial.Style.Guidelines.kad.docx&action=default&mobileredirect=true)
 - [YMYG Style Guide](https://gorafttech.sharepoint.com/:w:/r/sites/ExternalProjects/_layouts/15/Doc.aspx?sourcedoc=%7B85172ED8-697C-4150-B1DB-A48E1BCADDEA%7D&file=YMYG%20Editorial%20Style%20Guide.docx&action=default&mobileredirect=true)
 ### [Development](https://github.com/raft-tech/cfgov-refresh/wiki/Development-Overview)
