@@ -1,4 +1,5 @@
-### [Research](https://github.com/raft-tech/cfgov-refresh/wiki/Research-Plan)
+### Research
+- Overview
 - [User Research](https://github.com/raft-tech/cfgov-refresh/wiki/User-Research)
 - [Personas](https://github.com/raft-tech/cfgov-refresh/wiki/Personas)
 - [Customer Journeys](https://github.com/raft-tech/cfgov-refresh/wiki/Customer-Journeys)
