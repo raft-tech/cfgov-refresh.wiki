@@ -25,7 +25,7 @@ Create content that is clear, direct, and errs on the side of explaining what to
 - [Active voice](#Active-voice)
 - [Capitalization](#Capitalization)
 - [Conscious guide](#Concious-Guide)
-- Names
+- [Names](#Names)
 - [Numbers](#Numbers)
 - [Punctuation](#Punctuation)
 <br />
@@ -56,6 +56,12 @@ Using active voice in your writing means that the subject of the sentence comes 
 ## Notifications 
 * Include summary of what's happened as well as instructions or messages about what to do next
 * All messages have an action associated with it. 
+<br />
+<br />
+
+## Names
+* For the first reference, use the person's full name.
+* On the second reference, just use the person's last name.  Do not include titles like Mr., Mrs., Dr. or Ms.
 <br />
 <br />
 
