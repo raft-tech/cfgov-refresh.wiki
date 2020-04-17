@@ -1,74 +1,43 @@
-# Raft Style Guide Overview
+# Raft Content Guide Overview
 
-Develop content that is clear, direct, and errs on the side of explaining what to do in each section rather than assuming the end user already knows. While the users understand the process and the underlying subject matter, they may not understand how to submit, award, monitor, review, and track grants using this interface.
+## Introduction
+Follow the [AP Stylebook](https://www.apstylebook.com/) unless otherwise noted here.
 
-Always remember that this app is elaborate and information-dense. If you find yourself with an unwieldy sentence, consider whether it might be better divided into two sentences. Keep paragraphs tightly focused on a single idea or theme.
+## Philosophy
+Create content that is clear, direct, and errs on the side of explaining what to do in each section rather than assuming the end user already knows. 
 
 - Keep the focus on user needs.
-- Keep the language positive and take advantage of specific examples.
+- Be concise and keep the language positive.
 - Draft, test, gather feedback, and keep refining.
-- Start small and iterate.
+- Make the content web-friendly.
+- Use plain language.
+- Avoid duplication.
 - Be honest.
 
-<br />
-<br />
-<br />
+## Voice
+- Friendly and welcoming but not too casual
+- Authoritative but not patronizing
+- Helpful but not overbearing throughout each section.
+- Precise (regarding language choices) but not overly academic
 
-***
-
-## Reference Table
-
+## Style Guidelines
 - [Abbreviations and acronyms](#Acronyms-and-abbreviations)
-- Active voice
+- [Active voice](#Active-voice)
 - [Capitalization](#Capitalization)
-- Inclusive language
+- [Conscious guide](#Concious-Guide)
 - Names
 - [Numbers](#Numbers)
-- Punctuation
-- Specific words and phrases
-- [Voice and tone](#Voice-and-Tone)
-<br />
-<br />
+- [Punctuation](#Punctuation)
 <br />
 
-
-## Voice and Tone
-- Friendly and welcoming but not too casual
-> Opt for direct language that assumes a level of subject matter expertise and is not overtly personal
-- Authoritative but not patronizing
-> Ensure the instructions & help text guide advises the user on what we need in each section
-- Helpful but not overbearing
-> Users are familiar with CGMS, so we use direct language that helps the user understand what's expected throughout each section.
-- Precise (regarding language choices) but not overly academic
-> Use examples where appropriate. Don't be afraid to avoid brevity when necessary to explain what's required.
-<br />
-<br />
-<br />
-
-## Style Guide Overview
-
-
-
-***
-
-## Content Strategy Principles
-
-
-- Address the user
-- Avoid duplication
-- Be concise
-- Use plain language
-- Structure the content
-- Keep refining
-- Giving and receiving feedback
-- Make content web-friendly
-<br />
-<br />
-<br />
 ## Acronyms and abbreviations
 * Spell out abbreviations on the first mention. Prepare a list of Acronyms
 * If an abbreviation is used only once or twice on a page, or if what is abbreviated is very short, avoid using it.
 <br />
+<br />
+
+## Active Voice
+Using active voice in your writing means that the subject of the sentence comes first and performs the action that the rest of the sentence describes. ... This makes your writing much easier to understand, which is why good writers prefer the active voice.
 <br />
 <br />
 
@@ -77,19 +46,16 @@ Always remember that this app is elaborate and information-dense. If you find yo
 * Capitalize proper nouns, but do not capitalize personal titles unless they precede a name.
 <br />
 <br />
-<br />
 
 ## Conscious Guide
 * Avoid using gendered pronouns (use they instead). Use the public, users, people, or folks instead of citizens (wherever possible); not all folks who use government services or engage with federal agencies are U.S. citizens, and it’s important to acknowledge this fact.
 * Avoid age-related descriptions of folks unless they’re absolutely necessary to the content. And, in cases where age descriptors are necessary, using older person instead of elderly or senior.
 <br />
 <br />
-<br />
 
 ## Notifications 
 * Include summary of what's happened as well as instructions or messages about what to do next
 * All messages have an action associated with it. 
-<br />
 <br />
 <br />
 
@@ -99,4 +65,8 @@ Always remember that this app is elaborate and information-dense. If you find yo
 * Use the `%` sign instead of spelling out percent.
 <br />
 <br />
-<br />
+
+## Punctuation
+* Use the oxford comma.
+* Add a single space after each period.
+* Avoid using ampersands except in Downloads & Documentation.
