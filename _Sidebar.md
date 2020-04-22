@@ -17,6 +17,8 @@
    - [Event forms](https://github.com/raft-tech/cfgov-refresh/pull/6)
    - [Week-based UI](https://github.com/raft-tech/cfgov-refresh/pull/9)
    - [Strategies](https://github.com/raft-tech/cfgov-refresh/pull/10)
+   - Developer Tools
+     - [Console Logger](https://github.com/raft-tech/cfgov-refresh/wiki/Console-Logging-Module)
 - Technical
    - [Deploying to Internal Staging](https://github.com/raft-tech/cfgov-refresh/wiki/Deploying-Branches-to-Heroku-%5BWIP%5D)
    - [Workflow](https://github.com/raft-tech/cfgov-refresh/wiki/Git-Workflow-%5BWIP%5D)
