@@ -17,9 +17,10 @@
    - [Event forms](https://github.com/raft-tech/cfgov-refresh/pull/6)
    - [Week-based UI](https://github.com/raft-tech/cfgov-refresh/pull/9)
    - [Strategies](https://github.com/raft-tech/cfgov-refresh/pull/10)
-- [Deploying to Internal Staging](https://github.com/raft-tech/cfgov-refresh/wiki/Deploying-Branches-to-Heroku-%5BWIP%5D)
-- [Workflow](https://github.com/raft-tech/cfgov-refresh/wiki/Git-Workflow-%5BWIP%5D)
-- [Recreating locally](https://github.com/raft-tech/cfgov-refresh/wiki/Re-creating-your-local-DB/_edit)
+- Technical
+   - [Deploying to Internal Staging](https://github.com/raft-tech/cfgov-refresh/wiki/Deploying-Branches-to-Heroku-%5BWIP%5D)
+   - [Workflow](https://github.com/raft-tech/cfgov-refresh/wiki/Git-Workflow-%5BWIP%5D)
+   - [Recreating locally](https://github.com/raft-tech/cfgov-refresh/wiki/Re-creating-your-local-DB/_edit)
 
 ### Testing
 - [Overview](https://github.com/raft-tech/cfgov-refresh/wiki/Testing-Overview)
