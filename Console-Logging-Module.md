@@ -5,7 +5,7 @@ My Money Calendar has a custom logger module that wraps the `console` API. It do
 
 It uses `localStorage` in order to remember which message groups are enabled/disabled across page refreshes.
 
-__insert screenshot here__
+![logger screenshot](images/logger-screenshot.png)
 
 ## API
 
