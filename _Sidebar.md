@@ -50,6 +50,7 @@
   - [Workflow](https://github.com/raft-tech/cfgov-refresh/wiki/Git-Workflow-%5BWIP%5D)
   - [Recreating locally](https://github.com/raft-tech/cfgov-refresh/wiki/Re-creating-your-local-DB/_edit)
   - [Seeding the IDB DB](https://github.com/raft-tech/cfgov-refresh/wiki/Seeding-the-IDB-Database)
+  - [Random Notes on Running in Dev Mode-MM](https://gorafttech.sharepoint.com/:w:/r/sites/ExternalProjects/_layouts/15/Doc.aspx?sourcedoc=%7BB1AF9D99-2DF5-47D3-8E34-8AF1FB7AD924%7D&file=Git%20Workflow.docx&action=default&mobileredirect=true)
 
 #### QA
 
