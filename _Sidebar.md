@@ -5,21 +5,26 @@
    - Enhancement (integration with other phone features)
 ## Process
 ### Research Sprints
-- Overview
+- [Overview](https://github.com/raft-tech/cfgov-refresh/wiki/Research-Sprints)
 - Outcome
-   - User personas
-   - Design principles
+   - [User personas](https://github.com/raft-tech/cfgov-refresh/wiki/Personas)
+   - [Customer Journeys](https://github.com/raft-tech/cfgov-refresh/wiki/Customer-Journeys)
+      - [MMC: Hannah Houghton](https://gorafttech.sharepoint.com/sites/ExternalProjects/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FExternalProjects%2FShared%20Documents%2FCFPB%2FDigital%20Money%20Tools%2FUser%20Research%2Fhannah%2Dhoughton%2Epdf&parent=%2Fsites%2FExternalProjects%2FShared%20Documents%2FCFPB%2FDigital%20Money%20Tools%2FUser%20Research)
+      - [MMC: Mitchell Woodrum](https://gorafttech.sharepoint.com/sites/ExternalProjects/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FExternalProjects%2FShared%20Documents%2FCFPB%2FDigital%20Money%20Tools%2FUser%20Research%2Fmichell%2Dwoodrum%2Epdf&parent=%2Fsites%2FExternalProjects%2FShared%20Documents%2FCFPB%2FDigital%20Money%20Tools%2FUser%20Research)
+   - [Design Principles](https://github.com/raft-tech/cfgov-refresh/wiki/Design-Overview)
+   - [Content and Style Guide](https://github.com/raft-tech/cfgov-refresh/wiki/Content-Strategy-and-Style-Guide)
    - Content guide
    - Style guide
 - [User Research](https://github.com/raft-tech/cfgov-refresh/wiki/User-Research)
 
 ### Design Sprints
-- [Design Principles](https://github.com/raft-tech/cfgov-refresh/wiki/Design-Overview)
-- [Personas](https://github.com/raft-tech/cfgov-refresh/wiki/Personas)
-- [Customer Journeys](https://github.com/raft-tech/cfgov-refresh/wiki/Customer-Journeys)
-   - [MMC: Hannah Houghton](https://gorafttech.sharepoint.com/sites/ExternalProjects/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FExternalProjects%2FShared%20Documents%2FCFPB%2FDigital%20Money%20Tools%2FUser%20Research%2Fhannah%2Dhoughton%2Epdf&parent=%2Fsites%2FExternalProjects%2FShared%20Documents%2FCFPB%2FDigital%20Money%20Tools%2FUser%20Research)
-   - [MMC: Mitchell Woodrum](https://gorafttech.sharepoint.com/sites/ExternalProjects/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FExternalProjects%2FShared%20Documents%2FCFPB%2FDigital%20Money%20Tools%2FUser%20Research%2Fmichell%2Dwoodrum%2Epdf&parent=%2Fsites%2FExternalProjects%2FShared%20Documents%2FCFPB%2FDigital%20Money%20Tools%2FUser%20Research)
-- [Content and Style Guide](https://github.com/raft-tech/cfgov-refresh/wiki/Content-Strategy-and-Style-Guide)
+- Concept modeling (wizard vs calculator approach)
+- Design studio
+- User flow
+- Low-fi prototypes
+- Accessibility
+- Testing after each round of prototypes
+
 - [CFPB Editorial Guide (Draft)](https://gorafttech.sharepoint.com/:w:/r/sites/ExternalProjects/_layouts/15/Doc.aspx?sourcedoc=%7BA7972E60-F4A6-4C3B-81C1-C0DC9302854B%7D&file=20180502_Editorial.Style.Guidelines.kad.docx&action=default&mobileredirect=true)
 - [YMYG Style Guide](https://gorafttech.sharepoint.com/:w:/r/sites/ExternalProjects/_layouts/15/Doc.aspx?sourcedoc=%7B85172ED8-697C-4150-B1DB-A48E1BCADDEA%7D&file=YMYG%20Editorial%20Style%20Guide.docx&action=default&mobileredirect=true)
 ### Development Sprints
@@ -40,6 +45,20 @@
 - [Overview](https://github.com/raft-tech/cfgov-refresh/wiki/Testing-Overview)
 - User flows
 - [MMC: Round 1 Usability Testing Plan](https://gorafttech.sharepoint.com/:w:/r/sites/ExternalProjects/_layouts/15/Doc.aspx?sourcedoc=%7BBADEE96F-F554-4BA2-997A-17E096040756%7D&file=myMoneyCalendar_ExternalUsabilityTesting_Round1.docx&action=default&mobileredirect=true)
-### Deployment
+
+### User Research
+- (Focus on UX improvements based on usability testing)
+- (screen shots)
+### Working in Github
+- Adding issues
+- Pull requests
+### Tools we used
+- Communication
+- Figma
+- Mural
+- One Drive
+### Project cadence
+
+### Deployment (should we keep this?)
 - [Overview](https://github.com/raft-tech/cfgov-refresh/wiki/Deployment-Overview)
 ### Key Documents
