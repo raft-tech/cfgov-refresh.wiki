@@ -1,4 +1,4 @@
-CFPB is constantly updating the master branch of their upstream cfgov-refresh repo. I (Mike Green) have been regularly updating Raft's fork with the latest changes from upstream once a week on Mondays. I generally also get us in sync with upstream whenever I'm about to submit a PR. This is the procedure I've been following:
+CFPB is constantly updating the master branch of their upstream cfgov-refresh repo. I (Mike Green) have been regularly updating Raft's fork with the latest changes from  (CFPB) upstream once a week on Mondays. I generally also get us in sync with (CFPB) upstream whenever I'm about to submit an internal PR. This is the procedure I've been following:
 
 ## First-time Setup
 
