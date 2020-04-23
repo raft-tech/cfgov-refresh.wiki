@@ -1,10 +1,10 @@
-## Project Kickoff Workshops
+### Project Kickoff Workshops
 - maybe PWAs
 - Outcome = research plan, roadmap with phases - with MVP as first phase
    - MVP (generally define - can input expenses see strategies
    - Enhancement (integration with other phone features)
-## Process
-### Research Sprints
+### Process
+#### Research Sprints
 - [Overview](https://github.com/raft-tech/cfgov-refresh/wiki/Research-Sprints)
 - Outcome
    - [User personas](https://github.com/raft-tech/cfgov-refresh/wiki/Personas)
@@ -17,7 +17,7 @@
    - Style guide
 - [User Research](https://github.com/raft-tech/cfgov-refresh/wiki/User-Research)
 
-### Design Sprints
+#### Design Sprints
     - Concept modeling (wizard vs calculator approach)
     - Design studio
     - User flow
