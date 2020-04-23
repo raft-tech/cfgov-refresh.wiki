@@ -1,6 +1,4 @@
-Any new issues is added to the product backlog and discussed in sprint planning meeting whether to be included
-User Story Description
-Acceptance Criteria [list of all items that need to completed for the issue]
+
 Including not limited to:
 
 #### Product Owner
