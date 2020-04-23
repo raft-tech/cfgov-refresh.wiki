@@ -53,7 +53,7 @@
 - Adding issues
 - Pull requests
 ### [Tools we used](https://github.com/raft-tech/cfgov-refresh/wiki/Tools-Used)
-### Project cadence
+### [Project cadence](https://github.com/raft-tech/cfgov-refresh/wiki/Project-cadence)
 
 ### Deployment (should we keep this?)
 - [Overview](https://github.com/raft-tech/cfgov-refresh/wiki/Deployment-Overview)
