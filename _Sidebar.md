@@ -51,7 +51,7 @@
 - (screen shots)
 ### Working in Github
 - Adding issues
-   - User Stories
+   - [User stories](https://github.com/raft-tech/cfgov-refresh/wiki/User-Story)
    - [Acceptance Criteria](https://github.com/raft-tech/cfgov-refresh/wiki/Acceptance-Criteria)
    - Definition of Done
 - Pull requests
