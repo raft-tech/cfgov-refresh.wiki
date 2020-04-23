@@ -49,6 +49,7 @@
   - [Deploying to Internal Staging](https://github.com/raft-tech/cfgov-refresh/wiki/Deploying-Branches-to-Heroku-%5BWIP%5D)
   - [Workflow](https://github.com/raft-tech/cfgov-refresh/wiki/Git-Workflow-%5BWIP%5D)
   - [Recreating locally](https://github.com/raft-tech/cfgov-refresh/wiki/Re-creating-your-local-DB/_edit)
+  - [Seeding the IDB DB](https://github.com/raft-tech/cfgov-refresh/wiki/Seeding-the-IDB-Database)
 
 #### QA
 
