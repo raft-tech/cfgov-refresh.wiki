@@ -43,6 +43,7 @@
   - [Keeping Current with Upstream](https://github.com/raft-tech/cfgov-refresh/wiki/Keeping-Current-with-Upstream)
   - Developer Tools
     - [Console Logger](https://github.com/raft-tech/cfgov-refresh/wiki/Console-Logging-Module)
+    - [Seeding the IDB Database](https://github.com/raft-tech/cfgov-refresh/wiki/Seeding-the-IDB-Database)
 - Technical
   - [Deploying to Internal Staging](https://github.com/raft-tech/cfgov-refresh/wiki/Deploying-Branches-to-Heroku-%5BWIP%5D)
   - [Workflow](https://github.com/raft-tech/cfgov-refresh/wiki/Git-Workflow-%5BWIP%5D)
