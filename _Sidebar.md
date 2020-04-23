@@ -45,6 +45,7 @@
     - [Console Logger](https://github.com/raft-tech/cfgov-refresh/wiki/Console-Logger-Module)
     - [Seeding the IDB Database](https://github.com/raft-tech/cfgov-refresh/wiki/Seeding-the-IDB-Database)
 - Technical
+  - [CFPB/MMT Structure/Process Overview](https://gorafttech.sharepoint.com/sites/ExternalProjects/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FExternalProjects%2FShared%20Documents%2FCFPB%2FDigital%20Money%20Tools%2FDevelopment%2FCFPB%5FMMT%20Structure%20and%20Process%20Overview%2Epdf&parent=%2Fsites%2FExternalProjects%2FShared%20Documents%2FCFPB%2FDigital%20Money%20Tools%2FDevelopment)
   - [Deploying to Internal Staging](https://github.com/raft-tech/cfgov-refresh/wiki/Deploying-Branches-to-Heroku-%5BWIP%5D)
   - [Workflow](https://github.com/raft-tech/cfgov-refresh/wiki/Git-Workflow-%5BWIP%5D)
   - [Recreating locally](https://github.com/raft-tech/cfgov-refresh/wiki/Re-creating-your-local-DB/_edit)
