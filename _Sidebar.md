@@ -1,8 +1,14 @@
-### Research
+## Project Kickoff Workshops
+- maybe PWAs
+- Outcome = research plan, roadmap with phases - with MVP as first phase
+   - MVP (generally define - can input expenses see strategies
+   - Enhancement (integration with other phone features)
+## Process
+### Research Sprints
 - Overview
 - [User Research](https://github.com/raft-tech/cfgov-refresh/wiki/User-Research)
 
-### Design Documentation
+### Design Sprints
 - [Design Principles](https://github.com/raft-tech/cfgov-refresh/wiki/Design-Overview)
 - [Personas](https://github.com/raft-tech/cfgov-refresh/wiki/Personas)
 - [Customer Journeys](https://github.com/raft-tech/cfgov-refresh/wiki/Customer-Journeys)
@@ -11,7 +17,7 @@
 - [Content and Style Guide](https://github.com/raft-tech/cfgov-refresh/wiki/Content-Strategy-and-Style-Guide)
 - [CFPB Editorial Guide (Draft)](https://gorafttech.sharepoint.com/:w:/r/sites/ExternalProjects/_layouts/15/Doc.aspx?sourcedoc=%7BA7972E60-F4A6-4C3B-81C1-C0DC9302854B%7D&file=20180502_Editorial.Style.Guidelines.kad.docx&action=default&mobileredirect=true)
 - [YMYG Style Guide](https://gorafttech.sharepoint.com/:w:/r/sites/ExternalProjects/_layouts/15/Doc.aspx?sourcedoc=%7B85172ED8-697C-4150-B1DB-A48E1BCADDEA%7D&file=YMYG%20Editorial%20Style%20Guide.docx&action=default&mobileredirect=true)
-### Development
+### Development Sprints
 - [Overview](https://github.com/raft-tech/cfgov-refresh/wiki/Development-Overview)
 - My Money Calendar
    - [Event forms](https://github.com/raft-tech/cfgov-refresh/pull/6)
@@ -23,8 +29,9 @@
    - [Deploying to Internal Staging](https://github.com/raft-tech/cfgov-refresh/wiki/Deploying-Branches-to-Heroku-%5BWIP%5D)
    - [Workflow](https://github.com/raft-tech/cfgov-refresh/wiki/Git-Workflow-%5BWIP%5D)
    - [Recreating locally](https://github.com/raft-tech/cfgov-refresh/wiki/Re-creating-your-local-DB/_edit)
+### QA
 
-### Testing
+### Usability Testing
 - [Overview](https://github.com/raft-tech/cfgov-refresh/wiki/Testing-Overview)
 - User flows
 - [MMC: Round 1 Usability Testing Plan](https://gorafttech.sharepoint.com/:w:/r/sites/ExternalProjects/_layouts/15/Doc.aspx?sourcedoc=%7BBADEE96F-F554-4BA2-997A-17E096040756%7D&file=myMoneyCalendar_ExternalUsabilityTesting_Round1.docx&action=default&mobileredirect=true)
