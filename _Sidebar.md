@@ -6,6 +6,11 @@
 ## Process
 ### Research Sprints
 - Overview
+- Outcome
+   - User personas
+   - Design principles
+   - Content guide
+   - Style guide
 - [User Research](https://github.com/raft-tech/cfgov-refresh/wiki/User-Research)
 
 ### Design Sprints
