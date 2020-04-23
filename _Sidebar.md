@@ -33,6 +33,7 @@
    - [Event forms](https://github.com/raft-tech/cfgov-refresh/pull/6)
    - [Week-based UI](https://github.com/raft-tech/cfgov-refresh/pull/9)
    - [Strategies](https://github.com/raft-tech/cfgov-refresh/pull/10)
+   - [Keeping Current with Upstream](https://github.com/raft-tech/cfgov-refresh/wiki/Keeping-Current-with-Upstream)
    - Developer Tools
      - [Console Logger](https://github.com/raft-tech/cfgov-refresh/wiki/Console-Logging-Module)
 - Technical
