@@ -20,11 +20,10 @@ The information we communicate to consumers should closely mirror the Bureau’s
 
 ## Voice
 The YMYG materials were designed to empower both the people teaching the materials and the people they serve, so there are two audiences to consider when writing the content. 
-- **Those teaching the material** -This includes people at social services agencies, legal aid and pro bono organizations, and community volunteers. 
 - **Social Servants** - This includes social services agencies, legal aid, pro bono organizations, and community volunteers. Many of these individuals will be learning about these financial topics for the first time themselves, so it’s important to keep everything simple and clear.
 - **The General Public** - This includes people who are vulnerable or struggling financially. For the benefit of these individuals, we must both positively acknowledge the difficulty of their situation while refraining from offering false hope regarding their financial obstacles. 
 
-Addressing the user as “you” and other first-person pronouns wherever possible to foster a direct line of communication. Avoid words like "clients" and "Consumers" which creating distance between yourself and your readers. And avoid using “Americans,” as it excludes non-citizens.  
+Address your audience directly as “you” and whenever possible use other first-person pronouns to foster a direct line of communication. Avoid words like "clients" and "Consumers" which creating distance between yourself and your readers. And avoid using “Americans,” as it excludes non-citizens.  
 
 ## Style Guidelines
 - [Abbreviations and acronyms](#Acronyms-and-abbreviations)
@@ -36,20 +35,70 @@ Addressing the user as “you” and other first-person pronouns wherever possib
 - [Punctuation](#Punctuation)
 <br />
 
-## Acronyms and abbreviations
-* Spell out abbreviations on the first mention. Prepare a list of Acronyms
-* If an abbreviation is used only once or twice on a page, or if what is abbreviated is very short, avoid using it.
-<br />
-<br />
-
 ## Active Voice
 Use the active voice when possible. Active voice is often clearer and easier to understand than the passive voice because it helps the reader easily identify the subject in each sentence.
 In a sentence written in the active voice, the subject of the sentence is doing the action. In a sentence written in the passive voice, the subject receives the action.
 <br />
 <br />
 
+## Dates and Time
+
+### Date Ranges
+When using a date range within the same month, divide the two dates with an en dash (–) without spaces on either side. 
+
+When using a date range (with or without dates included) that spans different months, separate them with the word “to.” Be sure to include a comma after the first year, if included in the date range. 
+
+
+### Days of the week
+* Always spell out days of the week, unless it’s necessary to shorten them to fit into a table or character count is a consideration (like in social media)
+* Use “through” to indicate a range
+* If combining a day range with a time range, put the day range first and separate them by a comma
+
+### Months
+Always capitalize the names of months. 
+When there are months with specific dates, spell out the name of the month, unless it is one of the following, which are abbreviated: 
+* Jan.
+* Feb.
+* Aug.
+* Sept.
+* Oct.
+* Nov.
+* Dec.
+
+When a year is included in the date, include a comma between the date and year. In sentences, also include a comma after the year. 
+
+When months are listed without specific dates the month should be spelled out (no abbreviation, even if there is a year). When a year is included, there is no comma between the month and year. 
+
+In tabular data, use three-letter abbreviations without a period for all months. 
+* Jan
+* Feb
+* Mar
+* Apr
+* May
+* Jun
+* Jul
+* Aug
+* Sep
+* Oct
+* Nov
+* Dec
+
+
+
+### Times and time ranges
+* Use lowercase a.m. and p.m., with periods
+* Use an en dash with no spaces between time ranges
+* Include a space between the time (number) and the a.m. or p.m.
+* For time ranges that go from a.m. to p.m. use "to" rather than a dash
+* If it’s an exact hour, do not include “:00″
+* If a time range is entirely in the morning or evening, use a.m. or p.m. only once at second mention
+* If it goes from the morning into the evening (or vice versa), use both a.m. and p.m.
+* Abbreviate the time zone when it appears with a specific time. To simplify time zones and Daylight Saving Time, use ET, CT, MT, or PT to indicate Eastern time, Central time, etc. 
+* Do not place a “12” in front of noon or midnight
+
+
+
 ## Capitalization 
-This tool utilizes only two forms of capitalization, title case and sentence case, both of which adhere to the Associated Press Style guide.  
 
 ### APA title case
 To adhere to APA title case capitalize the first word in the title and all words of three or more letters. Do not capitalize conjunctions (words like _and_, _or_, _nor_, and _but_), articles (words like _a_, _an_, and _the_), and prepositions (words like _as_, _at_, _by_, _for_, _in_, _of_, _on_, _per_, and _to_) unless they are the first word in the title. Utilize APA Tile case for the following:
@@ -66,26 +115,21 @@ To adhere to sentence case only capitalize the first letter of the first work in
 * Title of blogs
 * Title of webpages
 
-## Conscious Guide
-* Avoid using gendered pronouns (use they instead). Use the public, users, people, or folks instead of citizens (wherever possible); not all folks who use government services or engage with federal agencies are U.S. citizens, and it’s important to acknowledge this fact.
-* Avoid age-related descriptions of folks unless they’re absolutely necessary to the content. And, in cases where age descriptors are necessary, using older person instead of elderly or senior.
-<br />
-<br />
+###Job titles and positions
+There are different rules of capitalization when referring to a person’s title. 
+Formal titles, like that of “Vice President” or “Director,” should be capitalized when used directly before an individual’s name. Salutations like “Mr.”, “Dr.”, and “Ms.” should also be capitalized when used before a name. 
+Occupational titles, like “banker” or “examiner,” are never capitalized.
 
-## Notifications 
-* Include a summary of what's happened as well as instructions or messages about what to do next
-* All messages have an action associated with it. 
-<br />
-<br />
+The only titles that should be abbreviated are: Dr., Gov., Lt. Gov., Rep., Sen. and certain military ranks. U.S. does not need to be included before titles of Secretary of the Treasury or other government officials. 
+Do not capitalize a qualifier such as: former, deposed, designate, or acting.
 
-## Names
-* For the first reference, use the person's full name.
-* On the second reference, just use the person's last name.  Do not include titles like Mr., Mrs., Dr. or Ms.
-<br />
-<br />
 
-## Numbers and Numerals
+## Numbers and numerals
 Spell out a numeral at the beginning of a sentence. Spell out whole numbers below 10, use figures for 10 and above. Use figures when used with percent or with decimals–5 percent, 1.5 seconds. For ordinal numbers, spell out first through ninth and use figures for 10th and above. Spell out numbers when used in titles and headings.
+
+##Numbered list
+When the order of information presented is important, a numbered list should be used. This could include chronological items, things presented in the order or importance, or a finite list of a counted number of items (“three things to know,” “four new regulations,” “10 ways to save for retirement”). Instead of a bullet point, these lists should use numbers. 
+
 
 ## Punctuation
 Punctuation rules are further expounded upon in the [CFPB's Bureau Editorial Guidelines]( https://gorafttech.sharepoint.com/:w:/s/ExternalProjects/EWAul6em9DtMgcHA3JMChUsBUvOkBCQhFv8XxxEU0otnkA?e=eQN4xe).
@@ -122,16 +166,27 @@ The dash, the semicolon, the question mark, and the exclamation point go within 
 We use the semicolon to bond two thoughts together, either by combining or contrasting them. Use the semicolon only when connecting two independent clauses, meaning that the two parts could stand alone as complete sentences. 
 
 
-## YMYG Style Guide
+## Typograpical emphasis
+### Bolding
+Use bolding for emphasis. Bold phrases so the user can scan for important information. The phrase should make sense when read on its own. Single words or topics shouldn’t be the only item bolded. Keep bolding to a minimum, with no more than one bolded thing per paragraph. 
+
+### Italics
+NEVER use italics. Accessibility guidelines advise against using it because it’s harder to read (especially for those with reading disorders like dyslexia).  
+
+
+## YMYG glossary
+Additional terms specific to this tool can be found in the Glossary at the end of [CFPB's Bureau Editorial Guidelines]( https://gorafttech.sharepoint.com/:w:/s/ExternalProjects/EWAul6em9DtMgcHA3JMChUsBUvOkBCQhFv8XxxEU0otnkA?e=eQN4xe).
+
 * **Auto loan or auto title loan:** never car loan
 * **Car:** can use it to refer to a vehicle, but never an auto loan
 * **Con:** position as “risk” rather than negative “con”
 * **Credit reporting companies:** preferred terminology over CRAs, credit reporting agencies, or credit bureaus
 * **Debt trap:** do not use
+* **Federal:** never capitalize.
 * **Justice-involved:** with hyphen
 * **Peer-to-peer transfer service:** prefered terminology for services like PayPal or Venmo
 * **Pro:** position as “benefit” rather than positive “pro”
 * **Saving:** used as a verb “Begin saving now for retirement.” 
 * **Savings:** used as a noun “Meet your savings goals.” 
 
-A glossary of additional terms specific to this tool can be found in the Glossary at the end of [CFPB's Bureau Editorial Guidelines]( https://gorafttech.sharepoint.com/:w:/s/ExternalProjects/EWAul6em9DtMgcHA3JMChUsBUvOkBCQhFv8XxxEU0otnkA?e=eQN4xe).
+
