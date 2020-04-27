@@ -5,7 +5,7 @@ Your Money, Your Goals (YMYG) is a set of financial empowerment materials for or
 - [CFPB Bureau Editorial Guidelines]( https://gorafttech.sharepoint.com/:w:/s/ExternalProjects/EWAul6em9DtMgcHA3JMChUsBUvOkBCQhFv8XxxEU0otnkA?e=eQN4xe)
 - [YMYG Editorial Style Guide](https://gorafttech.sharepoint.com/:w:/s/ExternalProjects/EdguF4V8aVBBsdukjhvK3eoB-hYLPA3URnC36igUNS1MrA?e=btCaZK)
 - [The AP Stylebook](https://www.apstylebook.com/)
-Utilize these guides for further details on the concepts listed within this wiki. However, if you can’t find an answer in those sources, contact [CFPB_Editorial@cfpb.gov](mailto: CFPB_Editorial@cfpb.gov). In any instance where the Editorial Guidelines differ from AP Style, adhere to the Editorial Guidelines.
+Utilize these guides for further details on the concepts listed within this wiki. However, if you can’t find an answer in those sources, contact [CFPB_Editorial@cfpb.gov](mailto:CFPB_Editorial@cfpb.gov). In any instance where the Editorial Guidelines differ from AP Style, adhere to the Editorial Guidelines.
 
 
 ## Philosophy
