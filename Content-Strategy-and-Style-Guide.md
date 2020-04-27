@@ -1,18 +1,21 @@
 # Raft Content Guide Overview
 
 ## Introduction
-Follow the [AP Stylebook](https://www.apstylebook.com/) unless otherwise noted here.
+Your Money, Your Goals (YMYG) is a set of financial empowerment materials for organizations that help people meet their financial goals by increasing their knowledge, skills, and resources. This wiki was created as a summary amalgamation of Raft's Best Practices and three separate guides: 
+- [CFPB Bureau Editorial Guidelines]( https://gorafttech.sharepoint.com/:w:/s/ExternalProjects/EWAul6em9DtMgcHA3JMChUsBUvOkBCQhFv8XxxEU0otnkA?e=eQN4xe)
+- [YMYG Editorial Style Guide](https://gorafttech.sharepoint.com/:w:/s/ExternalProjects/EdguF4V8aVBBsdukjhvK3eoB-hYLPA3URnC36igUNS1MrA?e=btCaZK)
+- [The AP Stylebook](https://www.apstylebook.com/)
+Utilize these guides for further details on the concepts listed within this wiki. However, if you can’t find an answer in those sources, contact [CFPB_Editorial@cfpb.gov](mailto: CFPB_Editorial@cfpb.gov). In any instance where the Editorial Guidelines differ from AP Style, adhere to the Editorial Guidelines.
+
 
 ## Philosophy
-Create content that is clear, direct, and errs on the side of explaining what to do in each section rather than assuming the end user already knows. 
+The information we communicate to consumers should closely mirror the Bureau’s values and mission. Content should provide clear, direct, advice regardless of a user's economic background, level of education, or financial situation. To help support that goal, we keep the following principles in mind as we write consumer-facing content to make sure our writing mirrors our mission: 
+- **Show Respect** - When writing content, focus less on what people can get from the Bureau and more on what they can do with our assistance.
+- **Show Empathy** - Empathy for people sets the Bureau apart from other institutions. But avoid overfamiliarity.
+- **Be Authoritative** - Make the case that the Bureau is an authoritative source of impartial information.
+- **Incentivise Action** - Make it easy to get started, offer multiple options, and break an action into steps where necessary.
+- **Empower** - Expose consumers to content that might help them once they’ve resolved their issue, so that they know where to find it once they’re ready.
 
-- Keep the focus on user needs.
-- Be concise and keep the language positive.
-- Draft, test, gather feedback, and keep refining.
-- Make the content web-friendly.
-- Use plain language.
-- Avoid duplication.
-- Be honest.
 
 ## Voice
 - Friendly and welcoming but not too casual
