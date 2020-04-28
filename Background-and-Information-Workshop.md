@@ -1,61 +1,56 @@
+Our initial background and information workshop is critical to setting the team up with the the right tools.  We need to understand the project from the client's perspective.  We need to know _What_ we need to know and _Where_ we can get answers.  This is an extensive, foundational workshop.  The information that is surfaced leads to the development of our foundational document, the Project Initiation Document, detailed below, that is includes critical reference material for the life of the project.
 
-
-Purpose
-Background
-Current Solution
-   - Usability issues
-   - Technical issues
-Product Vision
-   - Scope
-   - Expectations
-   - Anticipated period of performance
-Existing Research and Artifacts
-At the beginning of a contract, that there are particular types of information that any contractor will need to review to be ready to work.
-   - Preliminary Research and Artifacts
-      - user types
-      - user stories
-Deliverables
+#### Purpose
+What is the goal of the business or agency.  What do they _do_ for their customers?
+#### Background
+What are the _Jobs to be Done_ and _Problem Scenarios_ that we are trying to solve?
+####Current Solution
+How are these problems currently being solved?
+   - Usability issues:  What is unacceptable about the current solution from the user' standpoint.
+   - Technical issues:  What are the technical issues that influenced the client to look for an alternative
+#### Product Vision
+How does the client currently see the new product.
+   - Scope: What are all the areas that we are expected to complete.
+   - Expectations:  What are the client's expectations for us.
+   - Anticipated period of performance:  How long do they expect that the product will take to get into production.
+#### Existing Research and Artifacts
+Determine what kinds of information we think we need access to for the design-side as well as the development-side!
+   - Files to consider include: electronic and physical files, such as: reference files, working files/drafts, inquiry responses and response database/data, writers’ files, graphic/desktop publishing files publications, and electronic data sets.  
+   - Determine what kinds of preliminary research and artifacts are available, including existing user types, user stories and any prototyping that has been done.
+   - Determine what permissions will be necessary for identified Raft team members to access the information. 
+#### Deliverables
    - Descriptions
    - Due dates
-Key Personnel
+#### Key Personnel
    - Critical contacts on the client-side
    - What is the composition of the initial Raft team
      Facilitator
      Technical Lead
      Design Lead
 
-Our experience with each of our clients has told us that we need to spend time with all the organizations that have influence on a project.  NIHMD departments have institutional knowledge that Raft, LLC does not have.  We are here to learn and the sooner we can understand the culture of the client, the sooner we can be of help.   
 
-In the first week after the Kickoff Meeting, we propose scheduling a series of initial knowledge transfer meetings for each project within the initiative.  Each meeting will include Raft team members associated with the project and the members of stakeholder organizations.  The purpose of these meetings is threefold: 
+***
 
-Find and document the locations of all identified electronic and physical files—including reference files, working files/drafts, inquiry responses and response database/data, writers’ files, graphic/desktop publishing files publications, electronic data sets, and other materials.  
 
-Usable listings and documentation are required for all files delivered to the NIMHD COR.  
+### Project Initiation Document 
+ 
+  - Project information: Federal Program Lead, COR, CO, Personnel, Project Name, High-level objective 
 
-Obtain necessary permissions for identified Raft team members to access those artifacts. 
+  - Provide Project Context:  Discuss the problem, the technical, and business drivers, establish success criteria and target communities. 
 
-Identify potential risks and constraints and head-off problem areas that we may face.   
-Project Initiation Document 
+  - Define Project Parameters: Discuss timeline expectations, initial targets, intended audience, project boundaries, and collaboration with stakeholders. 
 
-Raft, LLC understands that to create and deliver a successful product, the project initiation is a critical activity.  
+  - Define Team Structure and Stakeholders: Create a RACI  
 
-Project information: Federal Program Lead, COR, CO, Personnel, Project Name, High-level objective 
+     - Responsible – Who gets the job done?  
 
-Provide Project Context:  Discuss the problem, the technical, and business drivers, establish success criteria and target communities. 
+     - Accountable – Who is the decision maker? 
 
-Define Project Parameters: Discuss timeline expectations, initial targets, intended audience, project boundaries, and collaboration with stakeholders. 
+     - Consulted – Who needs to be asked before proceeding?  
 
-Define Team Structure and Stakeholders: Create a RACI  
+     - Informed – Who needs to be kept in the loop? 
 
-Responsible – Who gets the job done?  
+   - Define Project Communication: Create a tabular representation to define when and how communications will take place with the stakeholders.  
 
-Accountable – Who is the decision maker? 
-
-Consulted – Who needs to be asked before proceeding?  
-
-Informed – Who needs to be kept in the loop? 
-
-Define Project Communication: Create a tabular representation to define when and how communications will take place with the stakeholders.  
-
-Gather Feedback 
+   - Gather Feedback 
 
