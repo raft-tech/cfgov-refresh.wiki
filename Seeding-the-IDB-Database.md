@@ -7,6 +7,11 @@ You can run these functions from Devtools console when you're viewing any part o
 + `developer.seedTestData()` - Seeds the local data store with a starting balance, a weekly paycheck, and several recurring expenses.
 + `developer.clearTestData()` - Completely empties the IDB object store that holds transactions. Despite the name, it doesn't just delete seed data. It wipes everything in the DB.
 
+After seeding is successful, the app will look like this:
+
+https://user-images.githubusercontent.com/44377678/80533270-5a6fbe00-896b-11ea-833d-83c492a279fc.png
+
+
 Both functions are async and return promises.
 
 ### Examples
