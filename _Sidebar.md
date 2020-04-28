@@ -20,7 +20,7 @@
 #### Design Sprints
 
 - [Concept Modeling](https://github.com/raft-tech/cfgov-refresh/wiki/Concept-Modeling)
-- Design studio
+- [Design Studio](https://github.com/raft-tech/cfgov-refresh/wiki/Design-Studio)
 - User flow
 - Low-fi prototypes
 - Accessibility
