@@ -1,4 +1,5 @@
 ## Raft Content Guide Overview
+<br>
 
 ### Introduction
 Your Money, Your Goals (YMYG) is a set of financial empowerment materials for organizations that help people meet their financial goals by increasing their knowledge, skills, and resources. This wiki was created as a summary amalgamation of Raft's Best Practices and three separate guides: 
