@@ -3,7 +3,7 @@
 - [Overview and Background Workshop](https://github.com/raft-tech/cfgov-refresh/wiki/Background-and-Information-Workshop)
 - Technical Approach Workshop
      - maybe PWAs
-- Outcomes Workshop
+- [Outcomes Workshop](https://github.com/raft-tech/cfgov-refresh/wiki/Outcomes-Workshop)
 
 ### Process
 
