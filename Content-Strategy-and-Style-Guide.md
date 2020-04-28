@@ -6,7 +6,6 @@ Your Money, Your Goals (YMYG) is a set of financial empowerment materials for or
 - [The AP Stylebook](https://www.apstylebook.com/)
 
 Utilize these guides for further details on the concepts listed within this wiki. However, if you can’t find an answer in those sources, contact [CFPB_Editorial@cfpb.gov](mailto:CFPB_Editorial@cfpb.gov). In any instance where the Editorial Guidelines differ from AP Style, adhere to the Editorial Guidelines.
-
 ### Philosophy
 The information we communicate to consumers should closely mirror the Bureau’s values and mission. Content should provide clear, direct, advice regardless of a user's economic background, level of education, or financial situation. To help support that goal, we keep the following principles in mind as we write consumer-facing content to make sure our writing mirrors our mission: 
 - **Show Respect** - When writing content, focus less on what people can get from the Bureau and more on what they can do with our assistance.
@@ -14,15 +13,12 @@ The information we communicate to consumers should closely mirror the Bureau’s
 - **Be Authoritative** - Make the case that the Bureau is an authoritative source of impartial information.
 - **Incentivise Action** - Make it easy to get started, offer multiple options, and break an action into steps where necessary.
 - **Empower** - Expose consumers to content that might help them once they’ve resolved their issue so that they know where to find it once they’re ready.
-
 ### Voice
 The YMYG materials were designed to empower both the people teaching the materials and the people they serve, so there are two audiences to consider when writing the content. 
 - **Social Servants** - This includes social services agencies, legal aid, pro bono organizations, and community volunteers. Many of these individuals will be learning about these financial topics for the first time themselves, so it’s important to keep everything simple and clear.
 - **The General Public** - This includes people who are vulnerable or struggling financially. For the benefit of these individuals, we must both positively acknowledge the difficulty of their situation while refraining from offering false hope regarding their financial obstacles. 
 
 Address your audience directly as “you” and whenever possible use other first-person pronouns to foster a direct line of communication. Avoid words like "clients" and "Consumers" which creating distance between yourself and your readers. And avoid using “Americans,” as it excludes non-citizens.  
-<br>
-
 ### Plain language
 We adhere to President Obama's Plain Writing Act of 2010 (PWA), to speaking to people in language they can easily understand. For more detailed information, review the [Federal Plain Language Guidelines](http://www.plainlanguage.gov/howto/guidelines/FederalPLGuidelines/index.cfm), or visit [PlainLanguage.gov](http://www.plainlanguage.gov/index.cfm).
 
@@ -31,8 +27,7 @@ We adhere to President Obama's Plain Writing Act of 2010 (PWA), to speaking to p
 * Leave out unnecessary details and words
 * Avoid absolute words like “always” or “never” in order to avoid having to define every single use case, exception, or scenario
 * When explaining complex ideas, such as regulations, use words like “sometimes,” “generally,” “most,” etc., which helps us explain complex things in more general terms without having to detail every single nuance of it—while keeping the spirit of the complex thing  
-
-There will be times when a technical or industry term is unavoidable. Be sure to include a clear explanation of what that term means. 
+* There will be times when a technical or industry term is unavoidable. Be sure to include a clear explanation of what that term means on the first mention. 
 <br>
 <br>
 
@@ -60,12 +55,10 @@ In a sentence written in the active voice, the subject of the sentence is doing
 When using a date range within the same month, divide the two dates with an en dash (–) without spaces on either side. 
 
 When using a date range (with or without dates included) that spans different months, separate them with the word “to.” Be sure to include a comma after the first year, if included in the date range. 
-
 ### Days of the week
 * Always spell out days of the week, unless it’s necessary to shorten them to fit into a table or character count is a consideration (like in social media)
 * Use “through” to indicate a range
 * If combining a day range with a time range, put the day range first and separate them by a comma
-
 ### Months
 Always capitalize the names of months. 
 When there are months with specific dates, spell out the name of the month, unless it is one of the following, which are abbreviated: 
@@ -94,7 +87,6 @@ In tabular data, use three-letter abbreviations without a period for all months.
 * Oct
 * Nov
 * Dec
-
 ### Times and time ranges
 * Use lowercase a.m. and p.m., with periods
 * Use an en dash with no spaces between time ranges
@@ -123,7 +115,6 @@ Capitalize the first word in the title and all words of three or more letters. D
 * Primary navigation 
 * Megamenu navigation
 * Secondary navigation
-
 ### Job titles and positions
 There are different rules of capitalization when referring to a person’s title. 
 Formal titles, like that of “Vice President” or “Director,” should be capitalized when used directly before an individual’s name. Salutations like “Mr.”, “Dr.”, and “Ms.” should also be capitalized when used before a name. 
@@ -136,7 +127,6 @@ Do not capitalize a qualifier such as: former, deposed, designate, or acting.
 
 ## Numbers and numerals
 Spell out a numeral at the beginning of a sentence. Spell out whole numbers below 10, use figures for 10 and above. Use figures when used with percent or with decimals–5 percent, 1.5 seconds. For ordinal numbers, spell out first through ninth and use figures for 10th and above. Spell out numbers when used in titles and headings.
-
 ### Numbered list
 When the order of information presented is important, a numbered list should be used. This could include chronological items, things presented in the order or importance, or a finite list of a counted number of items (“three things to know,” “four new regulations,” “10 ways to save for retirement”). Instead of a bullet point, these lists should use numbers. 
 <br>
@@ -151,35 +141,26 @@ Use gender-neutral singular pronouns ("they," "them," "themself") when the gende
 
 ## Punctuation
 Punctuation rules are further expounded upon in the [CFPB's Bureau Editorial Guidelines]( https://gorafttech.sharepoint.com/:w:/s/ExternalProjects/EWAul6em9DtMgcHA3JMChUsBUvOkBCQhFv8XxxEU0otnkA?e=eQN4xe).
-
 ### Comma (,)
 Use serial commas (also known as Oxford or Harvard commas).
-
 ### Colon (:)
 The first word after a colon isn’t capitalized unless it’s a proper noun or the start of a complete sentence. There should be a single space after the colon.
-
 ### Dash (–)
 Use the Dash when connecting two thoughts or sentences together as well as referencing a time or date range. Use an em dash ( — ), not en dash ( – ) without a space on either side. 
-  
 ### Exclamation point (!)
 Exclamation points should be used very sparingly. To a reader, they can come across as disingenuous, condescending, or out of place, since they convey excitement over an event that we have no context for. 
-
 ### Hyphen (-)
 Use hyphens to join two or more words into a compound word that represents a single idea. When two or more words that express a single concept come before a noun, use hyphens to link the words that modify the noun. For example, “long-term goals,” “small-business owner,” “part-time job”, “well-known rule”. 
-
 ### Parentheses ( )
 With the exception of introducing an abbreviation, avoid using parentheses because they are jarring to the reader. Place a period outside closing parenthesis if the material inside is not a sentence. Do not use to denote political affiliation.
-
 ### Period (.)
 Use one space after a period or any other punctuation that concludes a sentence. 
-
 ### Quotation marks (“ ”)
 No quotes are necessary when describing an acronym. For example: annual percentage rate (APR). Use quotes sparingly when referring to unfamiliar terms. Quotations should not be italicized. 
 
 The period and the comma always go within the quotation marks.
 
 The dash, the semicolon, the question mark, and the exclamation point go within the quotation marks when they apply to the quoted matter only. They go outside when they apply to the whole sentence.
-
 ### Semicolon (;)
 We use the semicolon to bond two thoughts together, either by combining or contrasting them. Use the semicolon only when connecting two independent clauses, meaning that the two parts could stand alone as complete sentences. 
 <br>
@@ -188,7 +169,6 @@ We use the semicolon to bond two thoughts together, either by combining or contr
 ## Typographical emphasis
 ### Bolding
 Use bolding for emphasis. Bold phrases so the user can scan for important information. The phrase should make sense when read on its own. Single words or topics shouldn’t be the only item bolded. Keep bolding to a minimum, with no more than one bolded thing per paragraph. 
-
 ### Italics
 NEVER use italics. Accessibility guidelines advise against using it because it’s harder to read (especially for those with reading disorders like dyslexia).  
 <br>
@@ -203,8 +183,8 @@ Additional terms specific to this tool can be found in the Glossary at the end o
 * **Credit reporting companies:** preferred terminology over CRAs, credit reporting agencies, or credit bureaus
 * **Debt trap:** do not use
 * **Federal:** never capitalize.
-* **Justice-involved:** with hyphen
-* **Peer-to-peer transfer service:** prefered terminology for services like PayPal or Venmo
+* **Justice-involved:** with a hyphen
+* **Peer-to-peer transfer service:** preferred terminology for services like PayPal or Venmo
 * **Pro:** position as “benefit” rather than positive “pro”
 * **Saving:** used as a verb “Begin saving now for retirement.” 
 * **Savings:** used as a noun “Meet your savings goals.” 
