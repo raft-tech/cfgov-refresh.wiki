@@ -39,13 +39,13 @@ There will be times when a technical or industry term is unavoidable. Be sure to
 
 ## Style Guidelines
 - [Active Voice](#Active)
-- [Dates and time](#Dates)
+- [Dates and time](#Dates-and-time)
 - [Capitalization](#Capitalization)
-- [Numbers and numerals](#Numbers)
+- [Numbers and numerals](#Numbers-and-numerals)
 - [Pronouns](#Pronouns)
 - [Punctuation](#Punctuation)
-- [Typographical emphasis](#Typographical)
-- [YMYG glossary](#YMYG)
+- [Typographical emphasis](#Typographical-emphasis)
+- [YMYG glossary](#YMYG-glossary)
 
 
 
