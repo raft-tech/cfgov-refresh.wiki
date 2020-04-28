@@ -38,14 +38,14 @@ There will be times when a technical or industry term is unavoidable. Be sure to
 
 
 ## Style Guidelines
-- [Active Voice](#Active Voice)
-- [Dates and time](#Dates and time)
+- [Active Voice](#Active)
+- [Dates and time](#Dates)
 - [Capitalization](#Capitalization)
-- [Numbers and numerals](#Numbers and numerals)
+- [Numbers and numerals](#Numbers)
 - [Pronouns](#Pronouns)
 - [Punctuation](#Punctuation)
-- [Typographical emphasis](#Typographical emphasis)
-- [YMYG glossary](#YMYG glossary)
+- [Typographical emphasis](#Typographical)
+- [YMYG glossary](#YMYG)
 
 
 
