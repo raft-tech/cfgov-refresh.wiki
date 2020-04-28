@@ -19,7 +19,7 @@
 
 #### Design Sprints
 
-- Concept modeling (wizard vs calculator approach)
+- [Concept Modeling](https://github.com/raft-tech/cfgov-refresh/wiki/Concept-Modeling)
 - Design studio
 - User flow
 - Low-fi prototypes
