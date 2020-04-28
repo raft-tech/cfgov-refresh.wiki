@@ -9,7 +9,7 @@ You can run these functions from Devtools console when you're viewing any part o
 
 After seeding is successful, the app will look like this:
 
-https://user-images.githubusercontent.com/44377678/80533270-5a6fbe00-896b-11ea-833d-83c492a279fc.png
+![Seeded Application](https://user-images.githubusercontent.com/44377678/80533270-5a6fbe00-896b-11ea-833d-83c492a279fc.png)
 
 
 Both functions are async and return promises.
