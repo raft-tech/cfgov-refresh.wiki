@@ -9,7 +9,7 @@ Your Money, Your Goals (YMYG) is a set of financial empowerment materials for or
 Utilize these guides for further details on the concepts listed within this wiki. However, if you can’t find an answer in those sources, contact [CFPB_Editorial@cfpb.gov](mailto:CFPB_Editorial@cfpb.gov). In any instance where the Editorial Guidelines differ from AP Style, adhere to the Editorial Guidelines.
 
 
-## Philosophy
+### Philosophy
 The information we communicate to consumers should closely mirror the Bureau’s values and mission. Content should provide clear, direct, advice regardless of a user's economic background, level of education, or financial situation. To help support that goal, we keep the following principles in mind as we write consumer-facing content to make sure our writing mirrors our mission: 
 - **Show Respect** - When writing content, focus less on what people can get from the Bureau and more on what they can do with our assistance.
 - **Show Empathy** - Empathy for people sets the Bureau apart from other institutions. But avoid overfamiliarity.
@@ -18,30 +18,45 @@ The information we communicate to consumers should closely mirror the Bureau’s
 - **Empower** - Expose consumers to content that might help them once they’ve resolved their issue so that they know where to find it once they’re ready.
 
 
-## Voice
+### Voice
 The YMYG materials were designed to empower both the people teaching the materials and the people they serve, so there are two audiences to consider when writing the content. 
 - **Social Servants** - This includes social services agencies, legal aid, pro bono organizations, and community volunteers. Many of these individuals will be learning about these financial topics for the first time themselves, so it’s important to keep everything simple and clear.
 - **The General Public** - This includes people who are vulnerable or struggling financially. For the benefit of these individuals, we must both positively acknowledge the difficulty of their situation while refraining from offering false hope regarding their financial obstacles. 
 
 Address your audience directly as “you” and whenever possible use other first-person pronouns to foster a direct line of communication. Avoid words like "clients" and "Consumers" which creating distance between yourself and your readers. And avoid using “Americans,” as it excludes non-citizens.  
 
+### Plain language
+We adhere to President Obama's Plain Writing Act of 2010 (PWA), to speaking to people in language they can easily understand. For more detailed information, review the [Federal Plain Language Guidelines](http://www.plainlanguage.gov/howto/guidelines/FederalPLGuidelines/index.cfm), or visit [PlainLanguage.gov](http://www.plainlanguage.gov/index.cfm).
+
+* Use clear, concise language 
+* Write sentences in active voice
+* Leave out unnecessary details and words
+* Avoid absolute words like “always” or “never” in order to avoid having to define every single use case, exception, or scenario
+* When explaining complex ideas, such as regulations, use words like “sometimes,” “generally,” “most,” etc., which helps us explain complex things in more general terms without having to detail every single nuance of it—while keeping the spirit of the complex thing  
+
+There will be times when a technical or industry term is unavoidable. Be sure to include a clear explanation of what that term means. 
+
+
 ## Style Guidelines
-- [Abbreviations and acronyms](#Acronyms-and-abbreviations)
-- [Active voice](#Active-voice)
+- [Active Voice](#Active Voice)
+- [Dates and time](#Dates and time)
 - [Capitalization](#Capitalization)
-- [Conscious guide](#Concious-Guide)
-- [Names](#Names)
-- [Numbers](#Numbers)
+- [Numbers and numerals](#Numbers and numerals)
+- [Pronouns](#Pronouns)
 - [Punctuation](#Punctuation)
-<br />
+- [Typographical emphasis](#Typographical emphasis)
+- [YMYG glossary](#YMYG glossary)
+
+
 
 ## Active Voice
 Use the active voice when possible. Active voice is often clearer and easier to understand than the passive voice because it helps the reader easily identify the subject in each sentence.
+
 In a sentence written in the active voice, the subject of the sentence is doing the action. In a sentence written in the passive voice, the subject receives the action.
 <br />
 <br />
 
-## Dates and Time
+## Dates and time
 
 ### Date Ranges
 When using a date range within the same month, divide the two dates with an en dash (–) without spaces on either side. 
@@ -96,8 +111,6 @@ In tabular data, use three-letter abbreviations without a period for all months.
 * Abbreviate the time zone when it appears with a specific time. To simplify time zones and Daylight Saving Time, use ET, CT, MT, or PT to indicate Eastern time, Central time, etc. 
 * Do not place a “12” in front of noon or midnight
 
-
-
 ## Capitalization 
 
 ### APA title case
@@ -115,7 +128,7 @@ To adhere to sentence case only capitalize the first letter of the first work in
 * Title of blogs
 * Title of webpages
 
-###Job titles and positions
+### Job titles and positions
 There are different rules of capitalization when referring to a person’s title. 
 Formal titles, like that of “Vice President” or “Director,” should be capitalized when used directly before an individual’s name. Salutations like “Mr.”, “Dr.”, and “Ms.” should also be capitalized when used before a name. 
 Occupational titles, like “banker” or “examiner,” are never capitalized.
@@ -127,9 +140,13 @@ Do not capitalize a qualifier such as: former, deposed, designate, or acting.
 ## Numbers and numerals
 Spell out a numeral at the beginning of a sentence. Spell out whole numbers below 10, use figures for 10 and above. Use figures when used with percent or with decimals–5 percent, 1.5 seconds. For ordinal numbers, spell out first through ninth and use figures for 10th and above. Spell out numbers when used in titles and headings.
 
-##Numbered list
+### Numbered list
 When the order of information presented is important, a numbered list should be used. This could include chronological items, things presented in the order or importance, or a finite list of a counted number of items (“three things to know,” “four new regulations,” “10 ways to save for retirement”). Instead of a bullet point, these lists should use numbers. 
 
+## Pronouns
+In general, refer to the Bureau as “we,” instead of the third person “Bureau” or “the Bureau.” If a more formal tone is necessary, or the reader is first seeing the content without additional context, use “the Bureau of Consumer Financial Protection Bureau” on first reference, with our full name followed by the acronym or “the Bureau” on subsequent references.  
+
+Use gender-neutral singular pronouns ("they," "them," "themself") when the gender of the person is unknown or irrelevant (in most of our content, gender would be irrelevant). First, try to rewrite the sentence by restructuring it, making it plural, or using “you.” However, in almost all situations you should avoid creating an arbitrary gender or listing multiple genders (“he/she” or “him/her”).
 
 ## Punctuation
 Punctuation rules are further expounded upon in the [CFPB's Bureau Editorial Guidelines]( https://gorafttech.sharepoint.com/:w:/s/ExternalProjects/EWAul6em9DtMgcHA3JMChUsBUvOkBCQhFv8XxxEU0otnkA?e=eQN4xe).
@@ -165,8 +182,7 @@ The dash, the semicolon, the question mark, and the exclamation point go within 
 ### Semicolon (;)
 We use the semicolon to bond two thoughts together, either by combining or contrasting them. Use the semicolon only when connecting two independent clauses, meaning that the two parts could stand alone as complete sentences. 
 
-
-## Typograpical emphasis
+## Typographical emphasis
 ### Bolding
 Use bolding for emphasis. Bold phrases so the user can scan for important information. The phrase should make sense when read on its own. Single words or topics shouldn’t be the only item bolded. Keep bolding to a minimum, with no more than one bolded thing per paragraph. 
 
