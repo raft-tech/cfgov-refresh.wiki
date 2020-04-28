@@ -1,10 +1,10 @@
-During this workshop, we define the technical stack and supporting tools that will be used for the project.  We consider what background information from the client, what the current proposal is and clarify the stack to all the appropriate stakeholders.  
+During this workshop, we define the technical stack and supporting tools that will be used for the project.  We consider what background information from the client, what the current proposal is and clarify the stack to all the appropriate stakeholders.  We consider usefulness, applicability to the environment, company standards, prior team experience with the tool, integration and overe
 ### The Technical Stack
 #### Backend
-  - Programming Languages
+  - Programming Language
   - Frameworks
-  - Databases
-  - Service Providers
+  - Database
+  - Service Provider
 #### Frontend
   - HTML
   - CSS
@@ -30,15 +30,3 @@ During this workshop, we define the technical stack and supporting tools that wi
 
 
 
-○ Refactoring to minimize technical debt
-○ Application Protocol Interface (API) development and documentation
-○ Open-source software development
-○ Cloud deployment
-○ Open-source login/authentication services
-○ Product management and strategy
-
-
-
-
-Database design and SQL queries
-○ Security and compliance
