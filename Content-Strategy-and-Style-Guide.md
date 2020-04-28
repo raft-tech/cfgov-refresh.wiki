@@ -39,7 +39,7 @@ There will be times when a technical or industry term is unavoidable. Be sure to
 <br>
 
 ## Style Guidelines
-- [Active Voice](#Active)
+- [Active voice](#Active-voice)
 - [Dates and time](#Dates-and-time)
 - [Capitalization](#Capitalization)
 - [Numbers and numerals](#Numbers-and-numerals)
@@ -50,7 +50,7 @@ There will be times when a technical or industry term is unavoidable. Be sure to
 <br>
 <br>
 
-## Active Voice
+## Active voice
 Use the active voice when possible. Active voice is often clearer and easier to understand than the passive voice because it helps the reader easily identify the subject in each sentence.
 
 In a sentence written in the active voice, the subject of the sentence is doing the action. In a sentence written in the passive voice, the subject receives the action.
