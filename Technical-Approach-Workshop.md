@@ -1,4 +1,7 @@
-During this workshop, we define the technical stack and supporting tools that will be used for the project.  We consider what background information from the client, what the current proposal is and clarify the stack to all the appropriate stakeholders.  We consider usefulness, applicability to the environment, company standards, prior team experience with the tool, integration and overe
+**(SHOULD WE ADD SPECIFICS FOR RAFT OR CFPB??)**
+
+During this workshop, we define the technical stack and supporting tools that will be used for the project.  We consider what background information from the client, what the current proposal is and clarify the stack to all the appropriate stakeholders.  We consider usefulness, applicability to the environment, company standards, prior team experience with the tool, integration and overhead.  
+
 ### The Technical Stack
 #### Backend
   - Programming Language
