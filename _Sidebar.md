@@ -13,8 +13,6 @@
   - [User personas](https://github.com/raft-tech/cfgov-refresh/wiki/Personas)
   - [Design Principles](https://github.com/raft-tech/cfgov-refresh/wiki/Design-Overview)
   - [Content and Style Guide](https://github.com/raft-tech/cfgov-refresh/wiki/Content-Strategy-and-Style-Guide)
-  - Content guide
-  - Style guide
 - [User Research](https://github.com/raft-tech/cfgov-refresh/wiki/User-Research)
 
 #### Design Sprints
