@@ -1,9 +1,10 @@
 ### Project Kickoff Workshops
 
-- maybe PWAs
-- Outcome = research plan, roadmap with phases - with MVP as first phase
-  - MVP (generally define - can input expenses see strategies
-  - Enhancement (integration with other phone features)
+- Overview Workshop
+  - Background and Information
+- Technical Approach Workshop
+     - maybe PWAs
+- Outcomes Workshop
 
 ### Process
 
