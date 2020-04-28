@@ -1,7 +1,6 @@
 ### Project Kickoff Workshops
 
-- Overview Workshop
-  - Background and Information
+- [Overview and Background Workshop](https://github.com/raft-tech/cfgov-refresh/wiki/Background-and-Information-Workshop)
 - Technical Approach Workshop
      - maybe PWAs
 - Outcomes Workshop
