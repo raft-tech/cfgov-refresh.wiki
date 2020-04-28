@@ -12,8 +12,8 @@
 - Outcome
   - [User personas](https://github.com/raft-tech/cfgov-refresh/wiki/Personas)
   - [Customer Journeys](https://github.com/raft-tech/cfgov-refresh/wiki/Customer-Journeys)
-    - [MMC: Hannah Houghton](https://gorafttech.sharepoint.com/sites/ExternalProjects/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FExternalProjects%2FShared%20Documents%2FCFPB%2FDigital%20Money%20Tools%2FUser%20Research%2Fhannah%2Dhoughton%2Epdf&parent=%2Fsites%2FExternalProjects%2FShared%20Documents%2FCFPB%2FDigital%20Money%20Tools%2FUser%20Research)
-    - [MMC: Mitchell Woodrum](https://gorafttech.sharepoint.com/sites/ExternalProjects/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FExternalProjects%2FShared%20Documents%2FCFPB%2FDigital%20Money%20Tools%2FUser%20Research%2Fmichell%2Dwoodrum%2Epdf&parent=%2Fsites%2FExternalProjects%2FShared%20Documents%2FCFPB%2FDigital%20Money%20Tools%2FUser%20Research)
+    - [MMC: Jane](https://gorafttech.sharepoint.com/sites/ExternalProjects/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FExternalProjects%2FShared%20Documents%2FCFPB%2FDigital%20Money%20Tools%2FUser%20Research%2Fhannah%2Dhoughton%2Epdf&parent=%2Fsites%2FExternalProjects%2FShared%20Documents%2FCFPB%2FDigital%20Money%20Tools%2FUser%20Research)
+    - [MMC: Bill](https://gorafttech.sharepoint.com/sites/ExternalProjects/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FExternalProjects%2FShared%20Documents%2FCFPB%2FDigital%20Money%20Tools%2FUser%20Research%2Fmichell%2Dwoodrum%2Epdf&parent=%2Fsites%2FExternalProjects%2FShared%20Documents%2FCFPB%2FDigital%20Money%20Tools%2FUser%20Research)
   - [Design Principles](https://github.com/raft-tech/cfgov-refresh/wiki/Design-Overview)
   - [Content and Style Guide](https://github.com/raft-tech/cfgov-refresh/wiki/Content-Strategy-and-Style-Guide)
   - Content guide
