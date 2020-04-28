@@ -1,6 +1,4 @@
 ## Raft Content Guide Overview
-<br>
-
 ### Introduction
 Your Money, Your Goals (YMYG) is a set of financial empowerment materials for organizations that help people meet their financial goals by increasing their knowledge, skills, and resources. This wiki was created as a summary amalgamation of Raft's Best Practices and three separate guides: 
 - [CFPB Bureau Editorial Guidelines]( https://gorafttech.sharepoint.com/:w:/s/ExternalProjects/EWAul6em9DtMgcHA3JMChUsBUvOkBCQhFv8XxxEU0otnkA?e=eQN4xe)
@@ -60,8 +58,6 @@ In a sentence written in the active voice, the subject of the sentence is doing
 <br />
 
 ## Dates and time
-<br>
-
 ### Date Ranges
 When using a date range within the same month, divide the two dates with an en dash (–) without spaces on either side. 
 
@@ -120,8 +116,6 @@ In tabular data, use three-letter abbreviations without a period for all months.
 <br>
 
 ## Capitalization 
-<br>
-
 ### APA sentence case
 Only capitalize the first letter of the first work in a sentence and every proper noun. Utilize APA sentence case for the following:
 * Headings
@@ -212,8 +206,6 @@ We use the semicolon to bond two thoughts together, either by combining or contr
 
 
 ## Typographical emphasis
-<br>
-
 ### Bolding
 Use bolding for emphasis. Bold phrases so the user can scan for important information. The phrase should make sense when read on its own. Single words or topics shouldn’t be the only item bolded. Keep bolding to a minimum, with no more than one bolded thing per paragraph. 
 <br>
