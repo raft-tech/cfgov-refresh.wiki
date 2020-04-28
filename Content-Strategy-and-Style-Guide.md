@@ -113,20 +113,20 @@ In tabular data, use three-letter abbreviations without a period for all months.
 
 ## Capitalization 
 
-### APA title case
-To adhere to APA title case capitalize the first word in the title and all words of three or more letters. Do not capitalize conjunctions (words like _and_, _or_, _nor_, and _but_), articles (words like _a_, _an_, and _the_), and prepositions (words like _as_, _at_, _by_, _for_, _in_, _of_, _on_, _per_, and _to_) unless they are the first word in the title. Utilize APA Tile case for the following:
-* Primary navigation 
-* Megamenu navigation
-* Secondary navigation
-
 ### APA sentence case
-To adhere to sentence case only capitalize the first letter of the first work in a sentence, and every proper noun. Utilize APA sentence case for the following:
+Only capitalize the first letter of the first work in a sentence and every proper noun. Utilize APA sentence case for the following:
 * Headings
 * Subheadings
 * Calls to action (a link or button)
 * Related links in sidebars
 * Title of blogs
 * Title of webpages
+
+### APA title case
+Capitalize the first word in the title and all words of three or more letters. Do not capitalize conjunctions (words like _and_, _or_, _nor_, and _but_), articles (words like _a_, _an_, and _the_), and prepositions (words like _as_, _at_, _by_, _for_, _in_, _of_, _on_, _per_, and _to_) unless they are the first word in the title. Utilize APA Tile case for the following:
+* Primary navigation 
+* Megamenu navigation
+* Secondary navigation
 
 ### Job titles and positions
 There are different rules of capitalization when referring to a person’s title. 
@@ -151,10 +151,10 @@ Use gender-neutral singular pronouns ("they," "them," "themself") when the gende
 ## Punctuation
 Punctuation rules are further expounded upon in the [CFPB's Bureau Editorial Guidelines]( https://gorafttech.sharepoint.com/:w:/s/ExternalProjects/EWAul6em9DtMgcHA3JMChUsBUvOkBCQhFv8XxxEU0otnkA?e=eQN4xe).
 
-### Comma
+### Comma (,)
 Use serial commas (also known as Oxford or Harvard commas).
  
-### Colon
+### Colon (:)
 The first word after a colon isn’t capitalized unless it’s a proper noun or the start of a complete sentence. There should be a single space after the colon.
 
 ### Dash (–)
