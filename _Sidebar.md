@@ -22,7 +22,7 @@
 - [User Flow](https://github.com/raft-tech/cfgov-refresh/wiki/User-Flow)
 - [Low-fi prototypes](https://github.com/raft-tech/cfgov-refresh/wiki/Lo-fi-prototypes)
 - [Accessibility](https://github.com/raft-tech/cfgov-refresh/wiki/Accessibility)
-- [Testing after each round of prototypes](https://github.com/raft-tech/cfgov-refresh/wiki/Testing-after-each-round-of-prototypes)
+- Testing after each round of prototypes
 
 #### Development Sprints
 
