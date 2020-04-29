@@ -10,4 +10,8 @@ In this approach, the user only has to enter their **beginning balance** and the
 
 Ultimately, we chose the "Calculator" approach.  By capturing feedback from some user testing as well as input from the client, we came to the conclusion that the user might become fatigued by the number of screens they needed to fill out before they arrived at the "payoff", the populated calendar.  We felt that the better user experience was to give the user ongoing payoffs each time they added a transaction.
 
+***
+
 Below are screenshots of the two approaches:
+### Wizard Images
+![WizardIncomeInput](https://user-images.githubusercontent.com/34319929/80549414-2c9a7180-898b-11ea-8231-fd1571d317f6.png)
