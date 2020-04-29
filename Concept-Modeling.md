@@ -15,3 +15,7 @@ Ultimately, we chose the "Calculator" approach.  By capturing feedback from some
 Below are screenshots of the two approaches:
 ### Wizard Images
 ![WizardIncomeInput](https://user-images.githubusercontent.com/34319929/80549414-2c9a7180-898b-11ea-8231-fd1571d317f6.png)
+![WizardExpenseInput](https://user-images.githubusercontent.com/34319929/80549417-302df880-898b-11ea-84f6-f9c8323bf095.png)
+
+### Calculator Image
+
