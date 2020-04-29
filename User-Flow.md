@@ -7,6 +7,7 @@ For CFPB, the My Money Calendar, we needed to consider the following user flows:
 ***
 Here are associated diagrams for our user flows
 New User
+[Starting Balance Test]([Starting Balance.pdf](https://github.com/raft-tech/cfgov-refresh/files/4549258/Starting.Balance.pdf))
 
 [Starting Balance]([Starting Balance.pdf](https://github.com/raft-tech/cfgov-refresh/files/4549258/Starting.Balance.pdf))
 
