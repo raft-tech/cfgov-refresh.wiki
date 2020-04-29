@@ -6,10 +6,7 @@ For CFPB, the My Money Calendar, we needed to consider the following user flows:
 
 ***
 Here are associated diagrams for our user flows
-New User
-[Starting Balance Test]([Starting Balance.pdf](https://github.com/raft-tech/cfgov-refresh/files/4549258/Starting.Balance.pdf))
-
-[Starting Balance]([Starting Balance.pdf](https://github.com/raft-tech/cfgov-refresh/files/4549258/Starting.Balance.pdf))
+[Starting Balance](![Wizard Income (major income)](https://user-images.githubusercontent.com/34319929/80551464-8f8f0700-8991-11ea-81f2-8d899076735b.png))
 
 
 [Returning User - New Month.pdf](https://github.com/raft-tech/cfgov-refresh/files/4549256/Returning.User.-.New.Month.pdf)
