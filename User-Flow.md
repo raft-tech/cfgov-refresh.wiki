@@ -16,6 +16,9 @@ For CFPB, the My Money Calendar, we needed to consider the following user flows:
 ***
 ![Returning user](https://user-images.githubusercontent.com/34319929/80551640-25c32d00-8992-11ea-874d-63199def0387.png)
 
+### Earlier Version
+![Screen Shot 2020-04-29 at 9 46 38 AM](https://user-images.githubusercontent.com/34319929/80603680-bd5e6500-89fe-11ea-81b6-825511b09453.png)
+
 
 
 
