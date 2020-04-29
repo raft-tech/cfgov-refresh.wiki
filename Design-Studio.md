@@ -3,7 +3,6 @@ We use the Design Studio process to make sure that we are considering as many so
 
 We will often use Figma, a collaborative tool, to bring in local as well as remote team members in on the Design Studio.  For CFPB, the My Money Calendar, the UX Designer led us through a series of exercises and we came up with our own solutions.  Each member presented their thought process and then there was a voting process.  Here is a look at one of our scratchboards after a Design Studio.
 
-![Screen Shot 2020-04-28 at 8 33 20 PM](https://user-images.githubusercontent.com/34319929/80550876-8bfa8080-898f-11ea-8f35-7d93d207771e.png)
-
+![Screen Shot 2020-04-29 at 9 46 08 AM](https://user-images.githubusercontent.com/34319929/80603682-bdf6fb80-89fe-11ea-889b-7352164b1829.png)
 
 
