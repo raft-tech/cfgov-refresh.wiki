@@ -18,4 +18,5 @@ Below are screenshots of the two approaches:
 ![WizardExpenseInput](https://user-images.githubusercontent.com/34319929/80549417-302df880-898b-11ea-84f6-f9c8323bf095.png)
 
 ### Calculator Image
+![CalculatorApproach](https://user-images.githubusercontent.com/34319929/80549420-33c17f80-898b-11ea-8f3d-65d81d25ef14.png)
 
