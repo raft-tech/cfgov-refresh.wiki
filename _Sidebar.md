@@ -6,7 +6,7 @@
 
 ### Process
 
-#### Research Sprints
+#### Research
 
 - [Overview](https://github.com/raft-tech/cfgov-refresh/wiki/Research-Sprints)
 - Outcome
@@ -15,7 +15,7 @@
   - [Content and Style Guide](https://github.com/raft-tech/cfgov-refresh/wiki/Content-Strategy-and-Style-Guide)
 - [User Research](https://github.com/raft-tech/cfgov-refresh/wiki/User-Research)
 
-#### Design Sprints
+#### Design Documents
 
 - [Concept Modeling](https://github.com/raft-tech/cfgov-refresh/wiki/Concept-Modeling)
 - [Design Studio](https://github.com/raft-tech/cfgov-refresh/wiki/Design-Studio)
@@ -24,7 +24,7 @@
 - [Accessibility](https://github.com/raft-tech/cfgov-refresh/wiki/Accessibility)
 - Testing after each round of prototypes
 
-#### Development Sprints
+#### Development Documents
 
 - [Overview](https://github.com/raft-tech/cfgov-refresh/wiki/Development-Overview)
 - My Money Calendar
