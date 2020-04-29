@@ -1,1 +1,11 @@
-asfasdf
+THESE ARE NOTES ONLY
+
+Testing prototypes with possible users is critical to defining what the end product will look likeTesting prototypes is an inherent part of finalizing designs. Nobody wants to wonder why users are not utilizing an app the way it should be utilized or why they can’t seem to complete a purchase on your website. And nobody wants to rework something that’s already been shipped. 
+
+Conducting tests as early as the prototyping stage can help you avoid these unfortunate scenarios. User research with can help you validate your current design and uncover new areas of focus for the next iteration. Us
+
+One of the main reasons to create prototypes, for digital products but also across all industries, is to test and validate your designs. With prototypes, designers and their companies want to see if their design makes sense at all – whether or not it works if people can use it, and whether or not they even care to use it.
+
+Prototypes rarely exist as a single iteration. They’re typically a series of versions that allow for comparison and ultimately choosing the best solution. Hence, there are prototypes of cars presented to the public, sample collections in the fashion industry, floor plans put together by interior designers used to visualize if all the elements will fit in the space, architectural prototypes used to test materials or airflows in ventilation, and industrial designers produce prototypes to achieve the most ergonomic forms for their products. 
+
+Prototypes are not only created for designers to test but for actual users to test as well. It’s important to get input from those who are not immersed in the design process and don’t know how the designed object is supposed to work. This outsider’s perspective is often the most useful as it’s unclouded by a concept of how the design should behave. You can achieve these types of insights even when testing with participants that do not have domain expertise and are not necessarily your target user. Testing early on in the design process include savin
