@@ -4,7 +4,7 @@ Our initial background and information workshop is critical to setting the team 
 What is the goal of the business or agency.  What do they _do_ for their customers?
 #### Background
 What are the _Jobs to be Done_ and _Problem Scenarios_ that we are trying to solve?
-####Current Solution
+#### Current Solution
 How are these problems currently being solved?
    - Usability issues:  What is unacceptable about the current solution from the user' standpoint.
    - Technical issues:  What are the technical issues that influenced the client to look for an alternative
