@@ -29,7 +29,7 @@ We follow user-centered design and agile development practices to develop the to
  - _Communication_: Determine other stakeholders that need to be updated and intervals. 
 
 ### Progress
-* We are tracking the work on our CFPB Enterprise GitHub Project board.
+* We are tracking the work on the CFPB Enterprise GitHub Project board.
 
 
 
