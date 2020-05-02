@@ -1,23 +1,38 @@
-Welcome! This wiki is home to research, design, and planning documentation efforts for the Digital Money Tools project for the Consumer Financial Projection Bureau.
+Welcome! This wiki is home to research, design, and planning documentation efforts for the Digital Money Tools project for the Consumer Financial Projection Bureau (CFPB).
 
-## Background
-The Consumer Financial Protection Bureau (CFPB) was established a single point of accountability in the federal government for consumer financial protection that was previously shared by seven federal agencies.  One of their goals is to promote financial education.  In FY2017, CFPB launched the “Your Money, Your Goals” initiative in order to support consumers as they analyze their financial situation and improve their credit history.  This paper and PDF-based toolkit has been downloaded more than 100,000 times from the CFPB website.  The subsequent release of companion paper book and pamphlet bundles (in FY2017 and 2018) that focuses on these same issues has been requested more than 325,000 times.
+## Problem Statement
+CFPB's “Your Money, Your Goals” (YMYG) initiative supports consumers as they analyze their financial situation and improve their credit history through paper book, pamphlet bundles, and PDF-based toolkits. It is challenging for consumers to get a true financial picture of their current situation without doing considerable calculations. CFPB has contracted Raft LLC to re-envision the current paper-based toolkits as cost-effective, accessible, “mobile-first” digital tools. The goal is to improve consumers' financial posture, literacy, and money management skills. 
 
-CFPB has contracted our company, Raft, LLC to re-envision their current paper-based tools as cost-effective, accessible, “mobile-first” digital tools.  We have begun with the highest priority tools, those that encourage consumers to improve their monthly cashflow.
+Tool 1: My Money Calendar
+Tool 2: True Cost of Credit Tool
+Tool 3: Read your Credit Score  
 
-We are developing these tools using the best practices of Lean and Agile development, always focusing on the user and what their needs are.  
+## Overall Approach
+We follow user-centered design and agile development practices to develop the tool. The product backlog, milestone and sprint planning will be managed in GitHub and we will use remote collaboration tools including Mural, Figma, Mattermost, OneDrive to perform work and prepare deliverables.
 
-## Approach
-We believe strongly in full collaboration with the client.  We understand that there is an always an existing infrastructure, methods and guidelines that we need to work with.  To promote this belief, we approach all projects with a collaborative mindset.
+### Cadence
+**Milestone planning and retro**: Every 6 weeks. Milestone planning is relative, defines the milestone goal, and puts the user story/issues in three upcoming sprints. Milestone retro refines the relativeness.
+<br/> **Sprint planning**: Every 2 weeks. Sprint planning defines sprint goal, evaluates user stories tagged in current sprint to form team consensus to ensure that they can be completed, and reviews to ensure each story has a description, acceptance criteria, and definition of done. Sprint planning meeting ends with everyone in the team confirming:
+* work assigned to them
+* work can be completed in that sprint 
+<br/> **Sprint Demo**: Every week to demo any progress
+<br/> **Sprint Retro**: Every 2 weeks to discuss what worked and what could be done better
+<br/> **Daily Scrums**: Held every day to discuss any roadblocks and coordination across the research, design, and development team.
 
-### Initial start up of project:
- - _Shared Understandings_:  Plan initial meetings with all internal stakeholder organizations to make sure we develop a shared understanding of what structures and assets are in existence.
- - _Technology_:  While we begin with an idea of the technology stack that we will use, we finalize this in collaboration with the client.
- - _Initial Research_: We determine what initial research needs to be done and what Agile tactics we will need to meet the requirements of CFPB.
- - _MVP_: We will form a consensus what constitutes the **MVP** as well as what is considered an **enhancement**.
- - _Communication_: We determine which internal organizations we need to meet with and at what intervals.  We set up an initial meeting schedule with this in mind.
+### Kickoff Workshop:
+ - _Shared Understandings_: Develop a shared understanding of what structures and assets are in existence.
+ - _Technology_: Discuss and finalize the technology stack.
+ - _Workflow_: Understand CFPB's Agile framework, discuss with PO, finalize the workflow. 
+ - _Discovery User Research_: Determine what user research needs to be done and what Agile tactics we will need to meet the requirements of CFPB.
+ - _MVP_: Form a consensus what constitutes the **MVP** as well as what is considered an **enhancement**.
+ - _Communication_: Determine other stakeholders that need to be updated and intervals. 
 
-### Process of the project:
+### Milestones
+
+### Progress
+
+
+Process of the project:
 In order to complete the research, development, testing and deployment cycles, we use Sprint methodologies.  Here are the actions that happens on an on-going basis, based on Sprint cycling:
  - Creation and maintenance of a product backlog
  - Primary development of the MVP, inclusive the following
