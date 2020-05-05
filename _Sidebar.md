@@ -5,8 +5,13 @@
 - [Outcomes Workshop](https://github.com/raft-tech/cfgov-refresh/wiki/Outcomes-Workshop)
 
 ### Process
-#### [Project cadence](https://github.com/raft-tech/cfgov-refresh/wiki/Project-cadence)
-#### [Tools we used](https://github.com/raft-tech/cfgov-refresh/wiki/Tools-Used)
+ - [Project cadence](https://github.com/raft-tech/cfgov-refresh/wiki/Project-cadence)
+ - [Tools we used](https://github.com/raft-tech/cfgov-refresh/wiki/Tools-Used)
+ - Working in Github
+   - Adding issues
+     - [User stories](https://github.com/raft-tech/cfgov-refresh/wiki/User-Story)
+     - [Acceptance Criteria](https://github.com/raft-tech/cfgov-refresh/wiki/Acceptance-Criteria)
+     - [Definition of Done](https://github.com/raft-tech/cfgov-refresh/wiki/Definition-of-Done)
 
 #### User Research
 
@@ -30,12 +35,7 @@
 #### Development Documents
 
 - [Overview and Tools Used](https://github.com/raft-tech/cfgov-refresh/wiki/Development-Overview)
-#### Working in Github
 
-- Adding issues
-  - [User stories](https://github.com/raft-tech/cfgov-refresh/wiki/User-Story)
-  - [Acceptance Criteria](https://github.com/raft-tech/cfgov-refresh/wiki/Acceptance-Criteria)
-  - [Definition of Done](https://github.com/raft-tech/cfgov-refresh/wiki/Definition-of-Done)
 - Code review
   - [Pull Requests](https://github.com/raft-tech/cfgov-refresh/wiki/Pull-Request-Template)
   - Merge Process
@@ -46,10 +46,10 @@
 - [Technical Links](https://github.com/raft-tech/cfgov-refresh/wiki/Technical-Links-Page)
   
 
-#### [Quality Assurance](https://github.com/raft-tech/cfgov-refresh/wiki/Quality-Assurance-(QA))
+#### Quality Assurance (QA)
+- [Overview and Tools Used](https://github.com/raft-tech/cfgov-refresh/wiki/Quality-Assurance-(QA))
 
 #### Usability Testing
-
 - [Overview and Tools Used](https://github.com/raft-tech/cfgov-refresh/wiki/Testing-Overview)
 - User flows
 - [MMC: Round 1 Usability Testing Plan](https://gorafttech.sharepoint.com/:w:/r/sites/ExternalProjects/_layouts/15/Doc.aspx?sourcedoc=%7BBADEE96F-F554-4BA2-997A-17E096040756%7D&file=myMoneyCalendar_ExternalUsabilityTesting_Round1.docx&action=default&mobileredirect=true)
