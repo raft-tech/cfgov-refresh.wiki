@@ -8,3 +8,4 @@ The following links provide background and instruction on a variety of issues pe
 - [Console Logger](https://github.com/raft-tech/cfgov-refresh/wiki/Console-Logger-Module)
 - [Deploying to Internal Staging](https://github.com/raft-tech/cfgov-refresh/wiki/Deploying-Branches-to-Heroku-%5BWIP%5D)
 - [Workflow](https://github.com/raft-tech/cfgov-refresh/wiki/Git-Workflow-%5BWIP%5D)
+- [Keeping Current with Upstream](https://github.com/raft-tech/cfgov-refresh/wiki/Keeping-Current-with-Upstream)
