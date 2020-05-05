@@ -6,7 +6,7 @@ Raft recognizes that the world is moving fast and so does technology.  As part o
 5. Strong security
 6. Progressive web apps
 
-After several knowledge transfer meetings with both development teams, we developed the following overview diagram to help our team understand the complexities of their architecture.  Below the diagram, is an overview description of the workflow between the CFPB and Raft.  More technical notes are available here.
+After several knowledge transfer meetings with both development teams, we developed the following overview diagram to help our team understand the complexities of their architecture.  Below the diagram, is an overview description of the workflow between the CFPB and Raft.  More technical notes are available ([here](https://github.com/raft-tech/cfgov-refresh/wiki/Technical-Links-Page)).
 
 ### Infrastructure Diagram:
 
