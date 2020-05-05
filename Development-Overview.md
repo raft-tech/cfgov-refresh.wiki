@@ -15,24 +15,21 @@ After several knowledge transfer meetings with both development teams, we develo
 
 ### Development Process Narrative
 
-* Raft has created a fork of the CFPB main cfgov-refresh (now referred to as the Upstream).  This fork is located in Github at [Upstream](https://github.com/raft-tech/cfgov-refresh).
-* A main feature branch on the Raft fork that will be used for the first Money Tool has been created and it is called 'M and create separate branches for each feature 
+- **Primary development**
+   - Raft has created a fork of the CFPB main cfgov-refresh (now referred to as the Upstream).  This fork is located in Github at [Raft Fork](https://github.com/raft-tech/cfgov-refresh).
+   - A main feature branch on the Raft fork that will be used for the first Money Tool has been created and it is called 'My-Money-Calendar'.  All feature branches will be created off of this branch. 
+   - Each developer working on the project has a has a cloned version of the 'My-Money-Calendar' branch to work from.
+- **Integrating code into Raft server**
+   - Developers who are ready to merge their code with the 'My-Money-Calendar' branch, go through an internal Raft review by creating a Pull Request from their feature to the 'My-Money-Calendar' branch. 
+   - Once the PR has passed its review, it is merged into the 'My-Money-Calendar' branch.
+   - **Internal Raft Staging**: We have established a Heroku staging server and, as needed for internal Raft review, the current code on this branch may be pushed up to it.
+- **Integrating code into CFPB server**
+   - At regular intervals, Raft will push the code from the Raft server to the branch of the same name on the CFPB server and tag relevant stakeholders to do a code review.  
+   - Once the code is on the CFPB server, we can request to push it to a CFPB internal development server for review by CFPB stakeholders.
+   - When requested by Raft, the code will be reviewed by the CFPB development team.
+   - Once it is approved, it will be merged to their Master branch.
+   - While the app will be part of their Master branch, it will not be visible until the 'disabled' flag is changed to 'enabled' at a date when the stakeholders agree.
 
-Each developer has a cloned version of the above repo to work on. 
 
-Our current Pull Requests are made to the above repo with internal development review and acceptance. 
 
-Once we have a feature developed and perform a successful internal review/acceptance, we will create a PR to cfpb/cfgov-refresh (one branch for each tool we develop) and tag relevant folks to do a code review.  
-
-Once the development of a tool is completely done, we will open a PR to merge cfpb/cfgov-refresh (tool branch) into cfpb/cfgov-refresh (master) branch 
-
-We currently have a staging version hosted on Heroku in order to receive internal feedback. 
-
-Once we have access to Mattermost to provision cfgov-refresh servers to deploy a branch, we will deploy a development branch to cfgov-refresh servers by following the guidance described in this page: https://github.cfpb.gov/CFGOV/platform/wiki/Feature-branch-deployments-to-dev-servers 
-
-Questions:  
-
-Is there an alternate CFPB internal area where we can host a staging site for Raft’s own internal review? 
-
-At what point should we request code reviews? 
 
