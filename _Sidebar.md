@@ -36,7 +36,7 @@
 - [Technical Links](https://github.com/raft-tech/cfgov-refresh/wiki/Technical-Links-Page)
   
 
-#### QA
+#### [Quality Assurance](https://github.com/raft-tech/cfgov-refresh/wiki/Quality-Assurance-(QA))
 
 #### Usability Testing
 
