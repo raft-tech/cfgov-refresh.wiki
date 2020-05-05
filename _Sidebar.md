@@ -37,15 +37,12 @@
   - Developer Tools
     - [Console Logger](https://github.com/raft-tech/cfgov-refresh/wiki/Console-Logger-Module)
     - [Seeding the IDB Database](https://github.com/raft-tech/cfgov-refresh/wiki/Seeding-the-IDB-Database)
-- Technical
-  - [CFPB/MMT Structure/Process Overview](https://gorafttech.sharepoint.com/sites/ExternalProjects/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FExternalProjects%2FShared%20Documents%2FCFPB%2FDigital%20Money%20Tools%2FDevelopment%2FCFPB%5FMMT%20Structure%20and%20Process%20Overview%2Epdf&parent=%2Fsites%2FExternalProjects%2FShared%20Documents%2FCFPB%2FDigital%20Money%20Tools%2FDevelopment)
+- [CFPB/MMT Structure/Process Overview](https://gorafttech.sharepoint.com/sites/ExternalProjects/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FExternalProjects%2FShared%20Documents%2FCFPB%2FDigital%20Money%20Tools%2FDevelopment%2FCFPB%5FMMT%20Structure%20and%20Process%20Overview%2Epdf&parent=%2Fsites%2FExternalProjects%2FShared%20Documents%2FCFPB%2FDigital%20Money%20Tools%2FDevelopment)
+- [Technical Links Page](https://github.com/raft-tech/cfgov-refresh/wiki/Technical-Links-Page/_edit)
+  
   - [Deploying to Internal Staging](https://github.com/raft-tech/cfgov-refresh/wiki/Deploying-Branches-to-Heroku-%5BWIP%5D)
   - [Workflow](https://github.com/raft-tech/cfgov-refresh/wiki/Git-Workflow-%5BWIP%5D)
-  - [Recreating locally](https://github.com/raft-tech/cfgov-refresh/wiki/Re-creating-your-local-DB/_edit)
-  - [Seeding the IDB DB](https://github.com/raft-tech/cfgov-refresh/wiki/Seeding-the-IDB-Database)
-  - [Random Notes on Running in Dev Mode-MM](https://gorafttech.sharepoint.com/:w:/r/sites/ExternalProjects/_layouts/15/Doc.aspx?sourcedoc=%7BB1AF9D99-2DF5-47D3-8E34-8AF1FB7AD924%7D&file=Git%20Workflow.docx&action=default&mobileredirect=true)
-  - [Yarn and NPM Caching Gotchas](https://github.com/raft-tech/cfgov-refresh/wiki/Yarn-NPM-Caching-Gotchas)
-  - [Deploying to a CFPB Dev Server](https://github.com/raft-tech/cfgov-refresh/wiki/Deploying-to-a-CFPB-dev-server)
+  
 
 #### QA
 
