@@ -33,7 +33,6 @@
   - [Event forms](https://github.com/raft-tech/cfgov-refresh/pull/6)
   - [Week-based UI](https://github.com/raft-tech/cfgov-refresh/pull/9)
   - [Strategies](https://github.com/raft-tech/cfgov-refresh/pull/10)
-  - [Keeping Current with Upstream](https://github.com/raft-tech/cfgov-refresh/wiki/Keeping-Current-with-Upstream)
 - [CFPB/MMT Structure/Process Overview](https://gorafttech.sharepoint.com/sites/ExternalProjects/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FExternalProjects%2FShared%20Documents%2FCFPB%2FDigital%20Money%20Tools%2FDevelopment%2FCFPB%5FMMT%20Structure%20and%20Process%20Overview%2Epdf&parent=%2Fsites%2FExternalProjects%2FShared%20Documents%2FCFPB%2FDigital%20Money%20Tools%2FDevelopment)
 - [Technical Links](https://github.com/raft-tech/cfgov-refresh/wiki/Technical-Links-Page)
   
