@@ -6,19 +6,18 @@
 
 ### Process
 
-#### Research
+#### User Research
 
 - [Overview](https://github.com/raft-tech/cfgov-refresh/wiki/Research-Sprints)
-- Outcome
-  - [User personas](https://github.com/raft-tech/cfgov-refresh/wiki/Personas)
+- [User personas](https://github.com/raft-tech/cfgov-refresh/wiki/Personas)
+- Journey Maps
      - [Jane's Journey](https://gorafttech.sharepoint.com/sites/ExternalProjects/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FExternalProjects%2FShared%20Documents%2FCFPB%2FDigital%20Money%20Tools%2FUser%20Research%2FJane%27s%20Journey%2Epdf&parent=%2Fsites%2FExternalProjects%2FShared%20Documents%2FCFPB%2FDigital%20Money%20Tools%2FUser%20Research)
      - [Bill's Journey](https://gorafttech.sharepoint.com/sites/ExternalProjects/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FExternalProjects%2FShared%20Documents%2FCFPB%2FDigital%20Money%20Tools%2FUser%20Research%2FBill%27s%20Journey%2Epdf&parent=%2Fsites%2FExternalProjects%2FShared%20Documents%2FCFPB%2FDigital%20Money%20Tools%2FUser%20Research)
-  - [Design Principles](https://github.com/raft-tech/cfgov-refresh/wiki/Design-Overview)
-  - [Content and Style Guide](https://github.com/raft-tech/cfgov-refresh/wiki/Content-Strategy-and-Style-Guide)
 - User Research
 
 #### Design Documents
-
+- [Design Principles](https://github.com/raft-tech/cfgov-refresh/wiki/Design-Overview)
+- [Content and Style Guide](https://github.com/raft-tech/cfgov-refresh/wiki/Content-Strategy-and-Style-Guide)
 - [Concept Modeling](https://github.com/raft-tech/cfgov-refresh/wiki/Concept-Modeling)
 - [Design Studio](https://github.com/raft-tech/cfgov-refresh/wiki/Design-Studio)
 - [User Flow](https://github.com/raft-tech/cfgov-refresh/wiki/User-Flow)
@@ -44,10 +43,7 @@
 - User flows
 - [MMC: Round 1 Usability Testing Plan](https://gorafttech.sharepoint.com/:w:/r/sites/ExternalProjects/_layouts/15/Doc.aspx?sourcedoc=%7BBADEE96F-F554-4BA2-997A-17E096040756%7D&file=myMoneyCalendar_ExternalUsabilityTesting_Round1.docx&action=default&mobileredirect=true)
 
-#### User Research
 
-- (Focus on UX improvements based on usability testing)
-- (screen shots)
 
 #### Working in Github
 
