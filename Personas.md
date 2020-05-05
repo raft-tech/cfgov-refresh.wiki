@@ -20,7 +20,7 @@ Jane has been married for the past 20 years. Just recently, her husband passed a
 * Most financial advice seems geared towards the young or the retired. What about people like me? 
 * I'm ashamed to admit I left all the finances to my husband and I don't want anyone to know how out of control I feel. 
 
-
+### [Customer Journey](https://gorafttech.sharepoint.com/sites/ExternalProjects/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FExternalProjects%2FShared%20Documents%2FCFPB%2FDigital%20Money%20Tools%2FUser%20Research%2FJane%27s%20Journey%2Epdf&parent=%2Fsites%2FExternalProjects%2FShared%20Documents%2FCFPB%2FDigital%20Money%20Tools%2FUser%20Research)
 
 
 ***
