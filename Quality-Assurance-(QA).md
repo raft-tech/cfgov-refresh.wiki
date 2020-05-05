@@ -1,7 +1,11 @@
-Then you can start to actually assure the quality of your software through a range of means:
+There are Quality Assurance tasks carried out in every sprint that we complete.  We consider internal testing in the following ways:
+Unit testing is a software development process in which the smallest testable parts of an application, called units, are individually and independently scrutinized for proper operation. Unit testing can be done manually but is often automated.
+- **Unit tests**: We develop algorithms to test the smallest parts of each application in an automated way.  These are developed as we build the code so that we have a well-functioning frontend application from the beginning. 
 
-Unit tests: built into the code will ensure that the code is performing as it should be, this is essential to having a well functioning front end environment. These will often be built by developers in the early stages of development.
-Exploratory testing: Using a number of people to test the software, recording their environments and any bugs which they may find. This is a case of allowing users to completely explore the software whilst being vigilant to the outcome of their actions. Once recorded, these bugs can be fixed by the developers to improve the quality of the software, after which it is advisable to have a further exploratory test or regression test.
-Test Case testing: Writing a series of steps which need to be completed with successful outcomes in order to ensure the quality. E.g for an eCommerce platform, this might include running through all the necessary steps to make a payment, whilst also testing incorrect information to acquire a broad set of results outlining the functionality.
-Automated testing: is likely to be used to test quality further into the development process as it is a more complex process in which tests are written in code to be run on the software to check the functionality and quality. Automation is time consuming to maintain as it needs to be refined every time the code is changed, so this would likely not be a principle action to take to test software quality.
-In broader terms, principally Quality Assurance testing would be carried out across a number device / browser / version combinations for the best coverage and results. There are a number of other factors to consider such as the effectiveness of the people testing your software and the time it is taking. However, I hope this broad explanation is helpful.
+- **Automated testing**: In the case of the Money Tools, there is a suite of technology that is run on the CFPB-side to make sure that all code is working correctly.
+
+- **Exploratory testing**: Sprints for this type of testing begin when the principle development of the app is 75% complete.  Development and design team members have tasks within several sprints to test the app in identified _devices_, _environments_ and _operating systems_.  The apps are also reviewed for content, logic and accessibility.  Each QA tester records their results using a QA Test Plan designed specifically for the project.  Feedback from this internal testing are reviewed and differentiated between bugs, enhancements and additional features.  They are quantified and added to the project backlog in priority order.
+
+My Money Calendar QA Test Plan
+
+
