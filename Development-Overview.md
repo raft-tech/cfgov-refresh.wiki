@@ -15,7 +15,8 @@ After several knowledge transfer meetings with both development teams, we develo
 
 ### Development Process Narrative
 
-* Raft has created a fork of the CFPB main cfgov-refresh (now referred to as the Upstream).  This fork is located in Github at  https://github.com/raft-tech/cfgov-refresh and create separate branches for each feature 
+* Raft has created a fork of the CFPB main cfgov-refresh (now referred to as the Upstream).  This fork is located in Github at [Upstream](https://github.com/raft-tech/cfgov-refresh).
+* A main feature branch on the Raft fork that will be used for the first Money Tool has been created and it is called 'M and create separate branches for each feature 
 
 Each developer has a cloned version of the above repo to work on. 
 
