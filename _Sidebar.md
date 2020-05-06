@@ -5,7 +5,7 @@
 - [Outcomes Workshop](https://github.com/raft-tech/cfgov-refresh/wiki/Outcomes-Workshop)
 
 ### Process
- - [Project cadence](https://github.com/raft-tech/cfgov-refresh/wiki/Project-cadence)
+ - [Agile Practice](https://github.com/raft-tech/cfgov-refresh/wiki/Agile-Practice)
  - [Tools we used](https://github.com/raft-tech/cfgov-refresh/wiki/Tools-Used)
  - Working in Github
    - Adding issues
