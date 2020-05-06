@@ -1,29 +1,39 @@
-We foster on-going collaborative communication between team members and the client through the use of Agile methodologies.  One of the Agile Manifesto’s tenets is that the “most efficient and effective method of 
-conveying information to and within a development team is face-to-face conversation.” Often our meetings with CFPB are actually by video, but we use the following techniques to create virtuous cycles of build, measure, learn to achieve success. 
+We foster on-going communication between team members and the client through the use of **_Agile_** methodologies.  One of the Agile Manifesto’s tenets is that the _“most efficient and effective method of 
+conveying information to and within a development team is face-to-face conversation.”_ Often our meetings with CFPB are actually by live video, but we use the following techniques to create virtuous cycles of **_build_**, **_measure_**, **_learn_** through our online collaboration. 
 
-We most closely adhere to the Scrum style of agile.  Scrum is characterised by cycles or stages of development, known as sprints, and by the maximisation of development time for a software product. It is usually used in the management of development projects for software products, but it can also be used in a business-related context.Th is, undoubtedly, the most used of the many frameworks of the Agile methodology. Scrum is characterised by cycles or stages of development, known as sprints, and by the maximisation of development time for a software product. It is usually used in the management of development projects for software products, but it can also be used in a business-related context.
+We most closely adhere to the **_Scrum_** style of agile.  We maximize our development time through cycles of research, design and development with **_sprints_**.
 
-Design Thinking
-Design Sprints
-Hypothesis-driven development
+## Cadence  
+With CFPB, we have chosen to work in two-week sprints.  Each sprint has an articulated _Sprint Goal_ and a _Sprint Backlog_ that includes a set of issues that are pertinent to the Goal.  In every sprint, we include at least one issue (and, possibly multiple issues) that addresses **testing** and **accessibility**.  Both of these issues are critical to delivering useful and functional software.
 
-* Sprint planning meeting every two weeks
-* Discuss and label items for design, dev, content, research.
-* End w/ everyone (1) understanding what work is assigned to them (2) right amount of work assigned
-* Sprint retrospective end of sprint
-* Daily scrums
-* Weekly Meeting to do demos, ask clarifying questions, touch base, brainstorming sessions, etc.
+## Meetings
+The goal of every meeting is two-fold:
+   - Everyone understands what work they are responsible for 
+   - The right amount of work assigned so that each team member is successful yields success in the project.
 
 
-On-going collaborative communication through Agile methodologies 
+#### Daily Scrums
+This daily meeting is the heart of all of our projects.  They are short.  The only item on the agenda is that each member of the team reports on their work:
+   - their progress on work from the previous day
+   - their plans for the next day
+   - any obstacles they anticipate  
+
+There are many advantages to this but we have seen, as a top benefit, that the team develops regular shared understandings of all aspects of the effort.
+
+#### Sprint planning
+We kickoff the sprint with a _sprint planning meeting_, about an hour in length, to discuss the primary objective for the sprint.  During sprint planning, we groom the backlog, identifying the user stories to be tackled and level of effort required to complete the backlog.  The Raft team as well as CFPB stakeholders participate in these meetings.
+
+#### Sprint Retrospective
+We end the sprint with a _sprint retrospective meeting_, also an hour in length.  Included in this meeting is a review of all items that were included in the backlog and any trouble areas that arise.  This is an opportunity to ask ask clarifying questions present progress on the project.  Both the Raft team and the CFPB team are participants in these meetings also.
+
+### Other meetings
+
+- We scheduled at least one other meeting with CFPB every other week to "touch base" on issues that may require more time to explore.
+- We expect to have one to two more, topic specific meetings within our team.  Some of those meetings have been used as brainstorming sessions, design studios, and other types of collaborative thinking that requires more time than than is available in the more structured meetings described above.
 
 
 
-Two-week Sprints: We, typically, work in two-week sprints.  Included in these meetings are the internal Raft, LLC team for the project as well as the Product Owner and other identified stakeholders within NIHMD. 
 
-Sprint Planning:  We start with a sprint planning meeting, about an hour in length, to complete the to discuss the primary objective for the sprint the backlog grooming, identifying the list of tasks and user stories that will be tackled.  
-
-Retrospective:  We end the sprint with a sprint retrospective, also an hour in length.  This will include a review of any items that have been closed out, problem areas, and any demonstrations that may be ready. 
 
  
 
