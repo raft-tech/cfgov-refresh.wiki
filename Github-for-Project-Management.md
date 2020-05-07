@@ -11,12 +11,11 @@ We have managed the Money Tools project through the **_Issues_** and **_Project_
 
 ### Issues
 
-Communications through GitHub happen through any task or Issue.  An Issue is create in Github that holds all critical details for the inclusion of a particular **_[User Story](https://github.com/raft-tech/cfgov-refresh/wiki/User-Story)_** in the application.  The Issue crystalizes what the **_[Acceptance Criteria](https://github.com/raft-tech/cfgov-refresh/wiki/Acceptance-Criteria)_** and the **_[Definition of Done](https://github.com/raft-tech/cfgov-refresh/wiki/Definition-of-Done)_** will be in order to close the Issue.  It includes the  Each Issue functions as a communication thread where documents can be linked or uploaded.  Notes, instructions and feedback can be added to the thread and there is built-in basic word-processing.  Stakeholders, including internal Raft team members and NIHMD stakeholders can be easily notified that their input is requested.  This type of collaborative electronic communication can minimize meetings and shorten decision-making time. 
+Communications through GitHub happen through any task or Issue.  An Issue is create in Github that holds all critical details for the inclusion of a particular **_[User Story](https://github.com/raft-tech/cfgov-refresh/wiki/User-Story)_** in the application.  The Issue crystalizes what the **_[Acceptance Criteria](https://github.com/raft-tech/cfgov-refresh/wiki/Acceptance-Criteria)_** and the **_[Definition of Done](https://github.com/raft-tech/cfgov-refresh/wiki/Definition-of-Done)_** will be in order to close the Issue.  
 
- - Adding issues
-     - [User stories](https://github.com/raft-tech/cfgov-refresh/wiki/User-Story)
-     - [Acceptance Criteria](https://github.com/raft-tech/cfgov-refresh/wiki/Acceptance-Criteria)
-     - [Definition of Done](https://github.com/raft-tech/cfgov-refresh/wiki/Definition-of-Done)
+Communications about particular User Stories is conducted within the communication thread for that Issue.  It is within the thread that updates, artifacts and progress is captured.  All notes, instructions and feedback between the teams is also recorded here.  Stakeholders, including internal Raft team members and CFPB stakeholders are easily notified that their input is requested.  This type of collaborative electronic communication can minimize meetings and shorten decision-making time. 
+
+
 
 ### Projects
 All granular teamcommunication
