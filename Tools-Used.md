@@ -1,6 +1,7 @@
 * Communication
    - Mattermost and Zoom
+* Microsoft 365 suite of products
+Outlook: mail and calendar
+Sharepoint
 
-* Onedrive 
-   - for documents
 * Can’t think of others we used.
