@@ -29,10 +29,7 @@
 #### Development Documents
 
 - [Overview and Tools Used](https://github.com/raft-tech/cfgov-refresh/wiki/Development-Overview)
-
-- Code review
-  - [Pull Requests](https://github.com/raft-tech/cfgov-refresh/wiki/Pull-Request-Template)
-  - Merge Process
+- GitHub for Code Management
 - Progress of the My Money Calendar
   - [Event forms](https://github.com/raft-tech/cfgov-refresh/pull/6)
   - [Week-based UI](https://github.com/raft-tech/cfgov-refresh/pull/9)
