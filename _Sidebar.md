@@ -6,8 +6,8 @@
 
 ### Process
  - [Agile Practice](https://github.com/raft-tech/cfgov-refresh/wiki/Agile-Practice)
- - [Tools we used](https://github.com/raft-tech/cfgov-refresh/wiki/Tools-Used)
  - [Github for Project Management](https://github.com/raft-tech/cfgov-refresh/wiki/Github-for-Project-Management)
+ - [Other Supporting Tools](https://github.com/raft-tech/cfgov-refresh/wiki/Tools-Used)
 
 #### User Research
 
