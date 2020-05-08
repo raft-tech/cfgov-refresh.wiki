@@ -1,21 +1,21 @@
-### Project Kickoff Workshops
+## Project Kickoff Workshops
 
 - [Overview and Background Workshop](https://github.com/raft-tech/cfgov-refresh/wiki/Background-and-Information-Workshop)
 - [Technical Approach Workshop](https://github.com/raft-tech/cfgov-refresh/wiki/Technical-Approach-Workshop)
 - [Outcomes Workshop](https://github.com/raft-tech/cfgov-refresh/wiki/Outcomes-Workshop)
 
-### Process
+## Process
  - [Agile Practice](https://github.com/raft-tech/cfgov-refresh/wiki/Agile-Practice)
  - [Github for Project Management](https://github.com/raft-tech/cfgov-refresh/wiki/Github-for-Project-Management)
  - Other Supporting Tools
 
-#### User Research
+## User Research
 
 - [Overview and Tools Used](https://github.com/raft-tech/cfgov-refresh/wiki/Research-Sprints)
 - [User personas](https://github.com/raft-tech/cfgov-refresh/wiki/Personas)
 - [Journey Maps](https://gorafttech.sharepoint.com/sites/ExternalProjects/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FExternalProjects%2FShared%20Documents%2FCFPB%2FDigital%20Money%20Tools%2FUser%20Research%2FJourneyMaps%2Epdf&parent=%2Fsites%2FExternalProjects%2FShared%20Documents%2FCFPB%2FDigital%20Money%20Tools%2FUser%20Research)
 
-#### Design Documents
+## Design Documents
 - [Design Overview and Tools Used](https://github.com/raft-tech/cfgov-refresh/wiki/Design-Overview-and-Tools-Used)
 - [Content and Style Guide](https://github.com/raft-tech/cfgov-refresh/wiki/Content-Strategy-and-Style-Guide)
 - [Concept Modeling](https://github.com/raft-tech/cfgov-refresh/wiki/Concept-Modeling)
@@ -25,7 +25,7 @@
 - [Accessibility](https://github.com/raft-tech/cfgov-refresh/wiki/Accessibility)
 - Testing after each round of prototypes
 
-#### Development Documents
+## Development Documents
 
 - [Overview and Tools Used](https://github.com/raft-tech/cfgov-refresh/wiki/Development-Overview)
 - GitHub for Code Management
@@ -36,16 +36,16 @@
 - [Technical Links](https://github.com/raft-tech/cfgov-refresh/wiki/Technical-Links-Page)
   
 
-#### Quality Assurance (QA)
+## Quality Assurance (QA)
 - [Overview and Tools Used](https://github.com/raft-tech/cfgov-refresh/wiki/Quality-Assurance-(QA))
 
-#### Usability Testing
+## Usability Testing
 - [Overview and Tools Used](https://github.com/raft-tech/cfgov-refresh/wiki/Testing-Overview)
 - [MMC: Round 1 Usability Testing Plan](https://gorafttech.sharepoint.com/:w:/r/sites/ExternalProjects/_layouts/15/Doc.aspx?sourcedoc=%7BBADEE96F-F554-4BA2-997A-17E096040756%7D&file=myMoneyCalendar_ExternalUsabilityTesting_Round1.docx&action=default&mobileredirect=true)
 
 
-#### Deployment
+## Deployment
 
 - Overview and Tools Used
 
-#### Key Documents
+## Key Documents
