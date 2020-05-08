@@ -1,4 +1,5 @@
-Our design process, in general, consists of four main areas and their activities.  Included are the tools we selected for the activities.
+Our design process, in general, consists of four main areas and their activities.  Included are any tools we used.
+
 #### Framing the problem
 - User research
 - Competitive analysis
@@ -6,7 +7,7 @@ Our design process, in general, consists of four main areas and their activities
 
 Tools:  Mural
 
-#### Exploring the solution space
+#### Exploring the solution space - Ideation
 - brainstorming
 - sketching
 
