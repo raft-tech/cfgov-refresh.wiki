@@ -16,7 +16,7 @@
 - [Journey Maps](https://gorafttech.sharepoint.com/sites/ExternalProjects/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FExternalProjects%2FShared%20Documents%2FCFPB%2FDigital%20Money%20Tools%2FUser%20Research%2FJourneyMaps%2Epdf&parent=%2Fsites%2FExternalProjects%2FShared%20Documents%2FCFPB%2FDigital%20Money%20Tools%2FUser%20Research)
 
 #### Design Documents
-- [Overview and Tools Used](https://github.com/raft-tech/cfgov-refresh/wiki/Design-Overview)
+- [Design Overview and Tools Used](https://github.com/raft-tech/cfgov-refresh/wiki/Design-Overview-and-Tools-Used)
 - [Content and Style Guide](https://github.com/raft-tech/cfgov-refresh/wiki/Content-Strategy-and-Style-Guide)
 - [Concept Modeling](https://github.com/raft-tech/cfgov-refresh/wiki/Concept-Modeling)
 - [Design Studio](https://github.com/raft-tech/cfgov-refresh/wiki/Design-Studio)
