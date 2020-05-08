@@ -9,6 +9,7 @@ The goal of framing of a design problem is to formulate the problem and understa
 Tools:  Mural
 
 #### Exploring the solution space - Ideation
+We generate a lot of ideas as a way to generate a high-quality solution to the problem.
 - brainstorming
 - sketching
 
