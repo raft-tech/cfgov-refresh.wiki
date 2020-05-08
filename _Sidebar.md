@@ -13,7 +13,7 @@
 
 - [Overview and Tools Used](https://github.com/raft-tech/cfgov-refresh/wiki/Research-Sprints)
 - [User personas](https://github.com/raft-tech/cfgov-refresh/wiki/Personas)
-- [Journey Maps](https://gorafttech.sharepoint.com/sites/ExternalProjects/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FExternalProjects%2FShared%20Documents%2FCFPB%2FDigital%20Money%20Tools%2FUser%20Research%2FJourneyMaps%2Epdf&parent=%2Fsites%2FExternalProjects%2FShared%20Documents%2FCFPB%2FDigital%20Money%20Tools%2FUser%20Research)
+- [Journey Maps]
 
 ## Design Documents
 - [Design Overview and Tools Used](https://github.com/raft-tech/cfgov-refresh/wiki/Design-Overview-and-Tools-Used)
