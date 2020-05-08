@@ -1,8 +1,8 @@
 ## Raft Content Guide Overview
 ### Introduction
 Your Money, Your Goals (YMYG) is a set of financial empowerment materials for organizations that help people meet their financial goals by increasing their knowledge, skills, and resources. This wiki was created as a summary amalgamation of Raft's Best Practices and three separate guides: 
-- [CFPB Bureau Editorial Guidelines]( https://gorafttech.sharepoint.com/:w:/s/ExternalProjects/EWAul6em9DtMgcHA3JMChUsBUvOkBCQhFv8XxxEU0otnkA?e=eQN4xe)
-- [YMYG Editorial Style Guide](https://gorafttech.sharepoint.com/:w:/s/ExternalProjects/EdguF4V8aVBBsdukjhvK3eoB-hYLPA3URnC36igUNS1MrA?e=btCaZK)
+- [CFPB Bureau Editorial Guidelines]( https://gorafttech.sharepoint.com/:w:/s/ExternalProjects/EWAul6em9DtMgcHA3JMChUsBUvOkBCQhFv8XxxEU0otnkA?e=eQN4xe)🔒
+- [YMYG Editorial Style Guide](https://gorafttech.sharepoint.com/:w:/s/ExternalProjects/EdguF4V8aVBBsdukjhvK3eoB-hYLPA3URnC36igUNS1MrA?e=btCaZK)🔒
 - [The AP Stylebook](https://www.apstylebook.com/)
 
 Utilize these guides for further details on the concepts listed within this wiki. However, if you can’t find an answer in those sources, contact [CFPB_Editorial@cfpb.gov](mailto:CFPB_Editorial@cfpb.gov). In any instance where the Editorial Guidelines differ from AP Style, adhere to the Editorial Guidelines.
