@@ -1,4 +1,4 @@
-Our design process, in general, consists of four main areas and their activities.  It is a highly iterative process that includes all members of our project team and the CFPB team. 
+Our design process, in general, consists of four main areas.  It is a highly iterative process that includes all members of our project team and the CFPB team. The goal is to come up with a solution that is robust and reflects the true needs of its future users.
 
 #### Framing the problem
 - User research
