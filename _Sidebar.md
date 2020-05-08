@@ -21,7 +21,7 @@
 - [Concept Modeling](https://github.com/raft-tech/cfgov-refresh/wiki/Concept-Modeling)
 - [Design Studio](https://github.com/raft-tech/cfgov-refresh/wiki/Design-Studio)
 - [User Flow](https://github.com/raft-tech/cfgov-refresh/wiki/User-Flow)
-- [Prototyping](https://github.com/raft-tech/cfgov-refresh/wiki/Lo-fi-prototypes)
+- [Prototyping](https://github.com/raft-tech/cfgov-refresh/wiki/Prototyping)
 - [Accessibility](https://github.com/raft-tech/cfgov-refresh/wiki/Accessibility)
 - Testing after each round of prototypes
 
