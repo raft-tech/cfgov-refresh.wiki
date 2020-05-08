@@ -26,5 +26,5 @@ Tools:
 - mock-ups, mid-fi prototypes
 - additional evaluations
 
-Tools used:  Figma
+Tools used:  Figma, InDesign
 
