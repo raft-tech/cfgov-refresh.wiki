@@ -16,6 +16,7 @@
 
 ## Design Documents
 - [Design Overview and Tools Used](https://github.com/raft-tech/cfgov-refresh/wiki/Design-Overview-and-Tools-Used)
+- Design Rationale
 - [Content and Style Guide](https://github.com/raft-tech/cfgov-refresh/wiki/Content-Strategy-and-Style-Guide)
 - [Concept Modeling](https://github.com/raft-tech/cfgov-refresh/wiki/Concept-Modeling)
 - [Design Studio](https://github.com/raft-tech/cfgov-refresh/wiki/Design-Studio)
