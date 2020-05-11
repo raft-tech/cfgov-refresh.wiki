@@ -1,6 +1,19 @@
+
+GitHub flow is a lightweight, branch-based workflow that supports teams and projects where deployments are made regularly.  Simple steps that can be taken to reduce development risk and improve efficiency
+
 ## <img width="40" alt="Screen Shot 2020-05-11 at 4 54 11 PM" src="https://user-images.githubusercontent.com/34319929/81610847-269f8a00-93a8-11ea-85c2-2ec222c7ca79.png">Create a Branch
 
+Branching is a core concept in Git, and the entire GitHub flow is based upon it. There's only one rule: anything in the master branch is always deployable.
+
+When you create a branch in your project, you're creating an environment where you can try out new ideas. Changes you make on a branch don't affect the master branch, so you're free to experiment and commit changes, safe in the knowledge that your branch won't be merged until it's ready to be reviewed by someone you're collaborating with.
+
 ## <img width="40" alt="Screen Shot 2020-05-11 at 4 52 36 PM" src="https://user-images.githubusercontent.com/34319929/81610844-2606f380-93a8-11ea-8fc4-99fd6ba848c5.png">Add Commits
+
+Review every change before committing. Use the diff function!
+Commit often – every commit provides a rollback position.
+Developers must commit their own changes only.
+
+Make extensive, detailed notes in the check-in comments about why the changes were made.
 
 ## Open a Pull Request
  - [Pull Requests](https://github.com/raft-tech/cfgov-refresh/wiki/Pull-Request-Template)
@@ -15,7 +28,7 @@
   - Merge Process
 
 
-Simple steps that can be taken to reduce development risk and improve efficiency
+
 Starting with the basics, choose a source control system.
 Keep your source code in source control (but not the files generated / compiled from it).
 
@@ -25,22 +38,22 @@ Only check-out the file being worked upon.
 
 Check in immediately after alterations are completed.
 
-Review every change before committing. Use the diff function!
 
-Commit often – every commit provides a rollback position.
 
-GitHub flow is a lightweight, branch-based workflow that supports teams and projects where deployments are made regularly. This guide explains how and why GitHub flow works.
 
-Make extensive, detailed notes in the check-in comments about why the changes were made.
 
-Developers must commit their own changes only.
+ This guide explains how and why GitHub flow works.
+
+
+
+
 
 Use the ignore button for files that should not be committed, consider adding pre-commit filters to prevent the wrong kinds of file (such as accidental check-ins of personal user settings docs) from entering source control.
 
 Ensure external dependencies are added to the source control! Quite often, everything works great on the contributing developers' system but not elsewhere simply because they forgot to add dependent files to the system.
 
-When you create a branch in your project, you're creating an environment where you can try out new ideas. Changes you make on a branch don't affect the master branch, so you're free to experiment and commit changes, safe in the knowledge that your branch won't be merged until it's ready to be reviewed by someone you're collaborating with.
 
-Branching is a core concept in Git, and the entire GitHub flow is based upon it. There's only one rule: anything in the master branch is always deployable.
+
+
 
 Because of this, it's extremely important that your new branch is created off of master when working on a feature or a fix. 
