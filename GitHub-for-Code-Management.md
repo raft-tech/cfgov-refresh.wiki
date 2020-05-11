@@ -28,6 +28,17 @@ If this project of yours is new, then you can still commit to your local Git, th
 
 GitHub flow is a lightweight, branch-based workflow that supports teams and projects where deployments are made regularly.  Simple steps that can be taken to reduce development risk and improve efficiency
 
+GitHub's primary 'value-add' is that it provides a cloud based platform for Git. That in itself is awesome. On top of that, GitHub also offers:
+
+simple task tracking
+a GitHub desktop app
+online file editing
+branch protection rules
+pull request features
+organizational tools
+interaction limits for hotheads
+emoji support!!! :octocat: :+1:
+
 ## <img width="40" alt="Screen Shot 2020-05-11 at 4 54 11 PM" src="https://user-images.githubusercontent.com/34319929/81610847-269f8a00-93a8-11ea-85c2-2ec222c7ca79.png">Create a Branch
 
 Branching is a core concept in Git, and the entire GitHub flow is based upon it. There's only one rule: anything in the master branch is always deployable.
