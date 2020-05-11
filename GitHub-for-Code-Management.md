@@ -1,17 +1,16 @@
-<img width="40" alt="Screen Shot 2020-05-11 at 4 54 11 PM" src="https://user-images.githubusercontent.com/34319929/81610847-269f8a00-93a8-11ea-85c2-2ec222c7ca79.png">Create a Branch
+## <img width="40" alt="Screen Shot 2020-05-11 at 4 54 11 PM" src="https://user-images.githubusercontent.com/34319929/81610847-269f8a00-93a8-11ea-85c2-2ec222c7ca79.png">Create a Branch
 
-<img width="40" alt="Screen Shot 2020-05-11 at 4 52 36 PM" src="https://user-images.githubusercontent.com/34319929/81610844-2606f380-93a8-11ea-8fc4-99fd6ba848c5.png">Add Commits
+## <img width="40" alt="Screen Shot 2020-05-11 at 4 52 36 PM" src="https://user-images.githubusercontent.com/34319929/81610844-2606f380-93a8-11ea-8fc4-99fd6ba848c5.png">Add Commits
 
-Open a Pull Request
+## Open a Pull Request
  - [Pull Requests](https://github.com/raft-tech/cfgov-refresh/wiki/Pull-Request-Template)
 
-<img width="40" alt="Screen Shot 2020-05-11 at 4 54 18 PM" src="https://user-images.githubusercontent.com/34319929/81610846-2606f380-93a8-11ea-9723-5cd375a0034a.png">Discuss and Review Your 
-Code
+## <img width="40" alt="Screen Shot 2020-05-11 at 4 54 18 PM" src="https://user-images.githubusercontent.com/34319929/81610846-2606f380-93a8-11ea-9723-5cd375a0034a.png">Discuss and Review Your 
+## Code
 
-Deploy
+## Deploy
 
-<img width="40" alt="Screen Shot 2020-05-11 at 4 52 01 PM" src="https://user-images.githubusercontent.com/34319929/81610843-2606f380-93a8-11ea-80d1-611afe01abde.png">Merge
-
+## <img width="40" alt="Screen Shot 2020-05-11 at 4 52 01 PM" src="https://user-images.githubusercontent.com/34319929/81610843-2606f380-93a8-11ea-80d1-611afe01abde.png">Merge
 
   - Merge Process
 
