@@ -3,9 +3,9 @@ Our small multi-developer teams have a critical need to manage the code bases th
 **_Git_** is a free, open-source software, installed locally and manipulated through command-line interface, that tracks revisions to a developer's code.  Individual revisions are saved as a _commit_ and the commit history is available for developers to compare to previous versions or rollback changes.  This version control is crucial in enabling multiple developers to work together on a single project.  By using Git, those working on a project can feel comfortable that new work will not be merged into the master copy of the work until it has been properly vetted.  This process is fast and ensures data integrity.
 
 **_GitHub_** is a cloud-based Git version control repository hosting service for Git. It provides all of the distributed version control and source code management (SCM) functionalities of Git and adds some additional features that makes collaborating on a project easier.  The GitHub additional functionality that is essential to our distributed teams are the following: 
-* fork: We have made a **_fork_** (a copy) of the CFPB central cfgov-refresh repository onto the Raft server so that we can develop the Money Tools and test them internally without any compromise to the CFPB master copy of the software.  
-* pull: We take advantage of this feature internally when we want to merge new code into our primary branch as well as when we want to merge our finished code into the CFPB central cfgov-refresh master.
-* merge: Once any changes are properly evaluated, they are merged into the primary branch on the Raft fork.  Then, upon final approval of our code, our primary branch will be merged into the CFPB central cfgov-refresh master.  This merging happens with just a click of a button.
+- #### Fork: We have made a **_fork_** (a copy) of the CFPB central cfgov-refresh repository onto the Raft server so that we can develop the Money Tools and test them internally without any compromise to the CFPB master copy of the software.  
+- #### Pull: We take advantage of this feature internally when we want to merge new code into our primary branch as well as when we want to merge our finished code into the CFPB central cfgov-refresh master.
+- #### merge: Once any changes are properly evaluated, they are merged into the primary branch on the Raft fork.  Then, upon final approval of our code, our primary branch will be merged into the CFPB central cfgov-refresh master.  This merging happens with just a click of a button.
 
 
 
