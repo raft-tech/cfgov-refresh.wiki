@@ -1,4 +1,10 @@
 
+Git is a revision control system, a tool to manage your source code history.
+
+GitHub is a hosting service for Git repositories.
+
+So they are not the same thing: Git is the tool, GitHub is the service for projects that use Git.
+
 GitHub flow is a lightweight, branch-based workflow that supports teams and projects where deployments are made regularly.  Simple steps that can be taken to reduce development risk and improve efficiency
 
 ## <img width="40" alt="Screen Shot 2020-05-11 at 4 54 11 PM" src="https://user-images.githubusercontent.com/34319929/81610847-269f8a00-93a8-11ea-85c2-2ec222c7ca79.png">Create a Branch
