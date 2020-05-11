@@ -48,13 +48,7 @@ The discussion thread on the Pull Request is a conversation between the develope
 
 ### <img width="30" alt="Screen Shot 2020-05-11 at 4 52 01 PM" src="https://user-images.githubusercontent.com/34319929/81610843-2606f380-93a8-11ea-80d1-611afe01abde.png">Merge
 
-  - Merge Process
-
-
-
-Starting with the basics, choose a source control system.
-Keep your source code in source control (but not the files generated / compiled from it).
-
+Once the code passes the review process, it is merged.  The merge process preserves a record of the historical changes to your code and is searchable.  The value of this is that a future member of the team can go back and understand the changes and the rationale involved.
 
 
 
