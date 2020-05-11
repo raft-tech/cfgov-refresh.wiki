@@ -13,15 +13,15 @@ Our small multi-developer teams have a critical need to manage the code bases th
 ## Our GitHub flow
 
 
-### <img width="40" alt="Screen Shot 2020-05-11 at 4 54 11 PM" src="https://user-images.githubusercontent.com/34319929/81610847-269f8a00-93a8-11ea-85c2-2ec222c7ca79.png">Create a Branch
+### <img width="30" alt="Screen Shot 2020-05-11 at 4 54 11 PM" src="https://user-images.githubusercontent.com/34319929/81610847-269f8a00-93a8-11ea-85c2-2ec222c7ca79.png">Create a Branch
 Branching a a core concept in Git and where our workflow begins.  We create a new branch off the primary development branch,_My-Money-Calendar_ in order to develop new features or evaluate any new ideas.  Changes made on these branches will not affect the primary development branch so the developer may experiment and commit changes without concern.  Your branch will not be merged until further down the development workflow.
 
-### <img width="40" alt="Screen Shot 2020-05-11 at 4 52 36 PM" src="https://user-images.githubusercontent.com/34319929/81610844-2606f380-93a8-11ea-8fc4-99fd6ba848c5.png">Add Commits
+### <img width="30" alt="Screen Shot 2020-05-11 at 4 52 36 PM" src="https://user-images.githubusercontent.com/34319929/81610844-2606f380-93a8-11ea-8fc4-99fd6ba848c5.png">Add Commits
 
 Developers at Raft are encouraged to create a _commit_ often and only commit changes that they have, themselves, completed.  Also, team members are asked to include explanatory messages on each commit. The list of messages of these commits can be critical to reconstructing the thought process of the developer.  Each commit creates a rollback position Review every change before committing.
 
 
-### Open a Pull Request
+### <img width="30" alt="Screen Shot 2020-05-11 at 4 53 44 PM" src="https://user-images.githubusercontent.com/34319929/81622676-a2590100-93bf-11ea-8c2e-446b9c2fbe70.png">Open a Pull Request
 Use the pull request template provided here, including any supplemental information needed to understand it.
 
 This pull request changes...
@@ -40,13 +40,13 @@ This feature is done when...
 
 Ensure external dependencies are added to the source control! Quite often, everything works great on the contributing developers' system but not elsewhere simply because they forgot to add dependent files to the system.
 
-### <img width="40" alt="Screen Shot 2020-05-11 at 4 54 18 PM" src="https://user-images.githubusercontent.com/34319929/81610846-2606f380-93a8-11ea-9723-5cd375a0034a.png">Discuss and Review Your Code
+### <img width="30" alt="Screen Shot 2020-05-11 at 4 54 18 PM" src="https://user-images.githubusercontent.com/34319929/81610846-2606f380-93a8-11ea-9723-5cd375a0034a.png">Discuss and Review Your Code
 
 The discussion thread on the Pull Request is a conversation between the developer and the reviewer(s).  There may be questions about the functionality of the code.  It is also an opportunity to make sure that the new code adheres to **CFPB** style, content and accessibility guidelines.  Often the conversation will consists of back and forth until the reviewer is satisfied that all criteria is met and approves the PR.  The new code is, then, ready to be merged into the main feature branch.
 
 ### Deploy
 
-### <img width="40" alt="Screen Shot 2020-05-11 at 4 52 01 PM" src="https://user-images.githubusercontent.com/34319929/81610843-2606f380-93a8-11ea-80d1-611afe01abde.png">Merge
+### <img width="30" alt="Screen Shot 2020-05-11 at 4 52 01 PM" src="https://user-images.githubusercontent.com/34319929/81610843-2606f380-93a8-11ea-80d1-611afe01abde.png">Merge
 
   - Merge Process
 
