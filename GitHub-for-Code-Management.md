@@ -49,8 +49,9 @@ This feature is done when...
 
 Ensure external dependencies are added to the source control! Quite often, everything works great on the contributing developers' system but not elsewhere simply because they forgot to add dependent files to the system.
 
-### <img width="40" alt="Screen Shot 2020-05-11 at 4 54 18 PM" src="https://user-images.githubusercontent.com/34319929/81610846-2606f380-93a8-11ea-9723-5cd375a0034a.png">Discuss and Review Your 
-### Code
+### <img width="40" alt="Screen Shot 2020-05-11 at 4 54 18 PM" src="https://user-images.githubusercontent.com/34319929/81610846-2606f380-93a8-11ea-9723-5cd375a0034a.png">Discuss and Review Your Code
+
+The discussion thread on the Pull Request is a conversation between the developer and the reviewer(s).  There may be questions about the functionality of the code.  It is also an opportunity to make sure that the new code adheres to **CFPB** style, content and accessibility guidelines.  Often the conversation will consists of back and forth until the reviewer is satisfied that all criteria is met and approves the PR.  The new code is, then, ready to be merged into the main feature branch.
 
 ### Deploy
 
