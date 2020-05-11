@@ -1,4 +1,12 @@
-uThe term Version control refers to a system that records changes to a file or set of files over time called the ‘versions’. In other words, these versions will help you in tracking the changes in your codes/project and if necessary, undo those changes as well. This feature of being able to compare, differentiate and revert changes between two versions of a particular project becomes really helpful when working on a larger project. Larger projects mean more people working on the same code which increases the chances of conflicts. Using version control you can easily prevent these conflicts.
+Raft engages in small development teams that have a critical need to manage the code base.  We use a distributed version control system (DVCS) which creates the proper workflows and a cohesive development process for multi-developer teams.  For our work with CFPB, we have used Git and Github for these purposes.  
+
+Git is a software installed locally and is manipulated through command-line interface.  , by itself, tracks revisions to a developer's code and saves them in a documented series of edits called commits.  It is also crucial in enabling multiple developers to work together on a single project.  By using Git, those working on a project can compare changes in different commits, revert to a previous version as well as work on new features in a separate environment (branch).  This process is fast and ensures data integrity.
+
+GitHub is a hub for git repositories.  a Web-based Git version control repository hosting service. It provides all of the distributed version control and source code management (SCM) functionalities of Git while topping it with a few of its own features. It also adds
+fork: Or commonly known as forking is copying a repository from one user’s account when you don’t have the write access to it. So you can just copy it and modify it under your own account.
+pull: When you have made the changes in codes that you have copied and want to share them with its original order. Then you can send a notification called a “pull request” to them. 
+merge: Now the user who is the owner of those codes, if, finds your changes relevant can merge the changes found in your repo with the original repo, by just button click.
+
 
 Version Control System (VCS). For a better picture, you can think it as a ‘database’.  Within this database, VCS takes snapshots of your entire project and stores them as versions. Now with the help of these snapshots, you can easily compare the versions and switch between them as per the need. Check out the below picture which shows the entire process:
 
@@ -10,17 +18,13 @@ The VCS automation features save yours as well as your teams time and generate c
 
 Git also is known as distributed version control system which means using Git you can push and pull yours as well as others changes to other people’s machines:
 
-GIT communication - GIt vs GitHub - Edureka
 
 Now, using Git you can work on the same copy as your team member. But the copy on which you will be working, won’t reflect any of the changes in the main directory unless and until you pull your collaborator’s changes and push back your own changes.
 
-As told, Git is a version control system which tracks the changes when working with computer codes while GitHub is a Web-based Git version control repository hosting service. It provides all of the distributed version control and source code management (SCM) functionalities of Git while topping it with a few of its own features. It is a heaven for the developers where they can store their projects and get connected with like-minded people. You can think it as “cloud for codes”.
+As told, Git is a version control system which tracks the changes when working with computer codes while GitHub is It is a heaven for the developers where they can store their projects and get connected with like-minded people. You can think it as “cloud for codes”.
 
  It literally is a hub for the Git repositories which you can use, simply by creating a free account on the GitHub. 
 
-fork: Or commonly known as forking is copying a repository from one user’s account when you don’t have the write access to it. So you can just copy it and modify it under your own account.
-pull: When you have made the changes in codes that you have copied and want to share them with its original order. Then you can send a notification called a “pull request” to them. 
-merge: Now the user who is the owner of those codes, if, finds your changes relevant can merge the changes found in your repo with the original repo, by just button click.
 
 1. It is a software	1. It is a service
 2. It is installed locally on the system	2. It is hosted on  Web
