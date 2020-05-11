@@ -16,7 +16,21 @@ Developers must commit their own changes only.
 Make extensive, detailed notes in the check-in comments about why the changes were made.
 
 ## Open a Pull Request
- - [Pull Requests](https://github.com/raft-tech/cfgov-refresh/wiki/Pull-Request-Template)
+Use the pull request template provided here, including any supplemental information needed to understand it.
+
+This pull request changes...
+expected change 1
+expected change 2
+This pull request is ready to merge when...
+ Tests have been updated (and all tests are passing)
+ This code has been reviewed by someone other than the original author
+ The experience passes a basic manual accessibility audit (keyboard nav, screenreader, text scaling) OR an exemption is documented
+ The change has been documented
+ Associated OpenAPI documentation has been updated
+ Changelog is updated as appropriate
+This feature is done when...
+ Design has approved the experience
+ Product has approved the experience
 
 ## <img width="40" alt="Screen Shot 2020-05-11 at 4 54 18 PM" src="https://user-images.githubusercontent.com/34319929/81610846-2606f380-93a8-11ea-9723-5cd375a0034a.png">Discuss and Review Your 
 ## Code
