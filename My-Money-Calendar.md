@@ -49,6 +49,12 @@ Progress of the My Money Calendar Tool
 </p>
 
  - Integrated edit and delete functions into appropriate UI screens.
+<p align="center">
+<kbd>
+<img width="200" src="https://user-images.githubusercontent.com/45372816/77101084-180ea500-69ed-11ea-91de-03cb5a7a54c4.gif">
+</kbd>
+</p>
+
 
  - Added confirmation modals.
 <p align="center">
@@ -62,11 +68,6 @@ Progress of the My Money Calendar Tool
 </kbd>
 </p>
 
-<p align="center">
-<kbd>
-<img width="200" src="https://user-images.githubusercontent.com/45372816/77101084-180ea500-69ed-11ea-91de-03cb5a7a54c4.gif">
-</kbd>
-</p>
 
 ## Development of Strategies Algorithms
    - Developed logic and UI for displaying general _Strategies_
