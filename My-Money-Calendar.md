@@ -49,4 +49,7 @@ Progress of the My Money Calendar Tool
 ## [Development of Strategies Algorithms](https://github.com/raft-tech/cfgov-refresh/wiki/Development-of-Strategies-Algorithm)
    - Developed logic for displaying general _Strategies_
 General strategies are suggested ways to improve a user's cashflow.  These suggestions are displayed based on the income or expense categories that a user selects.  
+<p align="center">
+<img width="300" src="https://user-images.githubusercontent.com/45372816/78833232-84f8d780-79ba-11ea-9cbf-697d5177b24d.gif">
+</p>
 
