@@ -44,10 +44,18 @@ Progress of the My Money Calendar Tool
 <kbd><img width="200" alt="Screenshot 2020-02-28 13 43 26" src="https://user-images.githubusercontent.com/45372816/75715670-cac7cf00-5c9b-11ea-8565-8c7fb09a57cd.png">
 </kbd>
 </p>
-   - Integrated add, edit and delete functions into appropriate UI screens.
+   - Integrated add function into appropriate UI screens.
+
 <p align="center">
 <kbd>
-<img width="200" src=https://user-images.githubusercontent.com/45372816/75714496-d4503780-5c99-11ea-8ca8-e37914f218cc.png">
+<img width="200" src="https://user-images.githubusercontent.com/45372816/75714006-e67da600-5c98-11ea-8ad8-bac68170c85e.gif">
+</kbp>
+</p>
+
+ - Integrated edit and delete functions into appropriate UI screens.
+<p align="center">
+<kbd>
+<img width="200" src="https://user-images.githubusercontent.com/45372816/75714496-d4503780-5c99-11ea-8ca8-e37914f218cc.png">
 </kbd>
 </p>
 
@@ -56,7 +64,6 @@ Progress of the My Money Calendar Tool
 <img width="200" src="https://user-images.githubusercontent.com/45372816/77101084-180ea500-69ed-11ea-91de-03cb5a7a54c4.gif">
 </kbd>
 </p>
-
 
 ## Development of Strategies Algorithms
    - Developed logic and UI for displaying general _Strategies_
