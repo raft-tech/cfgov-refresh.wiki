@@ -36,8 +36,8 @@ Progress of the My Money Calendar Tool
    - Integrated add, edit and delete functions into appropriate UI screens.
 
 
-![week-ui-demo](https://user-images.githubusercontent.com/45372816/77101084-180ea500-69ed-11ea-91de-03cb5a7a54c4.gif)
-<img src="https://user-images.githubusercontent.com/45372816/77101084-180ea500-69ed-11ea-91de-03cb5a7a54c4.gif">
+
+<img width="500" src="https://user-images.githubusercontent.com/45372816/77101084-180ea500-69ed-11ea-91de-03cb5a7a54c4.gif">
 
 
 
