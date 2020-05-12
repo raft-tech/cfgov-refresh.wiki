@@ -19,23 +19,22 @@ Branching is a core concept in Git and where our workflow begins.  We create a n
 ### <img width="25" alt="Screen Shot 2020-05-11 at 4 52 36 PM" src="https://user-images.githubusercontent.com/34319929/81610844-2606f380-93a8-11ea-8fc4-99fd6ba848c5.png">Add Commits
 Developers at Raft are encouraged to _commit_ often and only commit changes that they have, themselves, completed.  Each commit creates a rollback position in the codebase.  Also, team members are asked to include explanatory messages on each commit. The list of messages from these commits can be critical to reconstructing the thought process of the developer.
 
-
 ### <img width="25" alt="Screen Shot 2020-05-11 at 4 53 44 PM" src="https://user-images.githubusercontent.com/34319929/81622676-a2590100-93bf-11ea-8c2e-446b9c2fbe70.png">Open a Pull Request
-A Pull Request initiates a conversation about the associated commits.  We use a standardized template that developers complete when submitting a PR.  Any other supporting information and screenshots are included also.  
+A Pull Request (PR) initiates a conversation about the associated commits.  We use a standardized template that developers complete when submitting a PR.  Any other supporting information and screenshots are included also.  In general, we expect every PR to follow this pattern:
 
- - This pull request changes...
-     - expected change 1
-     - expected change 2
- - This pull request is ready to merge when...
-      - Tests have been updated (and all tests are passing)
-      - This code has been reviewed by someone other than the original author
-      - The experience passes a basic manual accessibility audit (keyboard nav, screenreader, text scaling) OR an exemption is documented
-      - The change has been documented
-      - Associated OpenAPI documentation has been updated
-      - Changelog is updated as appropriate
-- This feature is done when...
-      - Design has approved the experience
-      - Product has approved the experience
+ - _This pull request changes_...
+     - The first expected change is...
+     - The second expected change is..
+ - _This pull request is ready to merge when_...
+      - Tests have been updated (and all tests are passing).
+      - This code has been reviewed by someone other than the original author.
+      - The experience passes a basic manual accessibility audit (keyboard nav, screenreader, text scaling) OR an exemption is documented.
+      - The change has been documented.
+      - Associated OpenAPI documentation has been updated.
+      - Changelog is updated as appropriate.
+- _This feature is done when_...
+      - Design has approved the experience.
+      - Product has approved the experience.
 
 Ensure external dependencies are added to the source control! Quite often, everything works great on the contributing developers' system but not elsewhere simply because they forgot to add dependent files to the system.
 
