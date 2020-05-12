@@ -70,6 +70,7 @@
 
 ### Development of Strategies Algorithms
    - Developed logic and UI for displaying general _Strategies_
+
 General strategies are suggested ways to improve a user's cashflow.  These suggestions are displayed based on the income or expense categories that a user selects.  Most include a link to an external resource.
 <p align="center">
 <kbd>
@@ -78,6 +79,7 @@ General strategies are suggested ways to improve a user's cashflow.  These sugge
 </p>
 
    - Developed logic and UI for displaying _Fix It Strategies_
+
 The _Fix It_ strategies call-to-action button appears when a user's week-ending balance is negative.  A set of logic determines which personalized strategies appear which give the user some suggestions to improve their cashflow.  These suggestions can be tested out within the application.
 <p align="center">
 <kbd>
