@@ -1,5 +1,12 @@
 Progress of the My Money Calendar Tool
 - [Setup Initial Architecture of Calendar](https://github.com/raft-tech/cfgov-refresh/wiki/Set-up-initial-architecture-of-the-calendar)
+   - Created route system
+   - Configured Mobx for State Management
+   - Configured initial service worker for offline capability
+   - Constructed initial IndexDB local database
+   - Created database structures
+   - Created seed data and associated functions
+   - Created initial interface and styles
 - [Development of Initial Calendar](https://github.com/raft-tech/cfgov-refresh/wiki/Development-of-Initial-Calendar-View)
 - [Creation of Income and Expense Transaction Forms](https://github.com/raft-tech/cfgov-refresh/wiki/Creation-of-Income-and-Expense-Transaction-Forms)
 - [Creation of Hierarchy Screens to Access the Income and Expense Items](https://github.com/raft-tech/cfgov-refresh/wiki/Creation-of-Hierarchy-Screens-to-Access-the-Income-and-Expense-Items)
