@@ -34,7 +34,9 @@ Progress of the My Money Calendar Tool
 <img width="300" alt="Screenshot 2020-03-19 14 17 34" src="https://user-images.githubusercontent.com/45372816/77100669-6bccbe80-69ec-11ea-9bbf-9f85d73417fb.png">
 </p>
 <p align="center">
+<kbp>
 <img width="200" src="https://user-images.githubusercontent.com/45372816/75715959-52154280-5c9c-11ea-9db7-4326c2b8adc7.png">
+</kbp>
 </p>
 
    - Added confirmation modals.
