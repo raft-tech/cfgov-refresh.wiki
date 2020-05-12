@@ -9,6 +9,8 @@ Progress of the My Money Calendar Tool
    - Created cashflow event models
    - Created seed data and functions to seed and clear data
    - Created initial interface and styles
+<p align="center"><img width="300" src="https://user-images.githubusercontent.com/45372816/73950931-cbeb2380-48ca-11ea-843b-92dc2ee1f59f.png">
+</p>
 
 ## [Development of Display Functionality](https://github.com/raft-tech/cfgov-refresh/wiki/Development-of-Initial-Calendar-View)
  - Added functionality behind initial Monthly Calendar block including:
@@ -22,7 +24,8 @@ Progress of the My Money Calendar Tool
      - display area for income and expense transactions
      - buttons for _delete_ and _edit_ functionality
   - improved styling based on feedback from design team
-  
+
+
 ## [Development of Add, Edit and Delete Functionality](https://github.com/raft-tech/cfgov-refresh/wiki/Creation-of-Income-and-Expense-Transaction-Forms)
    - Developed _add_, _edit_ and _delete_ functions.
    - Developed recurrence rules algorithms.
