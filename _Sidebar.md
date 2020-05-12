@@ -29,10 +29,7 @@
 
 - [Overview and Tools Used](https://github.com/raft-tech/cfgov-refresh/wiki/Development-Overview)
 - [GitHub for Code Management](https://github.com/raft-tech/cfgov-refresh/wiki/GitHub-for-Code-Management)
-- [My Money Calendar Tool](https://github.com/raft-tech/cfgov-refresh/wiki/My-Money-Calendar)
-  - [Event forms](https://github.com/raft-tech/cfgov-refresh/pull/6)
-  - [Week-based UI](https://github.com/raft-tech/cfgov-refresh/pull/9)
-  - [Strategies](https://github.com/raft-tech/cfgov-refresh/pull/10)
+- [My Money Calendar Tool Progression](https://github.com/raft-tech/cfgov-refresh/wiki/My-Money-Calendar)
 - [Technical Links](https://github.com/raft-tech/cfgov-refresh/wiki/Technical-Links-Page)
   
 
