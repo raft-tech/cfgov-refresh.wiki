@@ -28,7 +28,9 @@ Progress of the My Money Calendar Tool
    - Developed recurrence rules algorithms.
    - Developed generic _category input screen_ for use with incomes and expenses.
    - Created drill-down screens and navigation to the appropriate category input screen.
+<p align="center">
 <img width="500" alt="Screenshot 2020-03-19 14 17 34" src="https://user-images.githubusercontent.com/45372816/77100669-6bccbe80-69ec-11ea-9bbf-9f85d73417fb.png">
+</p>
 
    - Added confirmation modals.
    - Integrated add, edit and delete functions into appropriate UI screens.
