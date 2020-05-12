@@ -28,7 +28,7 @@
 ## Development Documents
 
 - [Overview and Tools Used](https://github.com/raft-tech/cfgov-refresh/wiki/Development-Overview)
-- GitHub for Code Management
+- [GitHub for Code Management](https://github.com/raft-tech/cfgov-refresh/wiki/GitHub-for-Code-Management)
 - Progress of the My Money Calendar
   - [Event forms](https://github.com/raft-tech/cfgov-refresh/pull/6)
   - [Week-based UI](https://github.com/raft-tech/cfgov-refresh/pull/9)
