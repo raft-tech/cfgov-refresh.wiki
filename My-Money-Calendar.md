@@ -35,5 +35,8 @@ Progress of the My Money Calendar Tool
    - Added confirmation modals.
    - Integrated add, edit and delete functions into appropriate UI screens.
 
+![week-ui-demo](https://user-images.githubusercontent.com/45372816/77101084-180ea500-69ed-11ea-91de-03cb5a7a54c4.gif)
+
+
 ## [Creation of Hierarchy Screens to Access the Income and Expense Items](https://github.com/raft-tech/cfgov-refresh/wiki/Creation-of-Hierarchy-Screens-to-Access-the-Income-and-Expense-Items)
 ## [Development of Strategies Algorithms](https://github.com/raft-tech/cfgov-refresh/wiki/Development-of-Strategies-Algorithm)
