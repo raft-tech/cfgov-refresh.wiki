@@ -1,10 +1,12 @@
 Progress of the My Money Calendar Tool
 ## [Setup Initial Architecture of the Tool](https://github.com/raft-tech/cfgov-refresh/wiki/Set-up-initial-architecture-of-the-calendar)
-   - Created route system
-   - Configured Mobx for State Management
-   - Configured initial service worker for offline capability
-   - Constructed initial IndexDB local database
-   - Created database models
+   - Added react router library and setup initial routes.
+   - Added skeletal structure of Mobx store for state management.
+   - Added Workbox dependencies for the creation service workers to support offline capability.
+   - Created Manifest file to support the PWA.
+   - Added IndexedDB library to be used to persist data locally.
+   - Configured Webpack config as prescribed for use with the CFPB cfgov-refresh system.
+   - Created cashflow event models
    - Created seed data and functions to seed and clear data
    - Created initial interface and styles
 
