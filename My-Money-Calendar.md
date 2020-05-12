@@ -47,9 +47,14 @@ Progress of the My Money Calendar Tool
 
 ## [Creation of Hierarchy Screens to Access the Income and Expense Items](https://github.com/raft-tech/cfgov-refresh/wiki/Creation-of-Hierarchy-Screens-to-Access-the-Income-and-Expense-Items)
 ## [Development of Strategies Algorithms](https://github.com/raft-tech/cfgov-refresh/wiki/Development-of-Strategies-Algorithm)
-   - Developed logic for displaying general _Strategies_
-General strategies are suggested ways to improve a user's cashflow.  These suggestions are displayed based on the income or expense categories that a user selects.  
+   - Developed logic and UI for displaying general _Strategies_
+General strategies are suggested ways to improve a user's cashflow.  These suggestions are displayed based on the income or expense categories that a user selects.  Most include a link to an external resource.
 <p align="center">
 <img width="300" src="https://user-images.githubusercontent.com/45372816/78833232-84f8d780-79ba-11ea-9cbf-697d5177b24d.gif">
 </p>
 
+   - Developed logic and UI for displaying _Fix It Strategies_
+The _Fix It_ strategies call-to-action button appears when a user's week-ending balance is negative.  A set of logic determines which personalized strategies appear which give the user some suggestions to improve their cashflow.  These suggestions can be tested out within the application.
+<p align="center">
+<img width="300" src="https://user-images.githubusercontent.com/45372816/78833286-9cd05b80-79ba-11ea-9be2-b98044559082.gif">
+</p>
