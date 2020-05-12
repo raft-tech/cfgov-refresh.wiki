@@ -9,7 +9,7 @@ Progress of the My Money Calendar Tool
    - Created cashflow event models
    - Created seed data and functions to seed and clear data
    - Created initial interface and styles
-<p align="center"><img width="300" src="https://user-images.githubusercontent.com/45372816/73950931-cbeb2380-48ca-11ea-843b-92dc2ee1f59f.png">
+<p align="center"><img width="200" src="https://user-images.githubusercontent.com/45372816/73950931-cbeb2380-48ca-11ea-843b-92dc2ee1f59f.png">
 </p>
 
 ## Development of Display Functionality
@@ -45,10 +45,15 @@ Progress of the My Money Calendar Tool
 </kbd>
 </p>
    - Integrated add, edit and delete functions into appropriate UI screens.
+<p align="center">
+<kbd>
+<img width="200" src=https://user-images.githubusercontent.com/45372816/75714496-d4503780-5c99-11ea-8ca8-e37914f218cc.png">
+</kbd>
+</p>
 
 <p align="center">
 <kbd>
-<img width="300" src="https://user-images.githubusercontent.com/45372816/77101084-180ea500-69ed-11ea-91de-03cb5a7a54c4.gif">
+<img width="200" src="https://user-images.githubusercontent.com/45372816/77101084-180ea500-69ed-11ea-91de-03cb5a7a54c4.gif">
 </kbd>
 </p>
 
@@ -58,7 +63,7 @@ Progress of the My Money Calendar Tool
 General strategies are suggested ways to improve a user's cashflow.  These suggestions are displayed based on the income or expense categories that a user selects.  Most include a link to an external resource.
 <p align="center">
 <kbd>
-<img width="300" src="https://user-images.githubusercontent.com/45372816/78833232-84f8d780-79ba-11ea-9cbf-697d5177b24d.gif">
+<img width="200" src="https://user-images.githubusercontent.com/45372816/78833232-84f8d780-79ba-11ea-9cbf-697d5177b24d.gif">
 </kbd>
 </p>
 
