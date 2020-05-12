@@ -39,11 +39,7 @@ Progress of the My Money Calendar Tool
 </kbd>
 </p>
 
-   - Added confirmation modals.
-<p align="center">
-<kbd><img width="200" alt="Screenshot 2020-02-28 13 43 26" src="https://user-images.githubusercontent.com/45372816/75715670-cac7cf00-5c9b-11ea-8565-8c7fb09a57cd.png">
-</kbd>
-</p>
+  
    - Integrated add function into appropriate UI screens.
 
 <p align="center">
@@ -53,6 +49,13 @@ Progress of the My Money Calendar Tool
 </p>
 
  - Integrated edit and delete functions into appropriate UI screens.
+
+ - Added confirmation modals.
+<p align="center">
+<kbd><img width="200" alt="Screenshot 2020-02-28 13 43 26" src="https://user-images.githubusercontent.com/45372816/75715670-cac7cf00-5c9b-11ea-8565-8c7fb09a57cd.png">
+</kbd>
+</p>
+  - Add constraint feedback.
 <p align="center">
 <kbd>
 <img width="200" src="https://user-images.githubusercontent.com/45372816/75714496-d4503780-5c99-11ea-8ca8-e37914f218cc.png">
