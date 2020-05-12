@@ -34,16 +34,22 @@ Progress of the My Money Calendar Tool
 <img width="300" alt="Screenshot 2020-03-19 14 17 34" src="https://user-images.githubusercontent.com/45372816/77100669-6bccbe80-69ec-11ea-9bbf-9f85d73417fb.png">
 </p>
 <p align="center">
-<kbp>
+<kbd>
 <img width="200" src="https://user-images.githubusercontent.com/45372816/75715959-52154280-5c9c-11ea-9db7-4326c2b8adc7.png">
-</kbp>
+</kbd>
 </p>
 
    - Added confirmation modals.
+<p align="center">
+<kbd><img width="200" alt="Screenshot 2020-02-28 13 43 26" src="https://user-images.githubusercontent.com/45372816/75715670-cac7cf00-5c9b-11ea-8565-8c7fb09a57cd.png">
+</kbd>
+</p>
    - Integrated add, edit and delete functions into appropriate UI screens.
 
 <p align="center">
+<kbd>
 <img width="300" src="https://user-images.githubusercontent.com/45372816/77101084-180ea500-69ed-11ea-91de-03cb5a7a54c4.gif">
+</kbd>
 </p>
 
 
@@ -51,11 +57,15 @@ Progress of the My Money Calendar Tool
    - Developed logic and UI for displaying general _Strategies_
 General strategies are suggested ways to improve a user's cashflow.  These suggestions are displayed based on the income or expense categories that a user selects.  Most include a link to an external resource.
 <p align="center">
+<kbd>
 <img width="300" src="https://user-images.githubusercontent.com/45372816/78833232-84f8d780-79ba-11ea-9cbf-697d5177b24d.gif">
+</kbd>
 </p>
 
    - Developed logic and UI for displaying _Fix It Strategies_
 The _Fix It_ strategies call-to-action button appears when a user's week-ending balance is negative.  A set of logic determines which personalized strategies appear which give the user some suggestions to improve their cashflow.  These suggestions can be tested out within the application.
 <p align="center">
-<img width="300" src="https://user-images.githubusercontent.com/45372816/78833286-9cd05b80-79ba-11ea-9be2-b98044559082.gif">
+<kbd>
+<img width="200" src="https://user-images.githubusercontent.com/45372816/78833286-9cd05b80-79ba-11ea-9be2-b98044559082.gif">
+</kbd>
 </p>
