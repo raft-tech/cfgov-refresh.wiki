@@ -1,5 +1,5 @@
 Progress of the My Money Calendar Tool
-- [Setup Initial Architecture of Calendar](https://github.com/raft-tech/cfgov-refresh/wiki/Set-up-initial-architecture-of-the-calendar)
+- [Setup Initial Architecture of the Tool](https://github.com/raft-tech/cfgov-refresh/wiki/Set-up-initial-architecture-of-the-calendar)
    - Created route system
    - Configured Mobx for State Management
    - Configured initial service worker for offline capability
