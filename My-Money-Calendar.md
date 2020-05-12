@@ -23,13 +23,13 @@ Progress of the My Money Calendar Tool
      - buttons for _delete_ and _edit_ functionality
   - improved styling based on feedback from design team
   
-## [Development of Add, Edit and Delete Functionality ](https://github.com/raft-tech/cfgov-refresh/wiki/Creation-of-Income-and-Expense-Transaction-Forms)
-   - Developed generic _category input screen_ for use with incomes and expenses.
-   - Integrated forms with the add and edit functions.
+## [Development of Add, Edit and Delete Functionality](https://github.com/raft-tech/cfgov-refresh/wiki/Creation-of-Income-and-Expense-Transaction-Forms)
+   - Developed _add_, _edit_ and _delete_ functions.
    - Developed recurrence rules algorithms.
-   - Added confirmation modals.
+   - Developed generic _category input screen_ for use with incomes and expenses.
    - Created drill-down screens and navigation to the appropriate category input screen.
-   - ability to add, edit and delete events in the db
+   - Added confirmation modals.
+   - Integrated add, edit and delete functions into appropriate UI screens.
 
 ## [Creation of Hierarchy Screens to Access the Income and Expense Items](https://github.com/raft-tech/cfgov-refresh/wiki/Creation-of-Hierarchy-Screens-to-Access-the-Income-and-Expense-Items)
 ## [Development of Strategies Algorithms](https://github.com/raft-tech/cfgov-refresh/wiki/Development-of-Strategies-Algorithm)
