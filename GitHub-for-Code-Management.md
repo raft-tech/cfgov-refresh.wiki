@@ -3,9 +3,9 @@ Our small multi-developer teams have a critical need to manage the code bases th
 **_Git_** is a free, open-source software, installed locally and manipulated through command-line interface, that tracks revisions to a developer's code.  Individual revisions are saved as a _commit_ and the commit history is available for developers to compare to previous versions or rollback changes.  This version control is crucial in enabling multiple developers to work together on a single project.  By using Git, those working on a project can feel comfortable that new work will not be merged into the master copy of the work until it has been properly vetted.  This process is fast and ensures data integrity.
 
 **_GitHub_** is a cloud-based Git version control repository hosting service for Git. It provides all of the distributed version control and source code management (SCM) functionalities of Git and adds some additional features that makes collaborating on a project easier.  The GitHub additional functionality that is essential to our distributed teams are the following: 
-- #### Fork: We have made a **_fork_** (a copy) of the CFPB central cfgov-refresh repository onto the Raft server so that we can develop the Money Tools and test them internally without any compromise to the CFPB master copy of the software.  
-- #### Pull: We take advantage of this feature internally when we want to merge new code into our primary branch as well as when we want to merge our finished code into the CFPB central cfgov-refresh master.
-- #### merge: Once any changes are properly evaluated, they are merged into the primary branch on the Raft fork.  Then, upon final approval of our code, our primary branch will be merged into the CFPB central cfgov-refresh master.  This merging happens with just a click of a button.
+- **Fork**: We have made a **_fork_** (a copy) of the CFPB central cfgov-refresh repository onto the Raft server so that we can develop the Money Tools and test them internally without any compromise to the CFPB master copy of the software.  
+- **Pull**: We take advantage of this feature internally when we want to merge new code into our primary branch as well as when we want to merge our finished code into the CFPB central cfgov-refresh master.
+- **Merge**: Once any changes are properly evaluated, they are merged into the primary branch on the Raft fork.  Then, upon final approval of our code, our primary branch will be merged into the CFPB central cfgov-refresh master.  This merging happens with just a click of a button.
 
 
 
@@ -14,11 +14,10 @@ Our small multi-developer teams have a critical need to manage the code bases th
 
 
 ### <img width="25" alt="Screen Shot 2020-05-11 at 4 54 11 PM" src="https://user-images.githubusercontent.com/34319929/81610847-269f8a00-93a8-11ea-85c2-2ec222c7ca79.png">Create a Branch
-Branching a a core concept in Git and where our workflow begins.  We create a new branch off the primary development branch,_My-Money-Calendar_ in order to develop new features or evaluate any new ideas.  Changes made on these branches will not affect the primary development branch so the developer may experiment and commit changes without concern.  Your branch will not be merged until further down the development workflow.
+Branching is a core concept in Git and where our workflow begins.  We create a new branch off the primary development branch,_My-Money-Calendar_ in order to develop new features or evaluate any new ideas.  Changes made on these branches will not affect the primary development branch so the developer may experiment and commit changes without concern.  Your branch will not be merged until further down the development workflow.
 
 ### <img width="25" alt="Screen Shot 2020-05-11 at 4 52 36 PM" src="https://user-images.githubusercontent.com/34319929/81610844-2606f380-93a8-11ea-8fc4-99fd6ba848c5.png">Add Commits
-
-Developers at Raft are encouraged to create a _commit_ often and only commit changes that they have, themselves, completed.  Also, team members are asked to include explanatory messages on each commit. The list of messages of these commits can be critical to reconstructing the thought process of the developer.  Each commit creates a rollback position Review every change before committing.
+Developers at Raft are encouraged to _commit_ often and only commit changes that they have, themselves, completed.  Each commit creates a rollback position in the codebase.  Also, team members are asked to include explanatory messages on each commit. The list of messages from these commits can be critical to reconstructing the thought process of the developer.
 
 
 ### <img width="25" alt="Screen Shot 2020-05-11 at 4 53 44 PM" src="https://user-images.githubusercontent.com/34319929/81622676-a2590100-93bf-11ea-8c2e-446b9c2fbe70.png">Open a Pull Request
