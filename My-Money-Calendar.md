@@ -29,15 +29,16 @@ Progress of the My Money Calendar Tool
    - Developed generic _category input screen_ for use with incomes and expenses.
    - Created drill-down screens and navigation to the appropriate category input screen.
 <p align="center">
-<img width="500" alt="Screenshot 2020-03-19 14 17 34" src="https://user-images.githubusercontent.com/45372816/77100669-6bccbe80-69ec-11ea-9bbf-9f85d73417fb.png">
+<img width="300" alt="Screenshot 2020-03-19 14 17 34" src="https://user-images.githubusercontent.com/45372816/77100669-6bccbe80-69ec-11ea-9bbf-9f85d73417fb.png">
 </p>
 
    - Added confirmation modals.
    - Integrated add, edit and delete functions into appropriate UI screens.
 
 
-
-<img width="500" src="https://user-images.githubusercontent.com/45372816/77101084-180ea500-69ed-11ea-91de-03cb5a7a54c4.gif">
+<p align="center">
+<img width="300" src="https://user-images.githubusercontent.com/45372816/77101084-180ea500-69ed-11ea-91de-03cb5a7a54c4.gif">
+</p>
 
 
 
