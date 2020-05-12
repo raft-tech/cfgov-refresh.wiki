@@ -20,5 +20,11 @@ Progress of the My Money Calendar Tool
    - improved styling based on feedback from design team
   
 ## [Creation of Income and Expense Transaction Forms](https://github.com/raft-tech/cfgov-refresh/wiki/Creation-of-Income-and-Expense-Transaction-Forms)
+   - Developed generic _category input screen_ for use with incomes and expenses.
+   - Integrated forms with the add and edit functions.
+   - Developed recurrence rules algorithms.
+   - Added confirmation modals.
+   - Created drill-down screens and navigation to the appropriate category input screen.
+
 ## [Creation of Hierarchy Screens to Access the Income and Expense Items](https://github.com/raft-tech/cfgov-refresh/wiki/Creation-of-Hierarchy-Screens-to-Access-the-Income-and-Expense-Items)
 ## [Development of Strategies Algorithms](https://github.com/raft-tech/cfgov-refresh/wiki/Development-of-Strategies-Algorithm)
