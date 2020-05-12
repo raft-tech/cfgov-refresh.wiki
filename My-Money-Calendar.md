@@ -1,5 +1,5 @@
 Progress of the My Money Calendar Tool
-## [Setup Initial Architecture of the Tool](https://github.com/raft-tech/cfgov-refresh/wiki/Set-up-initial-architecture-of-the-calendar)
+## Setup Initial Architecture of the Tool
    - Added react router library and setup initial routes.
    - Added skeletal structure of Mobx store for state management.
    - Added Workbox dependencies for the creation service workers to support offline capability.
@@ -12,7 +12,7 @@ Progress of the My Money Calendar Tool
 <p align="center"><img width="300" src="https://user-images.githubusercontent.com/45372816/73950931-cbeb2380-48ca-11ea-843b-92dc2ee1f59f.png">
 </p>
 
-## [Development of Display Functionality](https://github.com/raft-tech/cfgov-refresh/wiki/Development-of-Initial-Calendar-View)
+## Development of Display Functionality
  - Added functionality behind initial Monthly Calendar block including:
      - ability to display current, future and past months, days and dates
      - buttons to navigate between months
@@ -25,8 +25,7 @@ Progress of the My Money Calendar Tool
      - buttons for _delete_ and _edit_ functionality
   - improved styling based on feedback from design team
 
-
-## [Development of Add, Edit and Delete Functionality](https://github.com/raft-tech/cfgov-refresh/wiki/Creation-of-Income-and-Expense-Transaction-Forms)
+## Development of Add, Edit and Delete Functionality
    - Developed _add_, _edit_ and _delete_ functions.
    - Developed recurrence rules algorithms.
    - Developed generic _category input screen_ for use with incomes and expenses.
@@ -43,7 +42,7 @@ Progress of the My Money Calendar Tool
 </p>
 
 
-## [Development of Strategies Algorithms](https://github.com/raft-tech/cfgov-refresh/wiki/Development-of-Strategies-Algorithm)
+## Development of Strategies Algorithms
    - Developed logic and UI for displaying general _Strategies_
 General strategies are suggested ways to improve a user's cashflow.  These suggestions are displayed based on the income or expense categories that a user selects.  Most include a link to an external resource.
 <p align="center">
