@@ -4,8 +4,8 @@ The cash flow event model has been updated with more robust IndexedDB persistenc
 
 I've also added several additional IDB indices that allow querying and sorting cash flow events based on fields other than date and ID.
 
-Screenshot 2020-02-05 22 15 36
+![Screenshot 2020-02-05 22 15 36](https://user-images.githubusercontent.com/45372816/73950931-cbeb2380-48ca-11ea-843b-92dc2ee1f59f.png)
 
 There is a basic form for adding income and expense events, but currently no interface for specifying recurrence rules. This is a somewhat more complicated feature that I plan to add this week. This particular form is just here for development purposes, but I'll be able to reuse most if not all of the field components on the actual forms we build for users.
 
-Screenshot 2020-02-10 07 59 26
+![Screenshot 2020-02-10 07 59 26](https://user-images.githubusercontent.com/45372816/74152027-702ade00-4bdb-11ea-9c36-09557ccf115c.png)
