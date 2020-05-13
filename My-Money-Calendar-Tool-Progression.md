@@ -10,7 +10,9 @@
    - Created cashflow event models
    - Created seed data and functions to seed and clear data
    - Created initial interface and styles
-<p align="center"><img width="200" src="https://user-images.githubusercontent.com/45372816/73950931-cbeb2380-48ca-11ea-843b-92dc2ee1f59f.png">
+<p align="center">
+<kbd><img width="200" src="https://user-images.githubusercontent.com/45372816/73950931-cbeb2380-48ca-11ea-843b-92dc2ee1f59f.png">
+</kbd>
 </p>
 
 ### Development of Display Functionality
