@@ -11,12 +11,12 @@ For CFPB, My Money Calendar, we iterated many times, adding increasing levels of
 
 ***
 
-<p align="center>
+<p align="center">
 <kbd>
 <img width="300" src="https://user-images.githubusercontent.com/34319929/80603688-be8f9200-89fe-11ea-918a-a102ac055706.png">
 </kbd>
 </p>
-<p align="center>
+<p align="center">
 <kbd>
 <img width="300" src=https://user-images.githubusercontent.com/34319929/80603689-be8f9200-89fe-11ea-836a-1f96daf77be7.png">
 </kbd>
@@ -35,15 +35,32 @@ For CFPB, My Money Calendar, we iterated many times, adding increasing levels of
 - There was a focus on the details of the app, including font sizes, colors, spacing, etc.
 - It served as the living specification of the app, suitable for a developer to work from.
 
+#### Some alternate desktop layouts and colors that were under consideration
 <p align="center">
 <kbd>
-<img width="300" alt="Screen Shot 2020-05-13 at 9 33 37 AM" src="https://user-images.githubusercontent.com/34319929/81820040-16012800-94fe-11ea-86a6-23b7b018a438.png">
+<img height="300"alt="Screen Shot 2020-05-13 at 9 33 37 AM" src="https://user-images.githubusercontent.com/34319929/81820040-16012800-94fe-11ea-86a6-23b7b018a438.png">
+<img height="300" alt="Screen Shot 2020-05-13 at 11 11 57 AM" src="https://user-images.githubusercontent.com/34319929/81831700-aeea7000-950b-11ea-94ed-c39906f03b3e.png">
+<img height="300" alt="Screen Shot 2020-05-13 at 11 12 08 AM" src="https://user-images.githubusercontent.com/34319929/81831701-aeea7000-950b-11ea-8353-0ea38c8d2e17.png">
 </kbd>
 </p>
-
 <p align="center">
 <kbd>
 <img width="374" src="https://user-images.githubusercontent.com/34319929/81820051-18638200-94fe-11ea-9aed-4393da67c8f9.png">
+</kbd>
+</p>
+
+
+
+#### Close to finals
+
+<img height="250" alt="Screen Shot 2020-05-13 at 11 11 47 AM" src="https://user-images.githubusercontent.com/34319929/81831710-af830680-950b-11ea-90fe-97c866afc9ff.png">
+<p align="center">
+<img height="250" alt="Screen Shot 2020-05-13 at 11 17 50 AM" src="https://user-images.githubusercontent.com/34319929/81831706-aeea7000-950b-11ea-9af4-72c1fd20d089.png">
+<img height="250" alt="Screen Shot 2020-05-13 at 11 18 05 AM" src="https://user-images.githubusercontent.com/34319929/81831707-af830680-950b-11ea-86fa-d71d2b1dde91.png">
+
+
+<kbd>
+<img width="300" alt="Screen Shot 2020-05-13 at 11 18 13 AM" src="https://user-images.githubusercontent.com/34319929/81831709-af830680-950b-11ea-9c32-519b36ca2a1e.png">
 </kbd>
 </p>
 
