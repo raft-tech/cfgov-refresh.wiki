@@ -1,6 +1,6 @@
 The following links provide background and instruction on a variety of issues pertinent the the development effort.
 
-- [Recreating your local DB](https://github.com/raft-tech/cfgov-refresh/wiki/Re-creating-your-local-DB/_edit)
+- [Recreating your local DB](https://github.com/raft-tech/cfgov-refresh/wiki/Re-creating-your-local-DB/)
 - [Seeding the IDB DB](https://github.com/raft-tech/cfgov-refresh/wiki/Seeding-the-IDB-Database)
 - [Random Dev Notes](https://gorafttech.sharepoint.com/:w:/r/sites/ExternalProjects/_layouts/15/Doc.aspx?sourcedoc=%7BB1AF9D99-2DF5-47D3-8E34-8AF1FB7AD924%7D&file=Git%20Workflow.docx&action=default&mobileredirect=true&cid=c78c015e-35d9-437a-8b12-066a7a46772b)
 - [Yarn NPM Caching Gotchas](https://github.com/raft-tech/cfgov-refresh/wiki/Yarn-NPM-Caching-Gotchas)
