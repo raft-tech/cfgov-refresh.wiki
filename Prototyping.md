@@ -43,11 +43,11 @@ For **_CFPB, My Money Calendar_**, we iterated many times, adding increasing lev
 
 - ### Some alternate desktop layouts and colors that were under consideration
 <p align="center">
-<kbd>
+
 <img height="300" src="https://user-images.githubusercontent.com/34319929/81820040-16012800-94fe-11ea-86a6-23b7b018a438.png">
 <img height="300" alt="Screen Shot 2020-05-13 at 11 11 57 AM" src="https://user-images.githubusercontent.com/34319929/81831700-aeea7000-950b-11ea-94ed-c39906f03b3e.png">
 <img height="300" alt="Screen Shot 2020-05-13 at 11 12 08 AM" src="https://user-images.githubusercontent.com/34319929/81831701-aeea7000-950b-11ea-8353-0ea38c8d2e17.png">
-</kbd>
+
 </p>
 <p align="center">
 <kbd>
