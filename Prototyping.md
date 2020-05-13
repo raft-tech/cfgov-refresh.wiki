@@ -1,8 +1,10 @@
-The user experience (UX) is vital to any successful software product.  Creating a low fidelity prototype of our design concept is a quick and easy way to translate our idea into a tangible artifact that we can use to gather input from the very beginning of our process.
+The _user experience (UX)_ is vital to any successful software product.  We synthesize the data that we have collected in the research phase to create something concrete.
 
-We begin by creating basic wireframe sets that include the high-level visual attributes and key content elements As our decisions move from abstract to more concrete, we refine and add more detail to the prototypes, including interactivity. At each iteration, we test with real users.  By integrating this feedback before we develop the functional product, we ensure the best possible chance of success in the most economical and efficient way.
+We begin by creating basic wireframe sets that include the high-level visual attributes and key content elements.  Creating this _low fidelity prototype_ of our design concept is a quick and easy way to translate our idea into a tangible artifact that we can use to gather input from the very beginning of our process.
 
-For CFPB, My Money Calendar, we iterated many times, adding increasing levels of refinement until we were satisfied with the look and feel, the navigation and the functionality of our MVP.  Here are a few of the wireframes in our progression.
+As our decisions move from abstract to more concrete, we refine and add more detail to the prototypes, including interactivity. At each iteration, we test with real users.  By integrating this feedback before we develop the functional product, we ensure the best possible chance of success in the most economical and efficient way.
+
+For **_CFPB, My Money Calendar_**, we iterated many times, adding increasing levels of refinement until we were satisfied with the look and feel, the navigation and the functionality of our MVP.  Here are a few of the wireframes in our progression.
 
 # Lower Fidelity Prototypes
 - We had opportunities to evaluate different design concepts
