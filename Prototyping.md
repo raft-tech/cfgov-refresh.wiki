@@ -11,8 +11,18 @@ For CFPB, My Money Calendar, we iterated many times, adding increasing levels of
 
 ***
 
-![Screen Shot 2020-04-29 at 9 42 36 AM](https://user-images.githubusercontent.com/34319929/80603688-be8f9200-89fe-11ea-918a-a102ac055706.png)
-![Screen Shot 2020-04-29 at 9 42 18 AM](https://user-images.githubusercontent.com/34319929/80603689-be8f9200-89fe-11ea-836a-1f96daf77be7.png)
+<p align="center>
+<kbd>
+<img width="300" src="https://user-images.githubusercontent.com/34319929/80603688-be8f9200-89fe-11ea-918a-a102ac055706.png">
+</kbd>
+</p>
+<p align="center>
+<kbd>
+<img width="300" src=https://user-images.githubusercontent.com/34319929/80603689-be8f9200-89fe-11ea-836a-1f96daf77be7.png">
+</kbd>
+</p>
+
+
 
 ***
 
@@ -22,9 +32,19 @@ For CFPB, My Money Calendar, we iterated many times, adding increasing levels of
 # Higher Fidelity Prototypes
 - We moved to more complete functionality
 - Major design decisions have already been made.
-- There was a focus on the details of the app, including font sizes, colors, spacing, etc.\
+- There was a focus on the details of the app, including font sizes, colors, spacing, etc.
 - It served as the living specification of the app, suitable for a developer to work from.
 
+<p align="center>
+<kbd>
+<img width="300" src="https://user-images.githubusercontent.com/34319929/81820040-16012800-94fe-11ea-86a6-23b7b018a438.png">
+</kbd>
+</p>
+<p align="center">
+<kbd>
+<img width="374" src="https://user-images.githubusercontent.com/34319929/81820051-18638200-94fe-11ea-9aed-4393da67c8f9.png">
+</kbd>
+</p>
 
 
 
