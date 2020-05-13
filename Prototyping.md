@@ -4,6 +4,11 @@ We begin by creating basic wireframe sets that include the high-level visual att
 
 For CFPB, My Money Calendar, we iterated many times, adding increasing levels of refinement until we were satisfied with the look and feel, the navigation and the functionality of our MVP.  Here are a few of the wireframes in our progression.
 
+# Lower Fidelity Prototypes
+- We had opportunities to evaluate different design concepts
+- We could address screen layout and navigation issues
+- We can iterate and get feedback quickly
+
 ***
 
 ![Screen Shot 2020-04-29 at 9 42 36 AM](https://user-images.githubusercontent.com/34319929/80603688-be8f9200-89fe-11ea-918a-a102ac055706.png)
@@ -13,5 +18,13 @@ For CFPB, My Money Calendar, we iterated many times, adding increasing levels of
 
 ![Screen Shot 2020-04-29 at 9 43 46 AM](https://user-images.githubusercontent.com/34319929/80603683-bdf6fb80-89fe-11ea-9e36-786db06f1b00.png)
 ![Screen Shot 2020-04-29 at 9 43 25 AM](https://user-images.githubusercontent.com/34319929/80603684-be8f9200-89fe-11ea-879b-f09e08933198.png)
+
+# Higher Fidelity Prototypes
+- We moved to more complete functionality
+- Major design decisions have already been made.
+- There was a focus on the details of the app, including font sizes, colors, spacing, etc.\
+- It served as the living specification of the app, suitable for a developer to work from.
+
+
 
 
