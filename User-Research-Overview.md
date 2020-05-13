@@ -29,4 +29,13 @@ Use case: It is a series of steps for the persona to achieve the goal.
 Iterative design process
 
 
+Data and analytics can only tell you the "what".
+But research and talking to people allows you to dig deep and
+understand the "why" behind their behavior. 
+
+Customer Intro Questions
+Topic Specific Questions
+Product Opportunity Questions
+Product Reaction Questions
+
 
