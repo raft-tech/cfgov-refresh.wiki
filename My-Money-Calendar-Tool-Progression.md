@@ -1,4 +1,4 @@
-## Progression of the My Money Calendar Tool
+
 
 ### Setup Initial Architecture of the Tool
    - Added react router library and setup initial routes.
