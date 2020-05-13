@@ -35,11 +35,12 @@ For CFPB, My Money Calendar, we iterated many times, adding increasing levels of
 - There was a focus on the details of the app, including font sizes, colors, spacing, etc.
 - It served as the living specification of the app, suitable for a developer to work from.
 
-<p align="center>
+<p align="center">
 <kbd>
-<img width="300" src="https://user-images.githubusercontent.com/34319929/81820040-16012800-94fe-11ea-86a6-23b7b018a438.png">
+<img width="300" alt="Screen Shot 2020-05-13 at 9 33 37 AM" src="https://user-images.githubusercontent.com/34319929/81820040-16012800-94fe-11ea-86a6-23b7b018a438.png">
 </kbd>
 </p>
+
 <p align="center">
 <kbd>
 <img width="374" src="https://user-images.githubusercontent.com/34319929/81820051-18638200-94fe-11ea-9aed-4393da67c8f9.png">
