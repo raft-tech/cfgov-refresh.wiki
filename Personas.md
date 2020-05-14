@@ -2,7 +2,7 @@
 ```My husband passed away last year and I am embarrassed about the state of our finances.```
 
 ### Demographics/ethnographics
-* female 🔒
+* female 
 * 46
 * stay-at-home mom
 * two kids
