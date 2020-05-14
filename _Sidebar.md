@@ -15,7 +15,7 @@
 - [Journey Maps](https://github.com/raft-tech/cfgov-refresh/wiki/Journey-Maps)
 
 ## Design Documents
-- [Design Overview and Tools Used](https://github.com/raft-tech/cfgov-refresh/wiki/Design-Overview-and-Tools-Used)
+- [Design Overview](https://github.com/raft-tech/cfgov-refresh/wiki/Design-Overview-and-Tools-Used)
 - [Design Rationale](https://github.com/raft-tech/cfgov-refresh/wiki/Design-Rationale)
 - [Content and Style Guide](https://github.com/raft-tech/cfgov-refresh/wiki/Content-Strategy-and-Style-Guide)
 - [Concept Modeling](https://github.com/raft-tech/cfgov-refresh/wiki/Concept-Modeling)
@@ -27,7 +27,7 @@
 
 ## Development Documents
 
-- [Overview and Tools Used](https://github.com/raft-tech/cfgov-refresh/wiki/Development-Overview)
+- [Development Overview](https://github.com/raft-tech/cfgov-refresh/wiki/Development-Overview)
 - [GitHub for Code Management](https://github.com/raft-tech/cfgov-refresh/wiki/GitHub-for-Code-Management)
 - [My Money Calendar Tool Progression](https://github.com/raft-tech/cfgov-refresh/wiki/My-Money-Calendar-Tool-Progression)
 - [Technical Links](https://github.com/raft-tech/cfgov-refresh/wiki/Technical-Links-Page)
