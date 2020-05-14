@@ -1,12 +1,31 @@
-User-centred design (UCD) is a collection of processes which focus on putting users at the center of product design and development. 
+Our solutions start with the user.  We need to discover which potential users have a have the problem that can be addressed by our solution.  The collection of processes that we use to put the user at the center of our product design and development process is **_User-Centered Design (UCD)_** and it is critical to the success of any new product.
 
-User-centered design (UCD) is an iterative design process in which designers and other stakeholders focus on the users and their needs in each phase of the design process. UCD calls for involving users throughout the design process via a variety of research and design techniques so as to create highly usable and accessible products for them.
-— Definition of user-centered design (UCD) by the Interaction Design Foundation
+For **CFPB**, we started with a the user research process that allowed us to look deeply at our target audience, discovering general demographic characteristics, particular habits and preferences, influences, goals and frustrations that have helped develop our understanding of how our digital tools might be of benefit to them.  These insights have shaped the solution, the functionality, the look and feel, the navigation and the platforms on which the tools will be available.
 
-user-centered design requires deeper analysis of users – your target audience. It is not only about general characteristics of a person; it is about particular habits and preferences of target users to come up with right solutions for specific problems.
-User-centered design takes into account age, gender, social status, education and professional background, influential factors, product usage expectations and demands and many other important things that may vary for different segments.
-deep research on users’ habits, from their interactions with the product to their vision of how the product should look like and behave.
-understand users’ needs and preferences regarding features of a product, task, goals, user flows, etc.Before developing your idea, you need to find and speak with (representatives) of your target users first. 
+We depend on the _user-centered design process_ to bring us insights throughout the design/development lifecycle  by iterating through regular research and testing with potential users.  In the initial **_User Research_** phase, we use the following methods to drive our design and development.
+
+## Objectives
+What are our _learning goals_?  These are the overarching intentions of the research.  Identified here is wha we need to know at this point in the design process and what knowledge gaps do we need to fill?
+
+## Hypotheses
+What are our _key assumptions_?  These are what we believe we already know. What are our team’s assumptions? What do we think we understand about our users, in terms of both their behaviors and our potential solutions to their needs?
+## Methods
+
+## Research
+
+Synthesis Res
+Design User Research Plan
+Learning Goals
+Key Assumptions
+Research Questions
+
+
+Data Gathering
+**_comparative analysis_** 
+**_user and stakeholder interviews_** 
+
+to gather the raw data. 
+ understand users’ needs and preferences regarding features of a product, task, goals, user flows, etc.Before developing your idea, you need to find and speak with (representatives) of your target users first. 
 user-centered design is about designing and developing a product from the perspective of how it will be understood and used by your user rather than making users adapt their behaviours to use a product. The idea is to offer a product which would support its users’ existing beliefs, values, attitudes, and habits.
 
 There are five major UCD principles
