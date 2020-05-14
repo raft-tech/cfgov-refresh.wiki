@@ -1,6 +1,6 @@
 Our solutions start with the user.  We need to discover which potential users have a have the problem that can be addressed by our solution.  The collection of processes that we use to put the user at the center of our product design and development process is **_User-Centered Design (UCD)_** and it is critical to the success of any new product.
 
-For **CFPB**, we started with a the user research process that allowed us to look deeply at our target audience, discovering general demographic characteristics, particular habits and preferences, influences, goals and frustrations that have helped develop our understanding of how our digital tools might be of benefit to them.  These insights have shaped the solution, the functionality, the look and feel, the navigation and the platforms on which the tools will be available.  The idea is to offer a product which would support its users’ existing beliefs, values, attitudes, and habits.
+For **CFPB**, we started with a the user research process that allowed us to look deeply at our target audience, discovering general demographic characteristics, particular habits and preferences, influences, goals and frustrations.  These insights have shaped the solution, the functionality, the look and feel, the navigation and the platforms on which the tools will be available.  The idea is to offer a product which would support its users’ existing beliefs, values, attitudes, and habits.
 
 We depend on the _user-centered design process_ to bring us insights throughout the design/development lifecycle  by iterating through regular research and testing with potential users.  In the initial **_User Research_** phase, we use the following methods to drive our design and development.
 
@@ -9,9 +9,12 @@ We start with a plan which encompasses the following 5 parts.
 ## Objectives
 What are our **_Learning Goals_**?  These are the overarching intentions of the research.  Identified here is what we need to know at this point in the design process and what knowledge gaps do we need to fill?
 
-to gather the raw data. 
- understand users’ needs and preferences regarding features of a product, task, goals, user flows, etc.Before developing your idea, you need to find and speak with (representatives) of your target users first. 
-user-centered design is about designing and developing a product from the perspective of how it will be understood and used by your user rather than making users adapt their behaviors to use a product. 
+For the **_Money Tools_** project, here were are Learning Goals:
+1. Learn the ways in which the users currently access and commit to using the existing grant application platform for submitting a grant application and managing an ongoing grant.
+2. Identify the most frustrating and confusing part of using the existing platform
+3. Identify the platforms and devices users use to access the system
+4. Gain a deeper understanding of the user roles and how they relate to the grant processes approval, management, reporting, and compliance
+
 
 ## Hypotheses
 What are our _key assumptions_?  These are what we believe we already know about our users.  We include in this understanding what we think behaviors and our potential solutions to their needs.
