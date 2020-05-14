@@ -1,4 +1,4 @@
-## Jane
+## Jane Williamson
 ```My husband passed away last year and I am embarrassed about the state of our finances.```
 
 ### Demographics/ethnographics
@@ -26,7 +26,7 @@ Jane has been married for the past 20 years. Just recently, her husband passed a
 ***
 
 
-## Bill
+## Cameron Scott
 ``` I live paycheck to paycheck and the stress is exhausting.```
 
 ### Demographics/ethnographics
@@ -37,7 +37,7 @@ Jane has been married for the past 20 years. Just recently, her husband passed a
 * has roommate
 
 ### Bio
-Recently graduated with a degree in Elementary Education, Bill's current goal is to pay off his student loans. Occasionally he will have an extra 100 dollars per month to add to his minimum payment, but it's not consistent. Mitchell already feels as though he's stretched to the limit with his finances and is barely scraping by each month. He feels overwhelmed and doesn't know where to start. 
+Recently graduated with a degree in Elementary Education, Cameron's current goal is to pay off his student loans. Occasionally he will have an extra 100 dollars per month to add to his minimum payment, but it's not consistent. Mitchell already feels as though he's stretched to the limit with his finances and is barely scraping by each month. He feels overwhelmed and doesn't know where to start. 
 
 
 ### Goals
