@@ -10,7 +10,7 @@
 
 ## User Research
 
-- Research Overview and Tools Used
+- [User Research Overview](https://github.com/raft-tech/cfgov-refresh/wiki/User-Research-Overview)
 - [User personas](https://github.com/raft-tech/cfgov-refresh/wiki/Personas)
 - [Journey Maps](https://github.com/raft-tech/cfgov-refresh/wiki/Journey-Maps)
 
