@@ -9,6 +9,5 @@ The following links provide background and instruction on a variety of issues pe
 
 
 ### My Money Calendar Links
-- [Recreating your local DB](https://github.com/raft-tech/cfgov-refresh/wiki/Re-creating-your-local-DB/)
 - [Seeding the IDB DB](https://github.com/raft-tech/cfgov-refresh/wiki/Seeding-the-IDB-Database)
 - [Miscellaneous Dev Notes](https://github.com/raft-tech/cfgov-refresh/wiki/Miscellaneous-Dev-Notes)
