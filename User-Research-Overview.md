@@ -61,7 +61,11 @@ Did we get answers to our research questions?  Were our _key assumptions_ correc
 
 #### **_CFPB_** and the **_Digital Tools_** project, our outcomes included the following:
 - **Personas**: These characters represent consumers in those segments of the population that would most benefit from the solution that we are offering.  Each persona embodies an aggregate of the character, skills, priorities, and goals that has been revealed through the research.  They are used as references
-- **Problem Scenarios**: Also surfaced by the research, scenarios are developed about the “daily life” of your persona. These scenarios describe specifically what problems the user's encounter and how these problems impact them emotionally.
+- **Problem Scenarios**: Also surfaced by the research, scenarios are developed about the “daily life” of your persona. These scenarios describe specifically what problems the user's encounter and how these problems impact them emotionally.  They are structured statements that look like the following:
+   - **_Given_** is the pre-condition to put the system into a known state before the user starts interacting with the application
+   - **_When_** describes the key action the user performs
+   - **_Then -** is observing the expected outcome
+Just remember the ‘then’ step is an acceptance criteria of the story.
 Use case: It is a series of steps for the persona to achieve the goal.
 - **Journey Maps**: We want to see, in a visual way, the steps a user might take through their interaction with our application.  It helps us see our product from the user's point of view.
 - **Epic and User Stories**: From our research, we can identify requirements and requests that formulate the basis for the functionality of our app.  Sometimes these units of work are large (_Epic_) and are broken down into smaller, more discrete, actionable _user stories_.
