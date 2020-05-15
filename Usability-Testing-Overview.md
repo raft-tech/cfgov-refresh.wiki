@@ -1,7 +1,6 @@
-At Raft, LLC, we test early and often.  We implement highly usable sites that employ user-centered designs. Based on the requirements of the system to be developed we make a determination which tactics we will use in different phases of development.
+At Raft, LLC, we test early and often.  During the principle design sprints, we complete iterative testing at after each upgrade of our prototypes.  Once we have a functional product, we move into _usability testing_.  We complete several rounds of testing, including internal team testing, testing with the client stakeholders and external participants that align with our personas.  
 
-For redesigns of existing sites, we will consider baseline usability testing before we establish the user goals.  For new development, we establish goals through user research strategies.  We may choose to conduct usability testing on wireframes, fully developed mockups and/or clickable prototypes.  We complete several rounds of tests on the MVP and develop plans to receive feedback once the application goes live.
-#### Jakob Nielsen's 10 general principles for interaction design
+We are constantly looking for feedback using **_Jakob Nielsen's 10 general principles for interaction design_**
 1. Visibility of system status
 2. Match between system and the real world
 3. User control and freedom
@@ -12,4 +11,21 @@ For redesigns of existing sites, we will consider baseline usability testing bef
 8. Aesthetic and minimalist design
 9. Help users recognize, diagnose, and recover from errors
 10. Help and documentation
+
+Our process and instruments that  includes the following:
+- Developing _User Testing Plan_ and submit for approval.
+- Recruiting participants.
+- Develop _Task Instructions_
+- Prepare and rehearse interview: We typically use Lookback.io for remote inverviewing.
+- Conduct interviews
+   - Submit _Consent Form_ to participant
+   - Complete tasks
+   - Gather data from a _Post Test Questionnaire_:  We use the SUS standard questionnaire.
+- Synthesize data into _UX Research Report_ for each round of testing.
+   - Executive Summary
+   - Introduction
+   - Methods
+   - Findings and Recommmendations
+   - Limitations
+   - Conclusion
 
