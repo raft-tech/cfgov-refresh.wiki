@@ -1,8 +1,5 @@
-Random Notes 
 
- 
-
- Identifiers and Credentials 
+ #### Identifiers and Credentials 
 
  staging website is:  https://cfgov-refresh-staging.herokuapp.com/ 
 
@@ -12,67 +9,8 @@ Random Notes
 
  original prototype website:  http://cft-initial.surge.sh/ 
 
- 
 
- Summary 
-
- 
-
- PR's go to `develop` branch 
-
- `develop` merges into `staging` 
-
- `staging` goes up to Heroku staging site 
-
- PR's for HSI and CFPB come from `develop` branch 
-
- 
-
- Developing a Feature 
-
- 
-
- `git checkout develop && git pull` 
-
- `git checkout -b feature/my-feature-name` 
-
- Write your code, commit, and push 
-
- Submit Pull Request on GitHub: make sure your base branch (destination) is `develop` 
-
- Get a review and approval 
-
- Once approved, merge your PR 
-
-Delete branch 
-
- Local: `git checkout develop && git pull` to receive the latest develop branch 
-
- 
-
- Deploying a Feature to Staging 
-
- Follow process for developing a feature above then, on local 
-
- `git checkout staging` 
-
- `git merge develop` 
-
- `git push origin staging` 
-
- `git push heroku staging:master` 
-
- 
-
- 
-
-Git merge is partially a commitgit  
-
- 
-
- 
-
-Mgreen added this to git on 1/14/2020 
+#### Using Gulp
 
 This adds a gulp task specifically for compiling the money tools apps we're working on. It can be run like this: 
 
