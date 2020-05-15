@@ -12,9 +12,9 @@ We are constantly looking for feedback using **_Jakob Nielsen's 10 general princ
 9. Help users recognize, diagnose, and recover from errors
 10. Help and documentation
 
-Our process and instruments that  includes the following:
-- Developing _User Testing Plan_ and submit for approval.
-- Recruiting participants.
+## Process and Instruments
+- Develop _User Testing Plan_ and submit for approval.
+- Recruit participants.
 - Develop _Task Instructions_
 - Prepare and rehearse interview: We typically use Lookback.io for remote inverviewing.
 - Conduct interviews
