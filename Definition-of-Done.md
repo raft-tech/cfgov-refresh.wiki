@@ -1,5 +1,12 @@
+The **_definition of done (DoD)_** is a shared understanding within an Agile or Scrum team of when a particular _user story_  satisfies certain specified conditions (_acceptance criteria_) and is ready to be accepted by a user, internal team, or client stakeholders.  Most commonly, we use one or more of the following when defining done.
+- Unit tests passed
+- Code reviewed
+- Acceptance criteria met
+- Functional tests passed
+- Non-Functional requirements met
+- Product Owner accepts the User Story
 
-Including not limited to:
+When addressing a particular stakeholder or agile team member or group, the definition of done might include one of the following, more targeted areas.
 
 #### Product Owner
 - Acceptance criteria has been met
