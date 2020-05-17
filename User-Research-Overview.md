@@ -32,7 +32,7 @@ What are our _key assumptions_ and what to we _want to learn_?  We think we know
 - What digital tools are available that a consumer can take advantage of to help improve their cashflow?  What are their advantages and disadvantages?
 - What types of digital tools appeal to the consumer and what particular aspects of the tools are especially effective?
 
-## Methods
+## Method(s)
 Which from the wide-selection of methods will allow us to address the gaps in our knowledge effectively.  Given that resources are scarce, what methods can we use to maximize our understanding in the most efficient way possible.
 
 #### **_CFPB_** and the **_Money Calendar_** tool, our methods included the following:
