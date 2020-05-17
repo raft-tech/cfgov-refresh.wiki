@@ -20,16 +20,52 @@ We follow user-centered design and agile development practices to develop the to
 <br/> **Sprint Retro**: Every 2 weeks to discuss what worked and what could be done better
 <br/> **Daily Scrums**: Held every day to discuss any roadblocks and coordination across the research, design, and development team.
 
-### Getting Started:
- - _Shared Understandings_: Develop a shared understanding of what structures and assets are in existence.
- - _Technology_: Discuss and finalize the technology stack.
- - _Workflow_: Understand CFPB's Agile framework, discuss with PO, finalize the workflow. 
- - _Discovery User Research_: Determine what user research needs to be done and what Agile tactics we will need to meet the requirements of CFPB.
- - _MVP_: Form a consensus what constitutes the MVP as well as what is considered an enhancement.
- - _Communication_: Determine other stakeholders that need to be updated and intervals. 
-
 ### Progress
 * We are tracking the work on the CFPB Enterprise GitHub Project board.
+
+### Success and KPIs
+Project Vision
+-  Create and support production suite of mobile-first applications that are available off-line, platform independent, and help consumers analyze their financial situation, provide resources to enable them to accomplish  financial goals, and improve their credit history. 
+-  Develop and continuously refine cash flow tool (myMoneyCalendar) that is available off-line, platform independent, and tracks weekly income and expenses and proposes personal financial strategies to ensure consumers have enough to make it from week to week
+-  Develop and continuously refine cost of credit tool that is available off-line, platform independent, and calculates how much a purchase will eventually cost when consumers use various financing options to pay for goods and provides alternative purchase options 
+-  Develop and continuously refine a consumer application that is available off-line, platform independent, and analyses consumers credit report based on the entered information and identifies areas of concerns and proposes plan of action and content recommendation
+
+### KPIs for myMoneyCalendar 
+- Adoption, Utilization and Retention
+    - Number of YMYG PDF toolkit users that the use tool
+    - Number of users that are using personalized strategies
+    - Number of users that return the same month to update weekly financial situation
+    - Number of users that return after 90 days to further build their calendar and track their financial growth
+    - Number of users using ‘emergency savings’ feature to save for future 
+- Processing Time 
+    - Load time when app is online and offline
+    - Unique and Recurring Page views
+    - Screen where the users spent most of the time and the least amount of time
+    - Users arriving via search engines or consumerfinance.gov page(s)
+
+
+KPIs for True Cost of Credit Tool 
+- Adoption, Utilization and Retention
+    - Number of users that are using alternative purchase recommendations
+    - Number of users that return to use the tool for next purchase
+    - Users arriving via search engines or consumerfinance.gov page
+- Processing Time 
+    - Tool usage during federal, state, other holidays when special financing deals are offered 
+    - Load time when app is online and offline
+    - Unique and Recurring Page views
+    - Screen where the users spent most of the time and the least amount of time
+
+KPIs for Read your Credit Score
+- Adoption, Utilization and Retention
+    - Number of users that use the app to create a plan of action to improve credit and dispute errors
+    - Number of users that return to use the tool 
+    - How often are users retuning to use the tool
+    - Users arriving via search engines or consumerfinance.gov page
+* Processing Time 
+    - Tool usage during federal, state, other holidays when special financing deals are offered 
+    - Load time when app is online and offline
+    - Page views
+    - Screen where the users spent most of the time and the least amount of time
 
 
 
