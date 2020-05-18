@@ -7,7 +7,7 @@ CFPB uses GitHub to manage its technology projects and this was a great fit for 
 
 ## Project Management with GitHub
 
-We have managed the Money Tools project through the **_Issues_** and **_Project_** functions of GitHub.  
+We have managed the Money Tools project through the **_Issues_**, **_Milestones_** and **_Project_** functions of GitHub.  
 
 ### Issues
 
