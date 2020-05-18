@@ -12,13 +12,12 @@ This planning workshop will produce the overarching concepts that will drive the
    - Expected outcomes
 ### Roadmap
 The Roadmap is a living document that moves from overarching information to the next level of granularity.  It details the following information about each project in the effort. 
-   - Timelines and schedules 
-   - Project organization and phases
-   - Phase 1: MVP as first phase
-   - Phase 2: Enhancement (integration with other phone features)
-   - Phase 3:
+   - Phases. Each phase consists of goal(s), value provided to users, KPIs, and timeline. Goals are further broken down into functionality (themes) planned for this phase.  
+   - Phase 1: MVP 
+   - Phase 2: Personalized strategies, reoccurrence, findings from MVP prioritized 
+   - Phase 3: Integration with native phone features 
 ### MVP 
-What is required by the client to in order to produce a viable product that we can collect the maximum amount of validated learning from customers and stakeholders with the least effort. The validated learning comes in the form of whether the users will actually use the product.
+Build a minimum viable product to collect the maximum amount of validated learning from customers and stakeholders with the least effort. The validated learning comes usability testing sessions and consumers use of beta version of the tool.
 
 For CFPB/Digital Tools **My Money Calendar**, the requirements for the MVP are as follows:
    - The user needs to be able to input their _Starting Balance_, some _Incomes_, and some _Expenses_ 
