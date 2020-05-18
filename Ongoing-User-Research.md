@@ -1,7 +1,6 @@
 # Round 6 (May 2020)
 ### The research plan and the conversation guide can be found below.
-[Interview Script Usability Testing May 2020.docx](https://github.com/raft-tech/cfgov-refresh/files/4644729/Interview.Script.Usability.Testing.May.2020.docx)
-
+[Interview Script Usability Testing May 2020 (1).docx](https://github.com/raft-tech/cfgov-refresh/files/4646301/Interview.Script.Usability.Testing.May.2020.1.docx)
 ***
 
 # Round 5 (April 2020)
