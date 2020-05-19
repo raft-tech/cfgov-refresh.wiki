@@ -22,3 +22,7 @@ Below are screenshots of the two approaches:
 ### Calculator Image
 <img width="1039" alt="Screen Shot 2020-05-19 at 5 04 53 PM" src="https://user-images.githubusercontent.com/34319929/82378359-f896f700-99f2-11ea-9397-082342128558.png">
 
+### Hybrid Images
+![Screen Shot 2020-05-19 at 5 11 38 PM](https://user-images.githubusercontent.com/34319929/82378957-13b63680-99f4-11ea-9689-4baf64e2dced.png)
+![Screen Shot 2020-05-19 at 5 12 56 PM](https://user-images.githubusercontent.com/34319929/82379199-82938f80-99f4-11ea-8538-f37552f8bbf3.png)
+
