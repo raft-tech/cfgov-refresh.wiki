@@ -34,7 +34,7 @@
   
 
 ## Quality Assurance (QA)
-- [Overview](https://github.com/raft-tech/cfgov-refresh/wiki/QA-Overview)
+- [QA Overview](https://github.com/raft-tech/cfgov-refresh/wiki/QA-Overview)
 
 ## Usability Testing
 - [Usability Testing Overview](https://github.com/raft-tech/cfgov-refresh/wiki/Usability-Testing-Overview)
