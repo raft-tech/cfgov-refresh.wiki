@@ -20,5 +20,5 @@ Below are screenshots of the two approaches:
 ![WizardExpenseInput](https://user-images.githubusercontent.com/34319929/80549417-302df880-898b-11ea-84f6-f9c8323bf095.png)
 
 ### Calculator Image
-![CalculatorApproach](https://user-images.githubusercontent.com/34319929/80549420-33c17f80-898b-11ea-8f3d-65d81d25ef14.png)
+<img width="1039" alt="Screen Shot 2020-05-19 at 5 04 53 PM" src="https://user-images.githubusercontent.com/34319929/82378359-f896f700-99f2-11ea-9397-082342128558.png">
 
