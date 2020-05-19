@@ -1,7 +1,7 @@
-According to [Usability.gov](https://www.usability.gov), "Accessibility relates to how a disabled individual uses something. Section 508 requires that all government websites are accessible to disabled users. [Section 504](https://www.section508.gov/) expands these accessibility requirements to any group receiving federal funding."
+According to [Usability.gov](https://www.usability.gov), "Accessibility relates to how a disabled individual uses something. Section 508 requires that all government websites are accessible to disabled users. [Section 504](https://www.section508.gov/) expands these accessibility requirements to any group receiving federal funding." 
 
-We understand that users will likely have differing levels of ability to utilize our software. 
- We need to consider the following audiences:
+We understand that users will likely have differing levels of ability to utilize our software. We based our design on [CFPB accessibility guidelines](https://www.consumerfinance.gov/accessibility/) and best practices. 
+We need to consider the following audiences:
 * **Print disabled**:
 blind, deaf-blind, low vision, obstructed vision, dyslexic, cognitively disabled and illiterate individuals.
 * **Physically disabled**:
