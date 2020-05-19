@@ -8,7 +8,9 @@ The user is guided through a series of screens that prompts them to add their st
 #### "Calculator" approach
 In this approach, the user only has to enter their **beginning balance** and then they are taken to a calendar view.  The calendar is only populated with that beginning balance.  Users enter their incomes and expenses as they see fit, by clicking on a button and entering some information on the transaction.  After each transaction, the user can see the calendar with a new entry displayed.
 
-Ultimately, we chose the "Calculator" approach.  By capturing feedback from some user testing as well as input from the client, we came to the conclusion that the user might become fatigued by the number of screens they needed to fill out before they arrived at the "payoff", the populated calendar.  We felt that the better user experience was to give the user ongoing payoffs each time they added a transaction.
+#### Hybrid approach
+
+Ultimately, we chose a hybrid approach.  By capturing feedback from some user testing as well as input from the client, we came to several conclusions.  First, with the "Wizard" approach, we began to understand that the user might become fatigued by the number of screens they needed to fill out before they arrived at the "payoff", the populated calendar.  Second, we understood that, in order to give the user a better user experience, we needed to give them on-going rewards, in the form of a clearer and clearer picture of their cashflow situation.  In the end, we decided to include an abbreviated wizard, just the beginning balance portion.  Second, we had the user enter transactions directly into the calendar and see how the calendar becomes more complete as a result of their actions.  
 
 ***
 
