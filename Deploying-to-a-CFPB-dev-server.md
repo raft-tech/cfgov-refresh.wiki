@@ -1,5 +1,8 @@
 CFPB uses Jenkins jobs for their testing and deployment processes. Here's how to deploy to a CFPB dev server, distilled from their docs and made as understandable as possible for regular people who haven't worked at CFPB forever.
 
+## Push Raft branch to CFPB branch
+git push upstream my-money-calendar:my-money-calendar-tool
+
 ## Make a Reservation
 
 CFPB only has 4 dev servers available, so be polite and check if there are any vacant slots. If there aren't, ask if anyone would mind letting you use a dev server in CFPB Mattermost.
