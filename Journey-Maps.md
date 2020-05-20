@@ -4,7 +4,7 @@ Journey maps help visualize the sequence of actions that makes up the user exper
 
 
 <p align="center"><kbd>
-<img width="600" alt="Screen Shot 2020-05-14 at 5 13 41 PM" src="https://github.com/raft-tech/cfgov-refresh/files/4658489/Jane.s.Journey.pdf">
+<img width="600" alt="Screen Shot 2020-05-14 at 5 13 41 PM" src="https://user-images.githubusercontent.com/22622384/82479711-be842e80-9aa0-11ea-8f5d-4b0b308b0b28.jpg">
 </kbd></p>
 
 <p align="center">
