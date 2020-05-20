@@ -2,7 +2,7 @@ We need to create user flow diagrams to understand the path that the our prototy
 
 For CFPB, the My Money Calendar, we needed to consider the following user flows:
   - New User
-    - Entering beginning balance
+    - Entering beginning balance (Money on hand)
   - New and Returning User
     - Entering incomes
     - Entering expenses
@@ -12,9 +12,16 @@ For CFPB, the My Money Calendar, we needed to consider the following user flows:
 
 ***
 ### User Flow Diagrams
-![Starting Balance](https://user-images.githubusercontent.com/34319929/80551464-8f8f0700-8991-11ea-81f2-8d899076735b.png)
-***
-![Returning user](https://user-images.githubusercontent.com/34319929/80551640-25c32d00-8992-11ea-874d-63199def0387.png)
+#### New User: 
+- Entering beginning balance (Money on hand)
+<img src="https://user-images.githubusercontent.com/34319929/82390160-f5f4cb80-9a0b-11ea-8104-3676f1f774aa.png">
+
+#### New and Returning Users
+- Entering incomes
+<img src="https://user-images.githubusercontent.com/34319929/82390162-f68d6200-9a0b-11ea-87a6-0a023e478511.png">
+
+- Entering expenses
+<img src="https://user-images.githubusercontent.com/34319929/82390163-f68d6200-9a0b-11ea-94bd-7f1ee3a09696.png">
 
 
 
