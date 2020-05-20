@@ -6,7 +6,6 @@ For CFPB, the My Money Calendar, we needed to consider the following user flows:
   - New and Returning User
     - Entering incomes
     - Entering expenses
-    - Adding, editing and deleting transactions
     - Viewing strategies
 
 
@@ -22,6 +21,10 @@ For CFPB, the My Money Calendar, we needed to consider the following user flows:
 
 - Entering expenses
 <img src="https://user-images.githubusercontent.com/34319929/82390163-f68d6200-9a0b-11ea-94bd-7f1ee3a09696.png">
+
+- Viewing strategies
+<img src="https://user-images.githubusercontent.com/34319929/82390524-f17ce280-9a0c-11ea-9499-cde96b96162f.png">
+
 
 
 
