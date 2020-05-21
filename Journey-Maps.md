@@ -9,7 +9,7 @@ Journey maps help visualize the sequence of actions that makes up the user exper
 
 <p align="center">
 <kbd>
-<img width="600" alt="Screen Shot 2020-05-14 at 5 13 01 PM" src="https://user-images.githubusercontent.com/34319929/81986797-7ed3c780-9606-11ea-9c31-451faf8014d6.png"><kbd>
+<img width="600" alt="Screen Shot 2020-05-14 at 5 13 01 PM" src="https://user-images.githubusercontent.com/22622384/82560847-3bb2b080-9b40-11ea-8cd6-d03ec7c6d3bf.png"><kbd>
 </p>
 
 
