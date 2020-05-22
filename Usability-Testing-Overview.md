@@ -1,4 +1,4 @@
-At Raft, LLC, we test early and often.  During the principle design sprints, we complete iterative testing at after each upgrade of our prototypes.  Once we have a functional product, we move into _usability testing_.  We complete several rounds of testing, including internal team testing, testing with the client stakeholders and external participants that align with our personas.  
+At Raft, LLC, we test early and often. During the principle design sprints, we complete iterative testing at after each upgrade of our prototypes. Once we have a functional product, we move into _usability testing_.  We complete several rounds of testing, including internal team testing, testing with the client stakeholders and external participants that align with our personas.  
 
 We are constantly looking for feedback using **_Jakob Nielsen's 10 general principles for interaction design_**
 1. Visibility of system status
