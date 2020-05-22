@@ -38,5 +38,3 @@
 
 ## Usability Testing
 - [Usability Testing Overview](https://github.com/raft-tech/cfgov-refresh/wiki/Usability-Testing-Overview)
-- [MMC: Round 1 Usability Testing Plan](https://gorafttech.sharepoint.com/:w:/r/sites/ExternalProjects/_layouts/15/Doc.aspx?sourcedoc=%7BBADEE96F-F554-4BA2-997A-17E096040756%7D&file=myMoneyCalendar_ExternalUsabilityTesting_Round1.docx&action=default&mobileredirect=true)
-
