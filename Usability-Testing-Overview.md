@@ -20,12 +20,12 @@ We are constantly looking for feedback using **_Jakob Nielsen's 10 general princ
 - Conduct interviews
    - Submit _Consent Form_ to participant
    - Complete tasks
-   - Gather data from a _Post Test Questionnaire_:  We use the SUS standard questionnaire.
+   - Gather data from a _Post Test Questionnaire_:  We use the Usability Metric for User Experience (UMUX) scale, which is 4 question/item like scale to assess perceived usability and is usually used in lieu of SUS.
 - Synthesize data into _UX Research Report_ for each round of testing.
    - Executive Summary
    - Introduction
    - Methods
-   - Findings and Recommmendations
+   - Findings and Recommendations
    - Limitations
    - Conclusion
 
