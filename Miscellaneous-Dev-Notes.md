@@ -20,6 +20,7 @@ gulp scripts:moneytools --watch
 The only caveat here is that this runs instead of frontend.sh, and we will need to manually run the other tasks that that script runs (since they're run much less frequently). If you change an image, for example, you'd need to run gulp images in a different terminal tab. 
 
 ./frontend.sh 
+
 Gulp run build 
 
 gulp scripts:moneytools 
