@@ -21,13 +21,18 @@ The only caveat here is that this runs instead of frontend.sh, and we will need 
 
 ./frontend.sh 
 Gulp run build 
+
 gulp scripts:moneytools 
-gulp scripts:costofcredittol 
+
+gulp scripts:costofcredittool
+ 
 gulp styles:apps 
 
 #### Recreating the local db
 dropdb cfgov
+
 createdb -O cfpb cfgov
+
 ./initial-data.sh
 
  
