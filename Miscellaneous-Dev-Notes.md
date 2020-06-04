@@ -1,13 +1,10 @@
 
  #### Identifiers and Credentials 
+ See pinned post `Heroku Staging` in Mattermost for credentials.
 
- staging website is:  https://cfgov-refresh-staging.herokuapp.com/ 
+ Site:  https://cfgov-refresh-staging.herokuapp.com/ 
 
-   id: cfpb 
-
-   password: staging123 
-
- original prototype website:  http://cft-initial.surge.sh/ 
+ Original prototype website:  http://cft-initial.surge.sh/ 
 
 
 #### Using Gulp
