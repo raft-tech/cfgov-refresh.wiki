@@ -7,7 +7,11 @@
 Development on CFPB's repository is ongoing. Our fork should be updated with their upstream changes at least once per week. In order to do this, you first need to set up CFPB's repo as a remote in your local clone of cfgov-refresh:
 
 ```sh
-git remote add upstream git@github.com:cfpb/cfgov-refresh
+# initial
+git remote add upstream https://github.com/cfpb/cfgov-refresh.git
+
+# update
+git remote set-url upstream https://github.com/cfpb/cfgov-refresh.git
 ```
 
 _The above command only needs to be run once per computer you've cloned the repo down to._
@@ -19,6 +23,10 @@ git checkout master
 git pull upstream master
 # (resolve any merge conflicts and complete the merge)
 git push origin master
+git checkout my-money-calendar
+git merge origin master
+# (resolve any merge conflicts and complete the merge)
+git push
 ```
 
 Next, merge master into your mainline dev branch:
@@ -57,7 +65,6 @@ git checkout -b FEATURE_BRANCH_NAME
 git push -u origin FEATURE_BRANCH_NAME
 ```
 
-  
 ### Integrating your branch into the Raft cfgov-refresh repo
  * After you have completed some work on your feature branch, add, commit and push to the github feature branch.
  * Submit a PR request from your feature-branch to the mainline development branch that has been created.
@@ -76,5 +83,3 @@ git push -u origin FEATURE_BRANCH_NAME
 + Get approval
 + CFPB will merge the branch and Continuous Integration will run automated tests
 + Follow CFPB instructions for deploying the branch to a development server
-
-

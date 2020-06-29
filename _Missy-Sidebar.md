@@ -1,2 +1,0 @@
-__Design
-__Development

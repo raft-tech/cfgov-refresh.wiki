@@ -9,7 +9,7 @@
 * upon returning to the main screen, select __overview__ from the menu
 * click on __Configure add-ons__
 * on the next screen, click the search bar (it says _quickly add add-ons from Elements_)
-* add __Heroku Postgres__ and __Timber.io Logging__, both of which should use the free tier plan.
+* add __Heroku Postgres__ and __Timber.io Logging__, both of wdhich should use the free tier plan.
 * Back on the Dashboard screen, select __Settings__
   * Under __Config Vars__, click on __Reveal Config Vars__.
     * Add `PYTHONPATH` as another key and the value should be `./cfgov`
@@ -55,7 +55,7 @@ In your local repo, use the `heroku` command line interface to add the app your 
 heroku git:remote -a HEROKU_APP_NAME --remote HEROKU_REMOTE_NAME
 ```
 
-(Note from Missy:  I had to do git remote add heroku [NAME OF APP]
+You may have to do git remote add heroku [NAME OF APP]
 
 Edit your `.yarnrc` file and delete the line that says: `--install.pure-lockfile true` if it's present. You'll
 need to re-add it later before you deploy.
@@ -64,7 +64,7 @@ Run `yarn`.
 
 Add the new `yarn.lock` file and commit.
 
-Edit `.yarnrc` again and re-add the `--install.pure-lockfile true` to the end of the file, then save.
+Edit `.yarnrc` again and re-add the `--install.pure-lockfile true` to the end of the file, then save. Also remove the line `--install.offline true`
 
 Push your branch to Github. This isn't strictly necessary, but it will allow you
 to pull it down to other machines if you ever need to deploy from a different computer:
@@ -155,7 +155,7 @@ WhiteNoise has been added to the Pip dependencies on staging branches:
 ```
 gunicorn
 whitenoise==3.3.1
-django==1.11.29
+django==2.2.13
 ```
 
 It's then configured as a Django middleware, which allows it to intercept and serve static file requests before they hit the app's routing code.
@@ -194,6 +194,7 @@ def __call__(self, request):
             encoding=response.charset
         )
     return response
+
 ```
 
 ### package.json
@@ -219,4 +220,15 @@ Procfile contents:
 
 ```Procfile
 web: gunicorn cfgov.wsgi --log-file -
+```
+
+## Staging Maintence
+The `staging` branch is configured to be deployed to Heroku staging environment and needs to be updated with changes from `upstream master` from time to time.
+
+```sh
+git checkout staging
+git pull
+git merge origin my-money-calendar
+# fix conflicts as they arise
+git push
 ```
