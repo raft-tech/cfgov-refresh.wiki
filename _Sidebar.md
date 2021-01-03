@@ -1,11 +1,11 @@
 ## Project Kickoff
 - [Background and our approach](https://github.com/raft-tech/cfgov-refresh/wiki)
-- [Technical Approach Workshop](https://github.com/raft-tech/cfgov-refresh/wiki/Technical-Approach-Workshop)
-- [Alignment Workshop](https://github.com/raft-tech/cfgov-refresh/wiki/Alignment-Workshop)
+- [Technical approach workshop](https://github.com/raft-tech/cfgov-refresh/wiki/Technical-Approach-Workshop)
+- [Alignment workshop](https://github.com/raft-tech/cfgov-refresh/wiki/Alignment-Workshop)
 
 ## Process
- - [Agile Practice](https://github.com/raft-tech/cfgov-refresh/wiki/Agile-Practice)
- - [Github for Project Management](https://github.com/raft-tech/cfgov-refresh/wiki/Github-for-Project-Management)
+ - [Project cadence](https://github.com/raft-tech/cfgov-refresh/wiki/Agile-Practice)
+ - [Workflow and processes](https://github.com/raft-tech/cfgov-refresh/wiki/Github-for-Project-Management)
 
 ## User Research
 
