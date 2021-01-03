@@ -1,6 +1,5 @@
 ## Project Kickoff
-
-- [Overview and Background Workshop](https://github.com/raft-tech/cfgov-refresh/wiki/Overview-and-Background-Workshop)
+- [Background and our approach](https://github.com/raft-tech/cfgov-refresh/wiki)
 - [Technical Approach Workshop](https://github.com/raft-tech/cfgov-refresh/wiki/Technical-Approach-Workshop)
 - [Alignment Workshop](https://github.com/raft-tech/cfgov-refresh/wiki/Alignment-Workshop)
 
